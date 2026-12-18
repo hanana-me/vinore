@@ -41,9 +41,29 @@ function useNavigator() {
     return () => window.removeEventListener('popstate', onPop)
   }, [])
 
+  // 브라우저 기록을 쓸 수 없는 환경(일부 미리보기 창 등)에서는 화면 목록만 직접 줄인다
+  const noHistory = useRef(false)
+
+  const goTo = useCallback((idx: number) => {
+    const target = Math.max(0, idx)
+    if (target >= depth.current) return
+    if (noHistory.current) {
+      depth.current = target
+      setStack((s) => s.slice(0, target + 1))
+    } else {
+      history.go(target - depth.current)
+    }
+  }, [])
+
   const push = useCallback((screen: Screen) => {
     depth.current += 1
-    history.pushState({ idx: depth.current }, '')
+    if (!noHistory.current) {
+      try {
+        history.pushState({ idx: depth.current }, '')
+      } catch {
+        noHistory.current = true
+      }
+    }
     setStack((s) => [...s, screen])
   }, [])
 
@@ -52,13 +72,9 @@ function useNavigator() {
     setStack((s) => [...s.slice(0, -1), screen])
   }, [])
 
-  const back = useCallback((steps = 1) => {
-    if (depth.current > 0) history.go(-Math.min(steps, depth.current))
-  }, [])
+  const back = useCallback((steps = 1) => goTo(depth.current - steps), [goTo])
 
-  const home = useCallback(() => {
-    if (depth.current > 0) history.go(-depth.current)
-  }, [])
+  const home = useCallback(() => goTo(0), [goTo])
 
   return { screen: stack[stack.length - 1], push, replace, back, home }
 }
