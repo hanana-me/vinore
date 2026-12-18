@@ -325,7 +325,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 1;
-  padding: 0 16px 12px;
+  padding: 8px 16px 12px;
   background: var(--color-bg);
 }
 
@@ -380,6 +380,202 @@ button {
   background: transparent;
   color: var(--color-muted);
   border: 1px solid var(--color-muted);
+}
+
+/* ---------- 질문 ---------- */
+
+.question {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: calc(20px + env(safe-area-inset-bottom));
+}
+
+.progress {
+  position: relative;
+  margin: 4px 24px 0;
+  height: 6px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-muted) 30%, var(--color-bg));
+}
+
+.progress__bar {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-accent);
+  transition: width 0.25s ease;
+}
+
+.progress__text {
+  position: absolute;
+  right: 0;
+  top: 12px;
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.question__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding: 56px 24px 24px;
+  animation: fade-in 0.2s ease;
+}
+
+.question__title {
+  margin: 0;
+  font-family: var(--font-head);
+  font-size: 24px;
+  line-height: 1.4;
+  word-break: keep-all;
+}
+
+.question__skip {
+  margin-top: auto;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chip {
+  padding: 14px 18px;
+  border: 1.5px solid color-mix(in srgb, var(--color-accent) 40%, var(--color-bg));
+  border-radius: 999px;
+  background: var(--color-bg);
+  font-size: 16px;
+  cursor: pointer;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
+}
+
+.chip:active,
+.chip--selected {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-bg);
+}
+
+.chip:focus-visible {
+  outline: 3px solid var(--color-highlight);
+  outline-offset: 2px;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+/* ---------- 추천 카드 ---------- */
+
+.cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card {
+  width: 100%;
+  display: flex;
+  gap: 14px;
+  padding: 16px;
+  border: 2px solid transparent;
+  border-radius: var(--radius-card);
+  background: color-mix(in srgb, var(--color-ink) 5%, var(--color-bg));
+  text-align: left;
+  cursor: pointer;
+}
+
+.card--active {
+  border-color: var(--color-accent);
+  background: var(--color-bg);
+}
+
+.card__rank {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-highlight);
+  color: var(--color-ink);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.card__main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card__price {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.card__name {
+  font-family: var(--font-head);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.card__summary {
+  font-size: 14px;
+}
+
+.card__reason {
+  font-size: 14px;
+  color: var(--color-accent);
+}
+
+.card__taste {
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.card__locate {
+  margin-top: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.unknown {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.unknown__title {
+  margin: 0;
+  font-size: 15px;
+  color: var(--color-muted);
+}
+
+.result__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 8px;
 }
 
 /* ---------- 와인 목록 ---------- */
