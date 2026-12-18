@@ -2,6 +2,7 @@
   {
     "id": "sample-01",
     "name": "루나 모스카토",
+    "name_en": "Luna Moscato",
     "type": "sparkling",
     "grape": [
       "Moscato"
@@ -42,6 +43,7 @@
   {
     "id": "sample-02",
     "name": "벨라 로제",
+    "name_en": "Bella Rosé",
     "type": "rose",
     "grape": [
       "Grenache"
@@ -82,6 +84,7 @@
   {
     "id": "sample-03",
     "name": "코스타 소비뇽 블랑",
+    "name_en": "Costa Sauvignon Blanc",
     "type": "white",
     "grape": [
       "Sauvignon Blanc"
@@ -121,6 +124,7 @@
   {
     "id": "sample-04",
     "name": "메리디안 샤르도네",
+    "name_en": "Meridian Chardonnay",
     "type": "white",
     "grape": [
       "Chardonnay"
@@ -161,6 +165,7 @@
   {
     "id": "sample-05",
     "name": "스텔라 브뤼",
+    "name_en": "Stella Brut",
     "type": "sparkling",
     "grape": [
       "Chardonnay",
@@ -202,6 +207,7 @@
   {
     "id": "sample-06",
     "name": "카사 리슬링",
+    "name_en": "Casa Riesling",
     "type": "white",
     "grape": [
       "Riesling"
@@ -243,6 +249,7 @@
   {
     "id": "sample-07",
     "name": "몬테 피노 누아",
+    "name_en": "Monte Pinot Noir",
     "type": "red",
     "grape": [
       "Pinot Noir"
@@ -284,6 +291,7 @@
   {
     "id": "sample-08",
     "name": "로소 메를로",
+    "name_en": "Rosso Merlot",
     "type": "red",
     "grape": [
       "Merlot"
@@ -326,6 +334,7 @@
   {
     "id": "sample-09",
     "name": "그란 카베르네",
+    "name_en": "Gran Cabernet",
     "type": "red",
     "grape": [
       "Cabernet Sauvignon"
@@ -366,6 +375,7 @@
   {
     "id": "sample-10",
     "name": "시에라 시라",
+    "name_en": "Sierra Syrah",
     "type": "red",
     "grape": [
       "Syrah"
@@ -404,6 +414,7 @@
   {
     "id": "sample-11",
     "name": "돌체 토니",
+    "name_en": "Dolce Tawny",
     "type": "red",
     "grape": [
       "Touriga Nacional"
@@ -445,6 +456,7 @@
   {
     "id": "sample-12",
     "name": "노블 말벡",
+    "name_en": "Noble Malbec",
     "type": "red",
     "grape": [
       "Malbec"
@@ -484,6 +496,7 @@
   {
     "id": "W001",
     "name": "로저 구라트 브뤼 밀레짐",
+    "name_en": "Roger Goulart Brut Millésimé",
     "type": "sparkling",
     "grape": [
       "샤렐로",
@@ -530,6 +543,7 @@
   {
     "id": "W002",
     "name": "JD 샤블리",
+    "name_en": "JD Chablis",
     "type": "white",
     "grape": [
       "샤르도네"
@@ -571,6 +585,7 @@
   {
     "id": "W003",
     "name": "꽁떼 디 깜삐아노 프리미티보 디 만두리아",
+    "name_en": "Conte di Campiano Primitivo di Manduria",
     "type": "red",
     "grape": [
       "프리미티보"
@@ -614,6 +629,7 @@
   {
     "id": "W004",
     "name": "신퀀타 꼴레지오네",
+    "name_en": "San Marzano Collezione Cinquanta",
     "type": "red",
     "grape": [
       "프리미티보",
@@ -656,6 +672,7 @@
   {
     "id": "W005",
     "name": "프리츠 하그 리슬링",
+    "name_en": "Fritz Haag Riesling",
     "type": "white",
     "grape": [
       "리슬링"
@@ -697,6 +714,7 @@
   {
     "id": "W006",
     "name": "페리에 주에 그랑 브뤼",
+    "name_en": "Perrier-Jouët Grand Brut",
     "type": "sparkling",
     "grape": [
       "피노 누아",
@@ -742,6 +760,7 @@
   {
     "id": "W007",
     "name": "트레져 빈센조 아마로네 델라 발폴리첼라",
+    "name_en": "Vincenzo Amarone della Valpolicella",
     "type": "red",
     "grape": [
       "코르비나",
@@ -786,6 +805,7 @@
   {
     "id": "W008",
     "name": "커클랜드 시그니처 나파 밸리 수스콜 빈야드",
+    "name_en": "Kirkland Signature Suscol Vineyard Napa Valley Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "까베르네 소비뇽",
@@ -827,6 +847,7 @@
   {
     "id": "W009",
     "name": "알베르 비쇼 샤블리 프리미에 크뤼 레제르브 드 로랑주리",
+    "name_en": "Albert Bichot Chablis 1er Cru Réserve de l'Orangerie",
     "type": "white",
     "grape": [
       "샤르도네"
@@ -870,6 +891,7 @@
   {
     "id": "W010",
     "name": "레 오 드 스미스",
+    "name_en": "Les Hauts de Smith",
     "type": "red",
     "grape": [
       "메를로",
@@ -915,6 +937,7 @@
   {
     "id": "W011",
     "name": "샤또 딸보",
+    "name_en": "Château Talbot",
     "type": "red",
     "grape": [
       "까베르네 소비뇽",
@@ -960,6 +983,7 @@
   {
     "id": "W012",
     "name": "반피 브루넬로 디 몬탈치노",
+    "name_en": "Banfi Brunello di Montalcino",
     "type": "red",
     "grape": [
       "산지오베제"
@@ -1004,6 +1028,7 @@
   {
     "id": "W013",
     "name": "오린 스위프트 8 이얼스 인 더 데저트",
+    "name_en": "Orin Swift 8 Years in the Desert",
     "type": "red",
     "grape": [
       "진판델",
@@ -1048,6 +1073,7 @@
   {
     "id": "W014",
     "name": "임페리얼 리오하 그란 레제르바",
+    "name_en": "CVNE Imperial Rioja Gran Reserva",
     "type": "red",
     "grape": [
       "템프라니요",
@@ -1094,6 +1120,7 @@
   {
     "id": "W015",
     "name": "세냐",
+    "name_en": "Seña",
     "type": "red",
     "grape": [
       "까베르네 소비뇽",
@@ -1139,6 +1166,7 @@
   {
     "id": "W016",
     "name": "샤또 뽕떼 까네",
+    "name_en": "Château Pontet-Canet",
     "type": "red",
     "grape": [
       "까베르네 소비뇽",
@@ -1184,6 +1212,7 @@
   {
     "id": "W017",
     "name": "피에르 지라르댕 레 소제트 샤르도네",
+    "name_en": "Pierre Girardin Les Saugettes Chardonnay",
     "type": "white",
     "grape": [
       "샤르도네"
@@ -1227,6 +1256,7 @@
   {
     "id": "W018",
     "name": "샤또 마고",
+    "name_en": "Château Margaux",
     "type": "red",
     "grape": [
       "까베르네 소비뇽",
@@ -1270,6 +1300,7 @@
   {
     "id": "W019",
     "name": "몬테스 알파 까베르네 소비뇽",
+    "name_en": "Montes Alpha Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "까베르네 소비뇽 90%",
@@ -1312,6 +1343,7 @@
   {
     "id": "W020",
     "name": "몬테스 알파 M",
+    "name_en": "Montes Alpha M",
     "type": "red",
     "grape": [
       "까베르네 소비뇽 80%",
@@ -1358,6 +1390,7 @@
   {
     "id": "W021",
     "name": "까시예로 델 디아블로 까베르네 소비뇽",
+    "name_en": "Casillero del Diablo Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "까베르네 소비뇽"
@@ -1401,6 +1434,7 @@
   {
     "id": "W022",
     "name": "디아블로 데블스 콜렉션 레드",
+    "name_en": "Casillero del Diablo Devil's Collection Red",
     "type": "red",
     "grape": [
       "시라",
@@ -1444,6 +1478,7 @@
   {
     "id": "W023",
     "name": "디아블로 리제르바 프리바다 까르미네르",
+    "name_en": "Casillero del Diablo Reserva Privada Carmenère",
     "type": "red",
     "grape": [
       "까르미네르"
@@ -1486,6 +1521,7 @@
   {
     "id": "W024",
     "name": "1865 셀렉티드 빈야드 까베르네 소비뇽",
+    "name_en": "1865 Selected Vineyard Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "까베르네 소비뇽"
@@ -1527,6 +1563,7 @@
   {
     "id": "W025",
     "name": "1865 셀렉티드 빈야드 샤르도네",
+    "name_en": "1865 Selected Vineyard Chardonnay",
     "type": "white",
     "grape": [
       "샤르도네"
@@ -1570,6 +1607,7 @@
   {
     "id": "W026",
     "name": "1865 셀렉티드 빈야드 까르미네르",
+    "name_en": "1865 Selected Vineyard Carmenère",
     "type": "red",
     "grape": [
       "까르미네르"
@@ -1612,6 +1650,7 @@
   {
     "id": "W027",
     "name": "발디비에소 까베르네 소비뇽",
+    "name_en": "Valdivieso Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "까베르네 소비뇽"
@@ -1655,6 +1694,7 @@
   {
     "id": "W028",
     "name": "옐로우 테일 쉬라즈",
+    "name_en": "Yellow Tail Shiraz",
     "type": "red",
     "grape": [
       "쉬라즈"
@@ -1698,6 +1738,7 @@
   {
     "id": "W029",
     "name": "옐로우 테일 쉬라즈 리저브",
+    "name_en": "Yellow Tail Shiraz Reserve",
     "type": "red",
     "grape": [
       "쉬라즈"
@@ -1740,6 +1781,7 @@
   {
     "id": "W030",
     "name": "19 크라임스 레드 블렌드",
+    "name_en": "19 Crimes Red Blend",
     "type": "red",
     "grape": [
       "쉬라즈 등 레드 블렌드"
@@ -1781,6 +1823,7 @@
   {
     "id": "W031",
     "name": "19 크라임스 업라이징 레드",
+    "name_en": "19 Crimes The Uprising Red",
     "type": "red",
     "grape": [
       "레드 블렌드 (럼 배럴 숙성)"
@@ -1822,6 +1865,7 @@
   {
     "id": "W032",
     "name": "19 크라임스 까베르네 소비뇽",
+    "name_en": "19 Crimes Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "까베르네 소비뇽"
@@ -1863,6 +1907,7 @@
   {
     "id": "W033",
     "name": "하디스 스탬프 쉬라즈 까베르네",
+    "name_en": "Hardys Stamp Shiraz Cabernet",
     "type": "red",
     "grape": [
       "쉬라즈",
@@ -1907,6 +1952,7 @@
   {
     "id": "W034",
     "name": "하디스 스탬프 까베르네 메를로",
+    "name_en": "Hardys Stamp Cabernet Merlot",
     "type": "red",
     "grape": [
       "까베르네 소비뇽",
@@ -1952,6 +1998,7 @@
   {
     "id": "W035",
     "name": "하디스 HRB 쉬라즈",
+    "name_en": "Hardys HRB Shiraz",
     "type": "red",
     "grape": [
       "쉬라즈"
@@ -1995,6 +2042,7 @@
   {
     "id": "W036",
     "name": "얄룸바 Y 시리즈 쉬라즈 비오니에",
+    "name_en": "Yalumba Y Series Shiraz-Viognier",
     "type": "red",
     "grape": [
       "쉬라즈",
@@ -2038,6 +2086,7 @@
   {
     "id": "W037",
     "name": "캔달 잭슨 빈트너스 리저브 샤르도네",
+    "name_en": "Kendall-Jackson Vintner's Reserve Chardonnay",
     "type": "white",
     "grape": [
       "샤르도네"
@@ -2079,6 +2128,7 @@
   {
     "id": "W038",
     "name": "캔달 잭슨 빈트너스 리저브 소비뇽 블랑",
+    "name_en": "Kendall-Jackson Vintner's Reserve Sauvignon Blanc",
     "type": "white",
     "grape": [
       "소비뇽 블랑"
@@ -2121,6 +2171,7 @@
   {
     "id": "W039",
     "name": "캔달 잭슨 빈트너스 리저브 피노 누아",
+    "name_en": "Kendall-Jackson Vintner's Reserve Pinot Noir",
     "type": "red",
     "grape": [
       "피노 누아"
@@ -2167,6 +2218,7 @@
   {
     "id": "W040",
     "name": "캔달 잭슨 그랑 리저브 샤르도네",
+    "name_en": "Kendall-Jackson Grand Reserve Chardonnay",
     "type": "white",
     "grape": [
       "샤르도네"
@@ -2210,6 +2262,7 @@
   {
     "id": "W041",
     "name": "카멜로드 몬테레이 피노 누아",
+    "name_en": "Carmel Road Monterey Pinot Noir",
     "type": "red",
     "grape": [
       "피노 누아"
@@ -2252,6 +2305,7 @@
   {
     "id": "W042",
     "name": "쿵푸걸 리슬링",
+    "name_en": "Charles Smith Kung Fu Girl Riesling",
     "type": "white",
     "grape": [
       "리슬링"
@@ -2293,6 +2347,7 @@
   {
     "id": "W043",
     "name": "테이스티 캘리포니아 까베르네 소비뇽",
+    "name_en": "TASTY California Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "까베르네 소비뇽"
@@ -2334,6 +2389,7 @@
   {
     "id": "W044",
     "name": "테이스티 캘리포니아 샤르도네",
+    "name_en": "TASTY California Chardonnay",
     "type": "white",
     "grape": [
       "샤르도네"
@@ -2377,6 +2433,7 @@
   {
     "id": "W045",
     "name": "테이스티 심플 까베르네 소비뇽",
+    "name_en": "TASTY Simple Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "까베르네 소비뇽"
@@ -2416,6 +2473,7 @@
   {
     "id": "W046",
     "name": "테이스티 심플 소비뇽 블랑",
+    "name_en": "TASTY Simple Sauvignon Blanc",
     "type": "white",
     "grape": [
       "소비뇽 블랑"
@@ -2457,6 +2515,7 @@
   {
     "id": "W047",
     "name": "트라피체 말벡",
+    "name_en": "Trapiche Malbec",
     "type": "red",
     "grape": [
       "말벡"
@@ -2500,6 +2559,7 @@
   {
     "id": "W048",
     "name": "트라피체 오크 캐스크 말벡",
+    "name_en": "Trapiche Oak Cask Malbec",
     "type": "red",
     "grape": [
       "말벡"
@@ -2543,6 +2603,7 @@
   {
     "id": "W049",
     "name": "트라피체 브로켈 말벡",
+    "name_en": "Trapiche Broquel Malbec",
     "type": "red",
     "grape": [
       "말벡"
@@ -2585,6 +2646,7 @@
   {
     "id": "W050",
     "name": "루피노 키안티",
+    "name_en": "Ruffino Chianti",
     "type": "red",
     "grape": [
       "산지오베제"
@@ -2626,6 +2688,7 @@
   {
     "id": "W051",
     "name": "피치니 메모로 로쏘",
+    "name_en": "Piccini Memoro Rosso",
     "type": "red",
     "grape": [
       "프리미티보",
@@ -2672,6 +2735,7 @@
   {
     "id": "W052",
     "name": "바론 드 레이 리오하 리제르바",
+    "name_en": "Barón de Ley Rioja Reserva",
     "type": "red",
     "grape": [
       "템프라니요"
@@ -2716,6 +2780,7 @@
   {
     "id": "W053",
     "name": "샤또 기봉 레드",
+    "name_en": "Château Guibon Rouge",
     "type": "red",
     "grape": [
       "메를로",
@@ -2759,6 +2824,7 @@
   {
     "id": "W054",
     "name": "앙시앙땅 까베르네 쉬라",
+    "name_en": "L'Ancien Temps Cabernet Syrah",
     "type": "red",
     "grape": [
       "까베르네 소비뇽",
@@ -2802,6 +2868,7 @@
   {
     "id": "W055",
     "name": "페데리코 파테르니나 까바 브뤼",
+    "name_en": "Federico Paternina Cava Brut",
     "type": "sparkling",
     "grape": [
       "마카베오 등"
@@ -2842,6 +2909,7 @@
   {
     "id": "W056",
     "name": "클라우디 베이 소비뇽 블랑",
+    "name_en": "Cloudy Bay Sauvignon Blanc",
     "type": "white",
     "grape": [
       "소비뇽 블랑"
@@ -2885,6 +2953,7 @@
   {
     "id": "W057",
     "name": "러시안잭 소비뇽 블랑",
+    "name_en": "Russian Jack Sauvignon Blanc",
     "type": "white",
     "grape": [
       "소비뇽 블랑"
@@ -2927,6 +2996,7 @@
   {
     "id": "W058",
     "name": "이콰나 샤블리",
+    "name_en": "Icauna Chablis",
     "type": "white",
     "grape": [
       "샤르도네"
@@ -2967,6 +3037,7 @@
   {
     "id": "W059",
     "name": "커클랜드 말보로 소비뇽 블랑",
+    "name_en": "Kirkland Signature Marlborough Sauvignon Blanc",
     "type": "white",
     "grape": [
       "소비뇽 블랑"
@@ -3010,6 +3081,7 @@
   {
     "id": "W060",
     "name": "간치아 모스카토 다스티",
+    "name_en": "Gancia Moscato d'Asti",
     "type": "sparkling",
     "grape": [
       "모스카토"
@@ -3051,6 +3123,7 @@
   {
     "id": "W061",
     "name": "간치아 아스티 스푸만테",
+    "name_en": "Gancia Asti Spumante",
     "type": "sparkling",
     "grape": [
       "모스카토"
@@ -3091,6 +3164,7 @@
   {
     "id": "W062",
     "name": "간치아 모스카토 로제",
+    "name_en": "Gancia Moscato Rosé",
     "type": "sparkling",
     "grape": [
       "모스카토",
@@ -3132,6 +3206,7 @@
   {
     "id": "W063",
     "name": "빌라 엠 로쏘",
+    "name_en": "Villa M Rosso",
     "type": "sparkling",
     "grape": [
       "브라케토"
@@ -3173,6 +3248,7 @@
   {
     "id": "W064",
     "name": "엠 바이 빌라 엠",
+    "name_en": "M by Villa M",
     "type": "sparkling",
     "grape": [
       "모스카토"
@@ -3215,6 +3291,7 @@
   {
     "id": "W065",
     "name": "모엣 샹동 임페리얼",
+    "name_en": "Moët & Chandon Impérial Brut",
     "type": "sparkling",
     "grape": [
       "피노 누아",
@@ -3261,6 +3338,7 @@
   {
     "id": "W066",
     "name": "모엣 샹동 로제 임페리얼",
+    "name_en": "Moët & Chandon Rosé Impérial",
     "type": "sparkling",
     "grape": [
       "피노 누아",
@@ -3306,6 +3384,7 @@
   {
     "id": "W067",
     "name": "킴 크로포드 말보로 소비뇽 블랑",
+    "name_en": "Kim Crawford Marlborough Sauvignon Blanc",
     "type": "white",
     "grape": [
       "소비뇽 블랑"
@@ -3348,6 +3427,7 @@
   {
     "id": "W068",
     "name": "빌라 마리아 프라이빗 빈 소비뇽 블랑",
+    "name_en": "Villa Maria Private Bin Sauvignon Blanc",
     "type": "white",
     "grape": [
       "소비뇽 블랑"
@@ -3391,6 +3471,7 @@
   {
     "id": "W069",
     "name": "크래기 레인지 테 무나 소비뇽 블랑",
+    "name_en": "Craggy Range Te Muna Sauvignon Blanc",
     "type": "white",
     "grape": [
       "소비뇽 블랑"
@@ -3430,6 +3511,7 @@
   {
     "id": "W070",
     "name": "G7 셀리브레이트 소비뇽 블랑",
+    "name_en": "G7 Celebrate Sauvignon Blanc",
     "type": "white",
     "grape": [
       "소비뇽 블랑"
@@ -3471,6 +3553,7 @@
   {
     "id": "W071",
     "name": "에스쿠도 로호 소비뇽 블랑",
+    "name_en": "Escudo Rojo Sauvignon Blanc",
     "type": "white",
     "grape": [
       "소비뇽 블랑"
@@ -3512,6 +3595,7 @@
   {
     "id": "W072",
     "name": "G7 샤르도네",
+    "name_en": "G7 Chardonnay",
     "type": "white",
     "grape": [
       "샤르도네"
@@ -3553,6 +3637,7 @@
   {
     "id": "W073",
     "name": "닥터 루젠 리슬링",
+    "name_en": "Dr. Loosen Dr. L Riesling",
     "type": "white",
     "grape": [
       "리슬링"
@@ -3596,6 +3681,7 @@
   {
     "id": "W074",
     "name": "닥터 루젠 리슬링 드라이",
+    "name_en": "Dr. Loosen Riesling Dry",
     "type": "white",
     "grape": [
       "리슬링"
@@ -3638,6 +3724,7 @@
   {
     "id": "W075",
     "name": "닥터 루젠 블루 슬레이트 리슬링 카비넷",
+    "name_en": "Dr. Loosen Blue Slate Riesling Kabinett",
     "type": "white",
     "grape": [
       "리슬링"
@@ -3678,6 +3765,7 @@
   {
     "id": "W076",
     "name": "조닌 프로세코",
+    "name_en": "Zonin Prosecco",
     "type": "sparkling",
     "grape": [
       "글레라"
@@ -3721,6 +3809,7 @@
   {
     "id": "W077",
     "name": "토레셀라 프로세코",
+    "name_en": "Torresella Prosecco",
     "type": "sparkling",
     "grape": [
       "글레라"
@@ -3760,6 +3849,7 @@
   {
     "id": "W078",
     "name": "발도카 프로세코 엑스트라 드라이 밀레시마토",
+    "name_en": "Val D'Oca Prosecco Extra Dry Millesimato",
     "type": "sparkling",
     "grape": [
       "글레라"
@@ -3799,6 +3889,7 @@
   {
     "id": "W079",
     "name": "꽁까 도로 프로세코 뀌베 오로 엑스트라 드라이",
+    "name_en": "Conca d'Oro Prosecco Cuvée Oro Extra Dry",
     "type": "sparkling",
     "grape": [
       "글레라"
@@ -3841,6 +3932,7 @@
   {
     "id": "W080",
     "name": "파스쿠아 프로세코",
+    "name_en": "Pasqua Prosecco",
     "type": "sparkling",
     "grape": [
       "글레라"
@@ -3882,6 +3974,7 @@
   {
     "id": "W081",
     "name": "샤또 데스클랑 위스퍼링 엔젤",
+    "name_en": "Château d'Esclans Whispering Angel",
     "type": "rose",
     "grape": [
       "그르나슈",
@@ -3927,6 +4020,7 @@
   {
     "id": "W082",
     "name": "샤또 당글레 클라시크 르 로제",
+    "name_en": "Château d'Anglès Classique Le Rosé",
     "type": "rose",
     "grape": [
       "무르베드르",
@@ -3970,6 +4064,7 @@
   {
     "id": "W083",
     "name": "라 바로니에르 로제 당주",
+    "name_en": "La Baronnière Rosé d'Anjou",
     "type": "rose",
     "grape": [
       "까베르네 프랑",
@@ -4014,6 +4109,7 @@
   {
     "id": "W084",
     "name": "콜미 로제 헤럴드",
+    "name_en": "Call Me Rosé Harald",
     "type": "rose",
     "grape": [
       "템프라니요",
@@ -4056,6 +4152,7 @@
   {
     "id": "W085",
     "name": "스마일리 스위트 로제",
+    "name_en": "Smiley Sweet Rosé",
     "type": "rose",
     "grape": [
       "메를로"
@@ -4096,6 +4193,7 @@
   {
     "id": "W086",
     "name": "디아블로 데블스 카나발 스위트",
+    "name_en": "Casillero del Diablo Devil's Carnaval Sweet",
     "type": "red",
     "grape": [
       "레드 블렌드"
@@ -4141,6 +4239,7 @@
   {
     "id": "W087",
     "name": "옐로우 테일 모스카토",
+    "name_en": "Yellow Tail Moscato",
     "type": "white",
     "grape": [
       "모스카토"
@@ -4182,6 +4281,7 @@
   {
     "id": "W088",
     "name": "보테가 모스카토 페탈로",
+    "name_en": "Bottega Moscato Petalo",
     "type": "sparkling",
     "grape": [
       "모스카토"
@@ -4221,6 +4321,7 @@
   {
     "id": "W089",
     "name": "카사 마르텔레티 모스카토 다스티",
+    "name_en": "Casa Martelletti Moscato d'Asti",
     "type": "sparkling",
     "grape": [
       "모스카토"
@@ -4261,6 +4362,7 @@
   {
     "id": "W090",
     "name": "토죠 스프린토죠 모스카토 스푸만테",
+    "name_en": "Toso Sprintoso Moscato Spumante",
     "type": "sparkling",
     "grape": [
       "모스카토"
@@ -4301,6 +4403,7 @@
   {
     "id": "W091",
     "name": "뵈브 클리코 옐로우 라벨",
+    "name_en": "Veuve Clicquot Yellow Label Brut",
     "type": "sparkling",
     "grape": [
       "피노 누아",
@@ -4348,6 +4451,7 @@
   {
     "id": "W092",
     "name": "뵈브 클리코 로제",
+    "name_en": "Veuve Clicquot Rosé",
     "type": "sparkling",
     "grape": [
       "피노 누아",
@@ -4394,6 +4498,7 @@
   {
     "id": "W093",
     "name": "디아블로 데블스 브뤼",
+    "name_en": "Casillero del Diablo Devil's Brut",
     "type": "sparkling",
     "grape": [
       "샤르도네 85%",
@@ -4435,6 +4540,7 @@
   {
     "id": "W094",
     "name": "G7 까베르네 소비뇽",
+    "name_en": "G7 Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "까베르네 소비뇽"
@@ -4477,6 +4583,7 @@
   {
     "id": "W095",
     "name": "몬테스 클래식 까베르네 소비뇽",
+    "name_en": "Montes Classic Series Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "까베르네 소비뇽 85%",
@@ -4520,6 +4627,7 @@
   {
     "id": "W096",
     "name": "몬테스 클래식 말벡",
+    "name_en": "Montes Classic Series Malbec",
     "type": "red",
     "grape": [
       "말벡"
@@ -4562,6 +4670,7 @@
   {
     "id": "W097",
     "name": "몬테스 셀렉트 까베르네 소비뇽",
+    "name_en": "Montes Select Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "까베르네 소비뇽"
@@ -4602,6 +4711,7 @@
   {
     "id": "W098",
     "name": "에스쿠도 로호 그랑 리제르바",
+    "name_en": "Escudo Rojo Gran Reserva",
     "type": "red",
     "grape": [
       "까베르네 소비뇽",
@@ -4645,6 +4755,7 @@
   {
     "id": "W099",
     "name": "로버트 몬다비 우드브릿지 까베르네 소비뇽",
+    "name_en": "Robert Mondavi Woodbridge Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "까베르네 소비뇽",
@@ -4689,6 +4800,7 @@
   {
     "id": "W100",
     "name": "로버트 몬다비 프라이빗 셀렉션 까베르네 소비뇽",
+    "name_en": "Robert Mondavi Private Selection Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "까베르네 소비뇽 등"
@@ -4730,6 +4842,7 @@
   {
     "id": "W101",
     "name": "펜폴즈 쿠능가 힐 쉬라즈 까베르네",
+    "name_en": "Penfolds Koonunga Hill Shiraz Cabernet",
     "type": "red",
     "grape": [
       "쉬라즈 77%",
@@ -4772,6 +4885,7 @@
   {
     "id": "W102",
     "name": "펜폴즈 쿠능가 힐 까베르네 소비뇽",
+    "name_en": "Penfolds Koonunga Hill Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "까베르네 소비뇽"
@@ -4813,6 +4927,7 @@
   {
     "id": "W103",
     "name": "펜폴즈 빈 8 까베르네 쉬라즈",
+    "name_en": "Penfolds Bin 8 Cabernet Shiraz",
     "type": "red",
     "grape": [
       "까베르네 소비뇽",
@@ -4857,6 +4972,7 @@
   {
     "id": "W104",
     "name": "마르케스 데 리스칼 아리엔조 크리안자",
+    "name_en": "Marqués de Riscal Arienzo Crianza",
     "type": "red",
     "grape": [
       "템프라니요 90%",
@@ -4902,6 +5018,7 @@
   {
     "id": "W105",
     "name": "페데리코 파테르니나 리오하 리제르바",
+    "name_en": "Federico Paternina Rioja Reserva",
     "type": "red",
     "grape": [
       "템프라니요"
@@ -4946,6 +5063,7 @@
   {
     "id": "W106",
     "name": "깜포 비에호 와인메이커스 아트",
+    "name_en": "Campo Viejo Winemaker's Art",
     "type": "red",
     "grape": [
       "템프라니요"
@@ -4987,6 +5105,7 @@
   {
     "id": "W107",
     "name": "발렌시소 리오하 리제르바",
+    "name_en": "Valenciso Rioja Reserva",
     "type": "red",
     "grape": [
       "템프라니요"
@@ -5027,6 +5146,7 @@
   {
     "id": "W108",
     "name": "마츠 엘 비에호",
+    "name_en": "Matsu El Viejo",
     "type": "red",
     "grape": [
       "띤따 데 토로 (템프라니요)"
@@ -5068,6 +5188,7 @@
   {
     "id": "W109",
     "name": "까사 로호 마초맨",
+    "name_en": "Casa Rojo Machoman",
     "type": "red",
     "grape": [
       "모나스트렐",
@@ -5113,6 +5234,7 @@
   {
     "id": "W110",
     "name": "로버트 몬다비 나파 밸리 까베르네 소비뇽",
+    "name_en": "Robert Mondavi Napa Valley Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "까베르네 소비뇽 86%",
@@ -5157,6 +5279,7 @@
   {
     "id": "W111",
     "name": "샤또 몬텔레나 나파 밸리 까베르네 소비뇽",
+    "name_en": "Chateau Montelena Napa Valley Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "까베르네 소비뇽",
@@ -5202,6 +5325,7 @@
   {
     "id": "W112",
     "name": "데블스 캔디 레드 블렌드",
+    "name_en": "Devil's Candy Red Blend",
     "type": "red",
     "grape": [
       "까베르네 소비뇽",
@@ -5244,6 +5368,7 @@
   {
     "id": "W113",
     "name": "루이 자도 부르고뉴 피노 누아",
+    "name_en": "Louis Jadot Bourgogne Pinot Noir",
     "type": "red",
     "grape": [
       "피노 누아"
@@ -5286,6 +5411,7 @@
   {
     "id": "W114",
     "name": "샤토 지스쿠르 마고 2022",
+    "name_en": "Château Giscours Margaux 2022",
     "type": "red",
     "grape": [
       "Cabernet Sauvignon",
@@ -5330,6 +5456,7 @@
   {
     "id": "W115",
     "name": "오베르 샤르도네 소노마 코스트 UV-SL 빈야드 2023",
+    "name_en": "Aubert Chardonnay Sonoma Coast UV-SL Vineyard 2023",
     "type": "white",
     "grape": [
       "Chardonnay"
@@ -5374,6 +5501,7 @@
   {
     "id": "W116",
     "name": "릿지 리튼 스프링스 드라이 크릭 밸리 2023",
+    "name_en": "Ridge Lytton Springs Dry Creek Valley 2023",
     "type": "red",
     "grape": [
       "Zinfandel",
@@ -5418,6 +5546,7 @@
   {
     "id": "W117",
     "name": "윌리엄스 셀리엄 피노 누아 러시안 리버 밸리 이스트사이드 로드 네이버스 2023",
+    "name_en": "Williams Selyem Pinot Noir Russian River Valley Eastside Road Neighbors 2023",
     "type": "red",
     "grape": [
       "Pinot Noir"
@@ -5462,6 +5591,7 @@
   {
     "id": "W118",
     "name": "샤토 보세주르 베코 생테밀리옹 2022",
+    "name_en": "Château Beau-Séjour Bécot St.-Emilion 2022",
     "type": "red",
     "grape": [
       "Merlot",
@@ -5506,6 +5636,7 @@
   {
     "id": "W119",
     "name": "Origem Merlot",
+    "name_en": "Origem Merlot",
     "type": "red",
     "grape": [
       "Merlot"
@@ -5547,6 +5678,7 @@
   {
     "id": "W120",
     "name": "Reserva Chardonnay",
+    "name_en": "Reserva Chardonnay",
     "type": "white",
     "grape": [
       "Chardonnay"
@@ -5593,6 +5725,7 @@
   {
     "id": "W121",
     "name": "Dona Antonia Porto Reserva Tawny",
+    "name_en": "Dona Antonia Porto Reserva Tawny",
     "type": "red",
     "grape": [
       "Touriga Nacional",
@@ -5639,6 +5772,7 @@
   {
     "id": "W122",
     "name": "Fine Ruby Port",
+    "name_en": "Fine Ruby Port",
     "type": "red",
     "grape": [
       "Tinta Amarela",
@@ -5684,6 +5818,7 @@
   {
     "id": "W123",
     "name": "Maré Alta",
+    "name_en": "Maré Alta",
     "type": "white",
     "grape": [
       "Loureiro",
@@ -5728,6 +5863,7 @@
   {
     "id": "W124",
     "name": "Terras de Felgueiras Espumante de Vinho Verde Seco Branco",
+    "name_en": "Terras de Felgueiras Espumante de Vinho Verde Seco Branco",
     "type": "sparkling",
     "grape": [
       "Loureiro",
@@ -5761,6 +5897,7 @@
   {
     "id": "W125",
     "name": "Pátria Alentejo Selection Reserva",
+    "name_en": "Pátria Alentejo Selection Reserva",
     "type": "red",
     "grape": [
       "Alicante Bouschet",
@@ -5804,6 +5941,7 @@
   {
     "id": "W126",
     "name": "Além do Rio Branco",
+    "name_en": "Além do Rio Branco",
     "type": "white",
     "grape": [
       "Malvasia",
@@ -5837,6 +5975,7 @@
   {
     "id": "W127",
     "name": "Calda Bordaleza Tinto",
+    "name_en": "Calda Bordaleza Tinto",
     "type": "red",
     "grape": [
       "Cabernet Sauvignon",
@@ -5881,6 +6020,7 @@
   {
     "id": "W128",
     "name": "Regional Tinto",
+    "name_en": "Regional Tinto",
     "type": "red",
     "grape": [
       "Aragonez",
@@ -5923,6 +6063,7 @@
   {
     "id": "W129",
     "name": "Lacrau Colheita Field Blend",
+    "name_en": "Lacrau Colheita Field Blend",
     "type": "red",
     "grape": [
       "Touriga Franca",
@@ -5966,6 +6107,7 @@
   {
     "id": "W130",
     "name": "Maria Izabel Rosé",
+    "name_en": "Maria Izabel Rosé",
     "type": "rose",
     "grape": [
       "Tinta Roriz",
@@ -6011,6 +6153,7 @@
   {
     "id": "W131",
     "name": "Terras de Basto Tinto",
+    "name_en": "Terras de Basto Tinto",
     "type": "red",
     "grape": [
       "Azal Tinto",
@@ -6042,6 +6185,7 @@
   {
     "id": "W132",
     "name": "Primata Touriga Nacional",
+    "name_en": "Primata Touriga Nacional",
     "type": "red",
     "grape": [
       "Tinta Amarela",
@@ -6088,6 +6232,7 @@
   {
     "id": "W133",
     "name": "Porto Colheita",
+    "name_en": "Porto Colheita",
     "type": "red",
     "grape": [
       "Touriga Nacional",
@@ -6131,6 +6276,7 @@
   {
     "id": "W134",
     "name": "White Reserve Porto",
+    "name_en": "White Reserve Porto",
     "type": "white",
     "grape": [
       "Rabigato",
@@ -6164,6 +6310,7 @@
   {
     "id": "W135",
     "name": "Black Label Nik Weis Saar Riesling",
+    "name_en": "Black Label Nik Weis Saar Riesling",
     "type": "white",
     "grape": [
       "Riesling"
@@ -6209,6 +6356,7 @@
   {
     "id": "W136",
     "name": "Felix Lemberger Trocken",
+    "name_en": "Felix Lemberger Trocken",
     "type": "red",
     "grape": [
       "Lemberger"
@@ -6240,6 +6388,7 @@
   {
     "id": "W137",
     "name": "Merlot Reserve Trocken",
+    "name_en": "Merlot Reserve Trocken",
     "type": "red",
     "grape": [
       "Merlot"
@@ -6283,6 +6432,7 @@
   {
     "id": "W138",
     "name": "Sauternes (Premier Grand Cru Classé)",
+    "name_en": "Sauternes (Premier Grand Cru Classé)",
     "type": "white",
     "grape": [
       "Sémillon",
@@ -6325,6 +6475,7 @@
   {
     "id": "W139",
     "name": "Vieille Vigne Gevrey-Chambertin",
+    "name_en": "Vieille Vigne Gevrey-Chambertin",
     "type": "red",
     "grape": [
       "Pinot Noir"
@@ -6368,6 +6519,7 @@
   {
     "id": "W140",
     "name": "Pommard Premier Cru 'Grand Clos des Épenots'",
+    "name_en": "Pommard Premier Cru 'Grand Clos des Épenots'",
     "type": "red",
     "grape": [
       "Pinot Noir"
@@ -6411,6 +6563,7 @@
   {
     "id": "W141",
     "name": "Coteaux d'Aix-en-Provence Rosé",
+    "name_en": "Coteaux d'Aix-en-Provence Rosé",
     "type": "rose",
     "grape": [
       "Syrah/Shiraz",
@@ -6457,6 +6610,7 @@
   {
     "id": "W142",
     "name": "Sancerre Les Baronnes Rosé",
+    "name_en": "Sancerre Les Baronnes Rosé",
     "type": "rose",
     "grape": [
       "Pinot Noir"
@@ -6501,6 +6655,7 @@
   {
     "id": "W143",
     "name": "Pessac-Léognan",
+    "name_en": "Pessac-Léognan",
     "type": "red",
     "grape": [
       "Merlot",
@@ -6545,6 +6700,7 @@
   {
     "id": "W144",
     "name": "Château Chemin Royal Moulis-en-Médoc",
+    "name_en": "Château Chemin Royal Moulis-en-Médoc",
     "type": "red",
     "grape": [
       "Merlot",
@@ -6588,6 +6744,7 @@
   {
     "id": "W145",
     "name": "Santenay Rouge",
+    "name_en": "Santenay Rouge",
     "type": "red",
     "grape": [
       "Pinot Noir"
@@ -6630,6 +6787,7 @@
   {
     "id": "W146",
     "name": "Fleurie La Madone",
+    "name_en": "Fleurie La Madone",
     "type": "red",
     "grape": [
       "Gamay Noir"
@@ -6672,6 +6830,7 @@
   {
     "id": "W147",
     "name": "Nuits-St-Georges Les Plateaux",
+    "name_en": "Nuits-St-Georges Les Plateaux",
     "type": "red",
     "grape": [
       "Pinot Noir"
@@ -6714,6 +6873,7 @@
   {
     "id": "W148",
     "name": "Cinsault-Grenache Rosé",
+    "name_en": "Cinsault-Grenache Rosé",
     "type": "rose",
     "grape": [
       "Grenache",
@@ -6757,6 +6917,7 @@
   {
     "id": "W149",
     "name": "Les Dessous des Dentelles",
+    "name_en": "Les Dessous des Dentelles",
     "type": "red",
     "grape": [
       "Grenache",
@@ -6799,6 +6960,7 @@
   {
     "id": "W150",
     "name": "Les Fuées Chambolle-Musigny 1er Cru",
+    "name_en": "Les Fuées Chambolle-Musigny 1er Cru",
     "type": "red",
     "grape": [
       "Pinot Noir"
@@ -6841,6 +7003,7 @@
   {
     "id": "W151",
     "name": "Lou Mansengou",
+    "name_en": "Lou Mansengou",
     "type": "white",
     "grape": [
       "Petit Manseng"
@@ -6875,6 +7038,7 @@
   {
     "id": "W152",
     "name": "Cabardès Rosé",
+    "name_en": "Cabardès Rosé",
     "type": "rose",
     "grape": [
       "Cabernet Franc",
@@ -6921,6 +7085,7 @@
   {
     "id": "W154",
     "name": "Chablis 1er Cru 'Montmains'",
+    "name_en": "Chablis 1er Cru 'Montmains'",
     "type": "white",
     "grape": [
       "Chardonnay"
@@ -6963,6 +7128,7 @@
   {
     "id": "W155",
     "name": "Bandol Cuvée Spéciale La Louffe",
+    "name_en": "Bandol Cuvée Spéciale La Louffe",
     "type": "red",
     "grape": [
       "Mourvedre",
@@ -7006,6 +7172,7 @@
   {
     "id": "W156",
     "name": "Meursault 1er Cru 'La Pièce Sous Le Bois'",
+    "name_en": "Meursault 1er Cru 'La Pièce Sous Le Bois'",
     "type": "white",
     "grape": [
       "Chardonnay"
@@ -7049,6 +7216,7 @@
   {
     "id": "W157",
     "name": "Rosato",
+    "name_en": "Rosato",
     "type": "rose",
     "grape": [
       "Barbera",
@@ -7094,6 +7262,7 @@
   {
     "id": "W158",
     "name": "Ricarico Prestige Cuvée",
+    "name_en": "Ricarico Prestige Cuvée",
     "type": "red",
     "grape": [
       "Primitivo",
@@ -7136,6 +7305,7 @@
   {
     "id": "W159",
     "name": "오퍼스 원",
+    "name_en": "Opus One",
     "type": "red",
     "grape": [
       "Cabernet Sauvignon",
@@ -7184,6 +7354,7 @@
   {
     "id": "W160",
     "name": "펜폴즈 그랜지",
+    "name_en": "Penfolds Grange",
     "type": "red",
     "grape": [
       "Syrah",
@@ -7227,6 +7398,7 @@
   {
     "id": "W161",
     "name": "테누타 산 귀도 사시카이아",
+    "name_en": "Tenuta San Guido Sassicaia",
     "type": "red",
     "grape": [
       "Cabernet Sauvignon",
@@ -7272,6 +7444,7 @@
   {
     "id": "W162",
     "name": "안티노리 티냐넬로",
+    "name_en": "Antinori Tignanello",
     "type": "red",
     "grape": [
       "Sangiovese",
@@ -7317,6 +7490,7 @@
   {
     "id": "W163",
     "name": "가야 바르바레스코",
+    "name_en": "Gaja Barbaresco",
     "type": "red",
     "grape": [
       "Nebbiolo"
@@ -7360,6 +7534,7 @@
   {
     "id": "W164",
     "name": "베가 시실리아 우니코",
+    "name_en": "Vega Sicilia Único",
     "type": "red",
     "grape": [
       "Tempranillo",
@@ -7404,6 +7579,7 @@
   {
     "id": "W165",
     "name": "마르케스 데 리스칼 레세르바",
+    "name_en": "Marqués de Riscal Reserva",
     "type": "red",
     "grape": [
       "Tempranillo"
@@ -7447,6 +7623,7 @@
   {
     "id": "W166",
     "name": "카테나 말벡",
+    "name_en": "Catena Malbec",
     "type": "red",
     "grape": [
       "Malbec"
@@ -7489,6 +7666,7 @@
   {
     "id": "W167",
     "name": "알마비바",
+    "name_en": "Almaviva",
     "type": "red",
     "grape": [
       "Cabernet Sauvignon",
@@ -7536,6 +7714,7 @@
   {
     "id": "W168",
     "name": "카농콥 피노타주",
+    "name_en": "Kanonkop Pinotage",
     "type": "red",
     "grape": [
       "Pinotage"
@@ -7578,6 +7757,7 @@
   {
     "id": "W169",
     "name": "DRC 로마네 콩티 그랑 크뤼",
+    "name_en": "Domaine de la Romanée-Conti Romanée-Conti Grand Cru",
     "type": "red",
     "grape": [
       "Pinot Noir"
@@ -7622,6 +7802,7 @@
   {
     "id": "W170",
     "name": "루이 자도 보졸레 빌라주",
+    "name_en": "Louis Jadot Beaujolais-Villages",
     "type": "red",
     "grape": [
       "Gamay"
@@ -7666,6 +7847,7 @@
   {
     "id": "W171",
     "name": "샤토 생 미셸 콜롬비아 밸리 리슬링",
+    "name_en": "Chateau Ste. Michelle Columbia Valley Riesling",
     "type": "white",
     "grape": [
       "Riesling"
@@ -7710,6 +7892,7 @@
   {
     "id": "W172",
     "name": "산타 마르게리타 피노 그리지오",
+    "name_en": "Santa Margherita Pinot Grigio",
     "type": "white",
     "grape": [
       "Pinot Grigio"
@@ -7753,6 +7936,7 @@
   {
     "id": "W173",
     "name": "트림바크 게뷔르츠트라미너",
+    "name_en": "Trimbach Gewurztraminer",
     "type": "white",
     "grape": [
       "Gewurztraminer"
@@ -7796,6 +7980,7 @@
   {
     "id": "W174",
     "name": "샤토 디켐",
+    "name_en": "Château d'Yquem",
     "type": "white",
     "grape": [
       "Semillon",
@@ -7840,6 +8025,7 @@
   {
     "id": "W175",
     "name": "미켈레 키아를로 니볼레 모스카토 다스티",
+    "name_en": "Michele Chiarlo Nivole Moscato d'Asti",
     "type": "sparkling",
     "grape": [
       "Muscat"
@@ -7882,6 +8068,7 @@
   {
     "id": "W176",
     "name": "돔 페리뇽",
+    "name_en": "Dom Pérignon",
     "type": "sparkling",
     "grape": [
       "Chardonnay",
@@ -7926,6 +8113,7 @@
   {
     "id": "W177",
     "name": "Nicolon Barbera d'Alba",
+    "name_en": "Nicolon Barbera d'Alba",
     "type": "red",
     "grape": [
       "Barbera"
@@ -7968,6 +8156,7 @@
   {
     "id": "W178",
     "name": "Langhe Nebbiolo",
+    "name_en": "Langhe Nebbiolo",
     "type": "red",
     "grape": [
       "Nebbiolo"
@@ -8010,6 +8199,7 @@
   {
     "id": "W179",
     "name": "Al Poggio Chardonnay di Toscana",
+    "name_en": "Al Poggio Chardonnay di Toscana",
     "type": "white",
     "grape": [
       "Chardonnay"
@@ -8053,6 +8243,7 @@
   {
     "id": "W180",
     "name": "Gabbiano Pinot Grigio",
+    "name_en": "Gabbiano Pinot Grigio",
     "type": "white",
     "grape": [
       "Pinot Grigio",
@@ -8097,6 +8288,7 @@
   {
     "id": "W181",
     "name": "Zinfandel",
+    "name_en": "Zinfandel",
     "type": "red",
     "grape": [
       "Zinfandel"
@@ -8137,6 +8329,7 @@
   {
     "id": "W182",
     "name": "La Primavera in Rosa Rosé Italia",
+    "name_en": "La Primavera in Rosa Rosé Italia",
     "type": "rose",
     "grape": [
       "Negroamaro",
@@ -8184,6 +8377,7 @@
   {
     "id": "W183",
     "name": "Müller Thurgau Alto Adige",
+    "name_en": "Müller Thurgau Alto Adige",
     "type": "white",
     "grape": [
       "Müller-Thurgau"
@@ -8216,6 +8410,7 @@
   {
     "id": "W184",
     "name": "Riserva Prêt-A-Porter",
+    "name_en": "Riserva Prêt-A-Porter",
     "type": "red",
     "grape": [
       "Corvina",
@@ -8261,6 +8456,7 @@
   {
     "id": "W185",
     "name": "Brachetto d'Acqui",
+    "name_en": "Brachetto d'Acqui",
     "type": "sparkling",
     "grape": [
       "Brachetto"
@@ -8293,6 +8489,7 @@
   {
     "id": "W186",
     "name": "Torgaio Toscana",
+    "name_en": "Torgaio Toscana",
     "type": "red",
     "grape": [
       "Sangiovese",
@@ -8337,6 +8534,7 @@
   {
     "id": "W187",
     "name": "Dulcis Moscato d'Asti",
+    "name_en": "Dulcis Moscato d'Asti",
     "type": "sparkling",
     "grape": [
       "Muscat/Moscato"
@@ -8378,6 +8576,7 @@
   {
     "id": "W188",
     "name": "Narin Barbaresco",
+    "name_en": "Narin Barbaresco",
     "type": "red",
     "grape": [
       "Nebbiolo"
@@ -8419,6 +8618,7 @@
   {
     "id": "W189",
     "name": "Solatio Moscato d'Asti",
+    "name_en": "Solatio Moscato d'Asti",
     "type": "white",
     "grape": [
       "Muscat/Moscato"
@@ -8461,6 +8661,7 @@
   {
     "id": "W190",
     "name": "Barbera d'Alba",
+    "name_en": "Barbera d'Alba",
     "type": "red",
     "grape": [
       "Barbera"
@@ -8504,6 +8705,7 @@
   {
     "id": "W191",
     "name": "Belcaro Vin Santo del Chianti Classico",
+    "name_en": "Belcaro Vin Santo del Chianti Classico",
     "type": "white",
     "grape": [
       "Trebbiano",
@@ -8537,6 +8739,7 @@
   {
     "id": "W192",
     "name": "Bardolino Classico",
+    "name_en": "Bardolino Classico",
     "type": "red",
     "grape": [
       "Corvina",
@@ -8581,6 +8784,7 @@
   {
     "id": "W193",
     "name": "Langhe Chardonnay",
+    "name_en": "Langhe Chardonnay",
     "type": "white",
     "grape": [
       "Chardonnay"
@@ -8626,6 +8830,7 @@
   {
     "id": "W194",
     "name": "Barolo Riserva",
+    "name_en": "Barolo Riserva",
     "type": "red",
     "grape": [
       "Nebbiolo"
@@ -8668,6 +8873,7 @@
   {
     "id": "W195",
     "name": "Barolo",
+    "name_en": "Barolo",
     "type": "red",
     "grape": [
       "Nebbiolo"
@@ -8709,6 +8915,7 @@
   {
     "id": "W196",
     "name": "Cerequio Barolo",
+    "name_en": "Cerequio Barolo",
     "type": "red",
     "grape": [
       "Nebbiolo"
@@ -8750,6 +8957,7 @@
   {
     "id": "W197",
     "name": "Fiano del Salento",
+    "name_en": "Fiano del Salento",
     "type": "white",
     "grape": [
       "Fiano"
@@ -8783,6 +8991,7 @@
   {
     "id": "W198",
     "name": "Manzoni Moscato Spumante",
+    "name_en": "Manzoni Moscato Spumante",
     "type": "sparkling",
     "grape": [
       "Raboso Piave",
@@ -8816,6 +9025,7 @@
   {
     "id": "W199",
     "name": "Fior di Vigna Dolce Rosso",
+    "name_en": "Fior di Vigna Dolce Rosso",
     "type": "red",
     "grape": [
       "Brachetto"
@@ -8845,6 +9055,7 @@
   {
     "id": "W200",
     "name": "Rare Cream Sherry Superior (Solera Reserva)",
+    "name_en": "Rare Cream Sherry Superior (Solera Reserva)",
     "type": "white",
     "grape": [
       "Palomino",
@@ -8878,6 +9089,7 @@
   {
     "id": "W201",
     "name": "Fino Eléctrico 3 Fases",
+    "name_en": "Fino Eléctrico 3 Fases",
     "type": "white",
     "grape": [
       "Pedro Ximenez"
@@ -8908,6 +9120,7 @@
   {
     "id": "W202",
     "name": "La Tinaja de Aranzazu",
+    "name_en": "La Tinaja de Aranzazu",
     "type": "white",
     "grape": [
       "Albariño"
@@ -8951,6 +9164,7 @@
   {
     "id": "W203",
     "name": "Coyam",
+    "name_en": "Coyam",
     "type": "red",
     "grape": [
       "Syrah/Shiraz",
@@ -9002,6 +9216,7 @@
   {
     "id": "W204",
     "name": "Las Mulas Reserva Sauvignon Blanc",
+    "name_en": "Las Mulas Reserva Sauvignon Blanc",
     "type": "white",
     "grape": [
       "Sauvignon Blanc"
@@ -9044,6 +9259,7 @@
   {
     "id": "W205",
     "name": "El Espiritu de Cachapoal Brut",
+    "name_en": "El Espiritu de Cachapoal Brut",
     "type": "sparkling",
     "grape": [
       "Chardonnay"
@@ -9087,6 +9303,7 @@
   {
     "id": "W206",
     "name": "Cabernet Franc",
+    "name_en": "Cabernet Franc",
     "type": "red",
     "grape": [
       "Cabernet Franc"
@@ -9131,6 +9348,7 @@
   {
     "id": "W207",
     "name": "Reserva Cabernet Franc",
+    "name_en": "Reserva Cabernet Franc",
     "type": "red",
     "grape": [
       "Cabernet Franc"
@@ -9175,6 +9393,7 @@
   {
     "id": "W208",
     "name": "Los Cardos Malbec",
+    "name_en": "Los Cardos Malbec",
     "type": "red",
     "grape": [
       "Malbec"
@@ -9219,6 +9438,7 @@
   {
     "id": "W209",
     "name": "Gran Malbec",
+    "name_en": "Gran Malbec",
     "type": "red",
     "grape": [
       "Malbec"
@@ -9261,6 +9481,7 @@
   {
     "id": "W210",
     "name": "Extra Brut Cuvée Spéciale Baron B",
+    "name_en": "Extra Brut Cuvée Spéciale Baron B",
     "type": "sparkling",
     "grape": [
       "Chardonnay",
@@ -9306,6 +9527,7 @@
   {
     "id": "W211",
     "name": "Unwooded Chardonnay",
+    "name_en": "Unwooded Chardonnay",
     "type": "white",
     "grape": [
       "Chardonnay"
@@ -9351,6 +9573,7 @@
   {
     "id": "W212",
     "name": "Cabernet Sauvignon-Shiraz",
+    "name_en": "Cabernet Sauvignon-Shiraz",
     "type": "red",
     "grape": [
       "Cabernet Sauvignon",
@@ -9394,6 +9617,7 @@
   {
     "id": "W213",
     "name": "The Visionary Cabernet Sauvignon",
+    "name_en": "The Visionary Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "Cabernet Sauvignon"
@@ -9436,6 +9660,7 @@
   {
     "id": "W214",
     "name": "Rocky Gully Cabernets",
+    "name_en": "Rocky Gully Cabernets",
     "type": "red",
     "grape": [
       "Cabernet Sauvignon",
@@ -9480,6 +9705,7 @@
   {
     "id": "W215",
     "name": "Haven Pinot Noir",
+    "name_en": "Haven Pinot Noir",
     "type": "red",
     "grape": [
       "Pinot Noir"
@@ -9523,6 +9749,7 @@
   {
     "id": "W216",
     "name": "King Estate Pinot Noir",
+    "name_en": "King Estate Pinot Noir",
     "type": "red",
     "grape": [
       "Pinot Noir"
@@ -9565,6 +9792,7 @@
   {
     "id": "W217",
     "name": "Estate Pinot Noir",
+    "name_en": "Estate Pinot Noir",
     "type": "red",
     "grape": [
       "Pinot Noir"
@@ -9608,6 +9836,7 @@
   {
     "id": "W218",
     "name": "Maggio Family Vineyards Old Vine Zinfandel",
+    "name_en": "Maggio Family Vineyards Old Vine Zinfandel",
     "type": "red",
     "grape": [
       "Zinfandel"
@@ -9649,6 +9878,7 @@
   {
     "id": "W219",
     "name": "Big Smooth Old Vine Zinfandel",
+    "name_en": "Big Smooth Old Vine Zinfandel",
     "type": "red",
     "grape": [
       "Zinfandel",
@@ -9693,6 +9923,7 @@
   {
     "id": "W220",
     "name": "Dry Creek Valley Zinfandel",
+    "name_en": "Dry Creek Valley Zinfandel",
     "type": "red",
     "grape": [
       "Zinfandel"
@@ -9734,6 +9965,7 @@
   {
     "id": "W221",
     "name": "Lauréne Pinot Noir",
+    "name_en": "Lauréne Pinot Noir",
     "type": "red",
     "grape": [
       "Pinot Noir"
@@ -9776,6 +10008,7 @@
   {
     "id": "W222",
     "name": "Coyote Canyon Reserve Syrah",
+    "name_en": "Coyote Canyon Reserve Syrah",
     "type": "red",
     "grape": [
       "Syrah/Shiraz"
@@ -9817,6 +10050,7 @@
   {
     "id": "W223",
     "name": "Rosé of Pinot Noir",
+    "name_en": "Rosé of Pinot Noir",
     "type": "rose",
     "grape": [
       "Pinot Noir"
@@ -9861,6 +10095,7 @@
   {
     "id": "W224",
     "name": "Van Ruiten Pinot Noir",
+    "name_en": "Van Ruiten Pinot Noir",
     "type": "red",
     "grape": [
       "Pinot Noir"
@@ -9904,6 +10139,7 @@
   {
     "id": "W225",
     "name": "Cabernet Sauvignon",
+    "name_en": "Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "Cabernet Sauvignon"
@@ -9946,6 +10182,7 @@
   {
     "id": "W226",
     "name": "Barrel Select Fumé Blanc",
+    "name_en": "Barrel Select Fumé Blanc",
     "type": "white",
     "grape": [
       "Sauvignon Blanc"
@@ -9988,6 +10225,7 @@
   {
     "id": "W227",
     "name": "Pedroni Vineyard Cabernet Franc",
+    "name_en": "Pedroni Vineyard Cabernet Franc",
     "type": "red",
     "grape": [
       "Cabernet Franc"
@@ -10031,6 +10269,7 @@
   {
     "id": "W228",
     "name": "Premiere Napa Valley Cabernet Sauvignon",
+    "name_en": "Premiere Napa Valley Cabernet Sauvignon",
     "type": "red",
     "grape": [
       "Cabernet Sauvignon",
@@ -10076,6 +10315,7 @@
   {
     "id": "W229",
     "name": "Private Reserve Riesling",
+    "name_en": "Private Reserve Riesling",
     "type": "white",
     "grape": [
       "Riesling"
@@ -10118,6 +10358,7 @@
   {
     "id": "W230",
     "name": "Matua Pinot Noir",
+    "name_en": "Matua Pinot Noir",
     "type": "red",
     "grape": [
       "Pinot Noir"
@@ -10161,6 +10402,7 @@
   {
     "id": "W231",
     "name": "Zweigelt",
+    "name_en": "Zweigelt",
     "type": "red",
     "grape": [
       "Zweigelt"
@@ -10192,6 +10434,7 @@
   {
     "id": "W232",
     "name": "Cuvée Alexander Rose de Pinot Extra Brut",
+    "name_en": "Cuvée Alexander Rose de Pinot Extra Brut",
     "type": "sparkling",
     "grape": [
       "Pinot Noir",
@@ -10235,6 +10478,7 @@
   {
     "id": "W233",
     "name": "Kormilitsa Red",
+    "name_en": "Kormilitsa Red",
     "type": "red",
     "grape": [
       "Cabernet Sauvignon",
@@ -10279,6 +10523,7 @@
   {
     "id": "W234",
     "name": "Select Rosé Brut",
+    "name_en": "Select Rosé Brut",
     "type": "sparkling",
     "grape": [
       "Pinot Blanc",
@@ -10324,6 +10569,7 @@
   {
     "id": "W235",
     "name": "Kallisto",
+    "name_en": "Kallisto",
     "type": "white",
     "grape": [
       "Assyrtiko",
@@ -10367,6 +10613,7 @@
   {
     "id": "W236",
     "name": "The Falcon Pinot Gris",
+    "name_en": "The Falcon Pinot Gris",
     "type": "white",
     "grape": [
       "Pinot Gris"

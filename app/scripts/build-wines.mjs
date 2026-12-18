@@ -107,6 +107,7 @@ const wines = lines.map((cells, i) => {
   return {
     id: r.id.trim(),
     name: r.name.trim(),
+    name_en: str(r.name_en ?? ''),
     type: str(r.type),
     grape: list(r.grape ?? ''),
     country: str(r.country ?? ''),

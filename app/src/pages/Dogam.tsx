@@ -15,7 +15,11 @@ const WINES = CATALOG.filter((w) => !w.sample).sort(
 const TYPES = TYPE_ORDER.filter((t) => WINES.some((w) => w.type === t))
 const SHORT: Record<WineType, string> = { red: '레드', white: '화이트', rose: '로제', sparkling: '스파클링', orange: '오렌지' }
 
-const norm = (s: string) => s.toLowerCase().replace(/\s+/g, '')
+const norm = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/[\u00c0-\u024f]/g, (c) => c.normalize('NFD').replace(/[\u0300-\u036f]/g, ''))
+    .replace(/\s+/g, '')
 
 function refPrice(w: Wine) {
   return w.price_krw != null ? `참고가 약 ${w.price_krw.toLocaleString('ko-KR')}원` : '참고가 없음'
@@ -32,7 +36,7 @@ function Dogam({ onBack }: Props) {
     return WINES.filter(
       (w) =>
         (!type || w.type === type) &&
-        (!q || norm([w.name, w.grape.join(' '), w.country ?? '', w.region ?? ''].join(' ')).includes(q)),
+        (!q || norm([w.name, w.name_en ?? '', w.grape.join(' '), w.country ?? '', w.region ?? ''].join(' ')).includes(q)),
     )
   }, [query, type])
 
@@ -81,6 +85,11 @@ function Dogam({ onBack }: Props) {
                   >
                     <span className={`badge ${typeClass({ info: w })}`}>{typeLabel({ info: w })}</span>
                     <span className="dogam__name">{w.name}</span>
+                    {w.name_en && w.name_en !== w.name && (
+                      <span className="dogam__en" lang="en">
+                        {w.name_en}
+                      </span>
+                    )}
                     {origin && <span className="dogam__meta">{origin}</span>}
                     <span className="dogam__price">{refPrice(w)}</span>
                   </button>

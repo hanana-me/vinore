@@ -17,6 +17,7 @@
 |---|---|---|
 | `id` | 와인 고유 번호 (겹치면 안 됨) | 예: `w-0001` |
 | `name` | 제품명 (라벨에 적힌 이름) | 자유 |
+| `name_en` | 영문 제품명 | 라벨의 영문 이름. 예: `Montes Alpha Cabernet Sauvignon` |
 | `type` | 종류 | `red` `white` `rose` `sparkling` `orange` |
 | `grape` | 품종 | 예: `Pinot Noir` · 여러 개면 `Chardonnay\|Pinot Noir` |
 | `country` · `region` | 생산 국가 · 지역 | 예: `프랑스` · `부르고뉴` |
@@ -80,5 +81,12 @@ npm run wines --prefix app
 - `occasion_tags`: 영우 데이터와 같은 공식(`recommend.py`의 기분 점수 상위 2개)으로 계산했다. 맛 점수가 빈 와인(15병)은 계산하지 않았다.
 - `price_krw`: 원화 가격이 있는 와인만 넣었다. 승표 와인 가격은 외화라 넣지 않았다. `daily`·`premium`은 원화가 없으면 승표 자료의 시장 포지셔닝(데일리 / 아이콘·프리미엄)으로 정했다.
 - `vintage`: 연도 하나로 확인된 와인만 넣었다.
+
+### 영문 이름 (`name_en`)
+
+- `W001`~`W113`: 앱용 데이터의 라벨 영문명. 한글 이름과 맞지 않던 6병은 판매처·생산자 자료로 확인해 고쳤다 — `W004` San Marzano Collezione Cinquanta, `W008` Suscol(원본 Soscol), `W017` Les Saugettes(원본 Bourgogne Chardonnay), `W058` Icauna Chablis(원본 Equana), `W073` Dr. L Riesling, `W082` Château d'Anglès.
+- `W114`~`W236`: 통합 와인 자료의 영문명 (같은 이름은 생산자명을 붙인 이름).
+- `sample-01`~`sample-12`: 예시(가상) 와인이라 한글 이름을 옮긴 가상 영문명.
+- 확인 필요: `W007`의 한글 이름 앞부분 '트레져'에 해당하는 영문을 찾지 못해 원본 영문명(Vincenzo Amarone della Valpolicella)을 그대로 두었다.
 
 > 확인 필요: 66병 중 59병의 맛 점수는 원본에서 '품종·스타일 기준 추정'(나머지 7병은 판매처 맛 차트)이다. 이 표에는 아직 추정값과 확인값을 나누는 열이 없다 (`prd.md` 7.7절 — 일반적 특성과 개별 제품 특성을 구분해 관리).

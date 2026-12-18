@@ -8,6 +8,8 @@ export type BodyLevel = 'light' | 'medium' | 'full'
 export type Wine = {
   id: string
   name: string
+  /** 영문 이름 (라벨 대조용) */
+  name_en: string | null
   type: WineType | null
   grape: string[]
   country: string | null

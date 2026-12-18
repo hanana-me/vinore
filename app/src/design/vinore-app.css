@@ -147,7 +147,7 @@
 .vinore-theme .dogam__item { border: 1px solid var(--vn-line); border-radius: var(--vn-radius-card); background: var(--vn-glass); overflow: hidden; }
 .vinore-theme .dogam__item.is-open { border-color: var(--vn-highlight); }
 .vinore-theme .dogam__row {
-  display: grid; grid-template-columns: 1fr auto; grid-template-areas: "badge price" "name name" "meta meta";
+  display: grid; grid-template-columns: 1fr auto; grid-template-areas: "badge price" "name name" "en en" "meta meta";
   gap: 2px 8px; width: 100%; padding: 10px 12px; border: 0; background: none; color: var(--vn-ink); text-align: left; cursor: pointer;
   transition: background .18s ease;
 }
@@ -161,3 +161,4 @@
 .vinore-theme .dogam__facts { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0; font-size: 13px; }
 .vinore-theme .dogam__facts dt { color: var(--vn-muted); }
 .vinore-theme .dogam__facts dd { margin: 0; overflow-wrap: anywhere; }
+.vinore-theme .dogam__en { grid-area: en; color: var(--vn-muted); font: italic 13px/1.35 var(--vn-font-brand); overflow-wrap: anywhere; }

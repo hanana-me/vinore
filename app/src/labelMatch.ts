@@ -9,10 +9,14 @@ export const MATCH_MARGIN = 0.08
 
 /** 대소문자·띄어쓰기·문장부호를 지운다 */
 export function normalizeLabel(s: string) {
-  return s
-    .toLowerCase()
-    .normalize('NFC')
-    .replace(/[\s·・\-_'"’.,()/&]/g, '')
+  return (
+    s
+      .toLowerCase()
+      .normalize('NFC')
+      // 영문 악센트만 없앤다 (한글은 자모로 쪼개지 않도록 라틴 글자에만 적용)
+      .replace(/[\u00c0-\u024f]/g, (c) => c.normalize('NFD').replace(/[\u0300-\u036f]/g, ''))
+      .replace(/[\s·・\-_'"’.,()/&]/g, '')
+  )
 }
 
 function bigrams(s: string) {
@@ -49,12 +53,16 @@ export function labelSimilarity(label: string, name: string) {
 export type LabelMatch<T> = { item: T | null; score: number; runnerUp: number }
 
 /** 가장 비슷한 1개. 기준(0.6)에 못 미치거나 2위와 차이가 작으면 연결하지 않는다 */
-export function matchLabel<T extends { name: string }>(label: string, items: readonly T[]): LabelMatch<T> {
+export function matchLabel<T extends { name: string; name_en?: string | null }>(
+  label: string,
+  items: readonly T[],
+): LabelMatch<T> {
   let best: T | null = null
   let score = 0
   let runnerUp = 0
   for (const item of items) {
-    const s = labelSimilarity(label, item.name)
+    // 한글 이름과 영문 이름 중 더 비슷한 쪽 (prd 8.1.1)
+    const s = Math.max(labelSimilarity(label, item.name), item.name_en ? labelSimilarity(label, item.name_en) : 0)
     if (s > score) {
       runnerUp = score
       score = s
@@ -63,6 +71,8 @@ export function matchLabel<T extends { name: string }>(label: string, items: rea
       runnerUp = s
     }
   }
-  const ok = best != null && score >= MATCH_MIN && score - runnerUp >= MATCH_MARGIN
+  // 이름이 그대로 같으면(1점) 연결, 아니면 기준 이상 + 2위와 충분히 차이 날 때만
+  const exact = score === 1 && runnerUp < 1
+  const ok = best != null && (exact || (score >= MATCH_MIN && score - runnerUp >= MATCH_MARGIN))
   return { item: ok ? best : null, score, runnerUp }
 }
