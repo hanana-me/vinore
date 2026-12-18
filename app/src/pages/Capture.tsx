@@ -2,12 +2,13 @@ import { useEffect, useRef, useState } from 'react'
 import TopBar from '../components/TopBar.tsx'
 import { track } from '../events.ts'
 import type { Mode } from '../App.tsx'
+import { MAX_PHOTOS } from '../recognize.ts'
 
 type Props = {
   mode: Mode
   onBack: () => void
-  /** photo가 null이면 예시 진열장으로 체험 */
-  onNext: (photo: File | null) => void
+  /** photos가 null이면 예시 진열장으로 체험 */
+  onNext: (photos: File[] | null) => void
 }
 
 const TITLE: Record<Mode, string> = {
@@ -15,29 +16,26 @@ const TITLE: Record<Mode, string> = {
   find: '와인 찾기',
 }
 
-/** ② 촬영 — 카메라로 찍거나 앨범에서 골라 사진 1장을 미리 본다 */
+/** ② 촬영 — 카메라로 1장 찍거나 앨범에서 최대 5장 골라 미리 본다 (prd.md 8.1.2) */
 function Capture({ mode, onBack, onNext }: Props) {
   const cameraInput = useRef<HTMLInputElement>(null)
   const albumInput = useRef<HTMLInputElement>(null)
-  const [selected, setSelected] = useState<{ file: File; url: string } | null>(null)
-  const photo = selected?.file ?? null
-  const previewUrl = selected?.url ?? null
+  const [selected, setSelected] = useState<{ files: File[]; urls: string[]; dropped: number } | null>(null)
+  const photos = selected?.files ?? null
 
   // 미리보기 주소는 사진이 바뀌거나 화면을 떠날 때 정리한다
   useEffect(() => {
-    if (!previewUrl) return
-    return () => URL.revokeObjectURL(previewUrl)
-  }, [previewUrl])
+    if (!selected) return
+    return () => selected.urls.forEach((u) => URL.revokeObjectURL(u))
+  }, [selected])
 
-  const setPhoto = (file: File | null) =>
-    setSelected(file ? { file, url: URL.createObjectURL(file) } : null)
-
-  const handleFile = (event: React.ChangeEvent<HTMLInputElement>) => {
-    const file = event.target.files?.[0]
+  const handleFiles = (event: React.ChangeEvent<HTMLInputElement>) => {
+    const images = [...(event.target.files ?? [])].filter((f) => f.type.startsWith('image/'))
     event.target.value = '' // 같은 사진을 다시 골라도 반응하도록
-    if (!file || !file.type.startsWith('image/')) return
-    setPhoto(file)
-    track('photo_captured', { mode, size: file.size, type: file.type })
+    if (images.length === 0) return
+    const files = images.slice(0, MAX_PHOTOS)
+    setSelected({ files, urls: files.map((f) => URL.createObjectURL(f)), dropped: images.length - files.length })
+    track('photo_captured', { mode, count: files.length, size: files.reduce((n, f) => n + f.size, 0) })
   }
 
   return (
@@ -45,8 +43,22 @@ function Capture({ mode, onBack, onNext }: Props) {
       <TopBar title={TITLE[mode]} onBack={onBack} backLabel="홈으로" />
 
       <section className="capture__body">
-        {previewUrl ? (
-          <img className="capture__preview" src={previewUrl} alt="찍은 진열장 사진" />
+        {selected && selected.urls.length === 1 ? (
+          <img className="capture__preview" src={selected.urls[0]} alt="찍은 진열장 사진" />
+        ) : selected ? (
+          <div className="capture__multi">
+            <ul className="capture__grid">
+              {selected.urls.map((url, i) => (
+                <li key={url}>
+                  <img src={url} alt={`고른 진열장 사진 ${i + 1}`} />
+                </li>
+              ))}
+            </ul>
+            <p className="capture__count">
+              사진 {selected.files.length}장
+              {selected.dropped > 0 && ` · 한 번에 ${MAX_PHOTOS}장까지라 앞의 ${MAX_PHOTOS}장만 써요`}
+            </p>
+          </div>
         ) : (
           <div className="capture__empty">
             <p className="capture__guide">
@@ -58,19 +70,21 @@ function Capture({ mode, onBack, onNext }: Props) {
       </section>
 
       <div className="capture__actions">
-        {photo ? (
+        {photos ? (
           <>
             <button
               type="button"
               className="action action--primary action--center"
-              onClick={() => onNext(photo)}
+              onClick={() => onNext(photos)}
             >
-              <span className="action__title">이 사진으로 할게요</span>
+              <span className="action__title">
+                {photos.length > 1 ? `이 사진 ${photos.length}장으로 할게요` : '이 사진으로 할게요'}
+              </span>
             </button>
             <button
               type="button"
               className="action action--secondary action--center"
-              onClick={() => setPhoto(null)}
+              onClick={() => setSelected(null)}
             >
               <span className="action__title">다시 찍기</span>
             </button>
@@ -104,9 +118,9 @@ function Capture({ mode, onBack, onNext }: Props) {
         accept="image/*"
         capture="environment"
         hidden
-        onChange={handleFile}
+        onChange={handleFiles}
       />
-      <input ref={albumInput} type="file" accept="image/*" hidden onChange={handleFile} />
+      <input ref={albumInput} type="file" accept="image/*" multiple hidden onChange={handleFiles} />
     </main>
   )
 }

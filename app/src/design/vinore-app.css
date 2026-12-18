@@ -163,3 +163,13 @@
 .vinore-theme .dogam__facts dt { color: var(--vn-muted); }
 .vinore-theme .dogam__facts dd { margin: 0; overflow-wrap: anywhere; }
 .vinore-theme .dogam__en { grid-area: en; color: var(--vn-muted); font: italic 13px/1.35 var(--vn-font-brand); overflow-wrap: anywhere; }
+
+/* 사진 글자 일부로 추정한 병 — 근거 글자 (prd.md 8.1.2) */
+.vinore-theme .guess { display: block; margin-top: 2px; color: var(--vn-muted); font: 400 12px/1.45 var(--vn-font-body); overflow-wrap: anywhere; }
+
+/* 촬영: 앨범에서 여러 장 고른 미리보기 (prd.md 8.1.2) */
+.vinore-theme .capture__multi { width: 100%; display: grid; align-content: center; gap: var(--vn-space-s); }
+.vinore-theme .capture__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--vn-space-s); }
+.vinore-theme .capture__grid li:only-child, .vinore-theme .capture__grid li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.vinore-theme .capture__grid img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--vn-line); border-radius: 12px; background: var(--vn-bg); }
+.vinore-theme .capture__count { margin: 0; text-align: center; color: var(--vn-muted); font-size: 13px; }

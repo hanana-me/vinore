@@ -2,9 +2,10 @@ import { useState } from 'react'
 import PhotoBoxes from '../components/PhotoBoxes.tsx'
 import TopBar from '../components/TopBar.tsx'
 import SampleNotice from '../components/SampleNotice.tsx'
+import { GuessLine, GuessNotice } from '../components/GuessNote.tsx'
 import { track } from '../events.ts'
 import type { Scan } from '../recognize.ts'
-import { formatPrice, typeClass, typeLabel } from '../types.ts'
+import { priceText, typeClass, typeLabel } from '../types.ts'
 
 type Props = {
   scan: Scan
@@ -39,6 +40,7 @@ function Find({ scan, onBack, onRecommend }: Props) {
 
       <section className="result__body">
         {isSample && <SampleNotice />}
+        {scan.isGuess && <GuessNotice />}
         <h1 className="result__heading">이 진열장에서 와인 {wines.length}병을 찾았어요</h1>
 
         <ul className="winelist">
@@ -50,9 +52,12 @@ function Find({ scan, onBack, onRecommend }: Props) {
                 onClick={() => locate(wine.id)}
               >
                 <span className={`badge ${typeClass(wine)}`}>{typeLabel(wine)}</span>
-                <span className="winerow__name">{wine.info?.name ?? wine.name}</span>
+                <span className="winerow__name">
+                  {wine.info?.name ?? wine.name}
+                  <GuessLine wine={wine} />
+                </span>
                 <span className={wine.priceVisible ? 'winerow__price' : 'winerow__price winerow__price--unknown'}>
-                  {formatPrice(wine.price)}
+                  {priceText(wine)}
                 </span>
               </button>
             </li>

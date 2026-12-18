@@ -99,11 +99,11 @@ function App() {
   const nav = useNavigator()
   const { screen } = nav
 
-  const startScan = async (mode: Mode, photo: File | null) => {
+  const startScan = async (mode: Mode, photos: File[] | null) => {
     const token = Date.now()
     nav.push({ name: 'scanning', token }) // 결과에서 뒤로 가면 촬영 화면으로
     try {
-      const scan = await recognize(photo)
+      const scan = await recognize(photos)
       track('wines_detected', { mode, count: scan.wines.length, sample: scan.isSample })
       if (scan.wines.length === 0) throw new Error('no wines')
       nav.replaceScan(token, mode === 'find' ? { name: 'find', scan } : { name: 'questions', scan })
@@ -120,7 +120,7 @@ function App() {
         <Capture
           mode={screen.mode}
           onBack={() => nav.back()}
-          onNext={(photo) => startScan(screen.mode, photo)}
+          onNext={(photos) => startScan(screen.mode, photos)}
         />
       )
     case 'scanning':

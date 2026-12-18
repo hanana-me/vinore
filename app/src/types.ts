@@ -45,7 +45,16 @@ export type Bottle = {
   /** 사진 속 가격표 가격 */
   price: number | null
   priceVisible: boolean
+  /** 가격표를 못 읽어 와인 정보 표의 참고가를 쓴 경우 (prd.md 4절) */
+  priceRef?: boolean
   box: Box
+  /** 사진 글자 일부로 추정한 병 (prd.md 8.1.2) */
+  guess?: {
+    /** 근거가 된 사진 속 글자 */
+    evidence: string[]
+    /** 구분이 안 되는 다른 후보 와인 이름 */
+    others: string[]
+  }
 }
 
 export type Recognition = {
@@ -79,4 +88,11 @@ export function typeClass(w: { info: Wine | null }) {
 export function formatPrice(price: number | null, approx = false) {
   if (price == null) return '가격 미확인'
   return `${approx ? '약 ' : ''}${price.toLocaleString('ko-KR')}원`
+}
+
+/** 가격 표시 — 가격표를 못 읽어 참고가를 쓴 경우 구분 (prd.md 4절) */
+export function priceText(wine: Pick<ShelfWine, 'price' | 'priceRef'>, approx = false) {
+  if (wine.price == null) return '가격 미확인'
+  const won = wine.price.toLocaleString('ko-KR')
+  return wine.priceRef ? `참고가 약 ${won}원` : `${approx ? '약 ' : ''}${won}원`
 }

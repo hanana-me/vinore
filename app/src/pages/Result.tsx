@@ -3,12 +3,13 @@ import BottleThumb from '../components/BottleThumb.tsx'
 import ConditionNotice from '../components/ConditionNotice.tsx'
 import PhotoBoxes from '../components/PhotoBoxes.tsx'
 import SampleNotice from '../components/SampleNotice.tsx'
+import { GuessLine, GuessNotice } from '../components/GuessNote.tsx'
 import TopBar from '../components/TopBar.tsx'
 import { track } from '../events.ts'
 import { optionLabel, type Answers } from '../questions.ts'
 import type { Scan } from '../recognize.ts'
 import { FOOD_LABEL, tasteLines, type RecommendResult } from '../recommend.ts'
-import { formatPrice, typeClass, typeLabel, type ShelfWine } from '../types.ts'
+import { priceText, typeClass, typeLabel, type ShelfWine } from '../types.ts'
 
 type Props = {
   scan: Scan
@@ -78,6 +79,7 @@ function Result({ scan, rec, answers, onBack, onRetry, onHome, onAdjust }: Props
 
       <section className="result__body">
         {isSample && <SampleNotice />}
+        {scan.isGuess && <GuessNotice />}
 
         <h1 className="result__heading">
           {rec.picks.length === 0
@@ -115,9 +117,10 @@ function Result({ scan, rec, answers, onBack, onRetry, onHome, onAdjust }: Props
                   <span className="card__main">
                     <span className="card__head">
                       <span className={`badge ${typeClass(wine)}`}>{typeLabel(wine)}</span>
-                      <span className="card__price">{formatPrice(wine.price, true)}</span>
+                      <span className="card__price">{priceText(wine, true)}</span>
                     </span>
                     <span className="card__name">{info?.name ?? wine.name}</span>
+                    <GuessLine wine={wine} />
                     {(origin || info?.grape.length) && (
                       <span className="card__meta">
                         {[origin, info?.grape.join(', '), info?.abv === 0 ? '무알코올 (0.0%)' : info?.abv != null ? `${info.abv}%` : null]
