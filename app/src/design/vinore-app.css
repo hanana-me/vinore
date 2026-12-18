@@ -1,0 +1,30 @@
+/* 디자인 키트 이후에 추가된 앱 요소를 같은 디자인으로 맞추는 보완 스타일.
+   (키트 v1.1의 어댑터 vinore-legacy.css 에 없는 클래스만) 값은 tokens.json → --vn-* 변수. */
+
+/* 종류 배지: 키트에 없는 오렌지·디저트 */
+.vinore-theme .badge--orange { --vn-type: var(--vn-orange); }
+.vinore-theme .badge--dessert { --vn-type: var(--vn-sweet); }
+
+/* 인식 중 화면: 키트의 따르기 그래픽 */
+.vinore-theme .scanning.vn-loading { display: flex; flex-direction: column; }
+
+/* 질문 화면: 키트 칩을 질문 본문 폭에 맞춤 */
+.vinore-theme .question__body .vn-chip-grid--single .vn-chip { width: 100%; }
+
+/* 추천 카드: 병 이미지 · 원산지 · 맛 요약 · 음식 */
+.vinore-theme .card__side { flex: none; display: flex; flex-direction: column; align-items: center; gap: var(--vn-space-xs); }
+.vinore-theme .thumb {
+  display: block; width: 52px; height: 112px;
+  border: 1px solid var(--vn-line); border-radius: 10px; background: var(--vn-bg);
+}
+.vinore-theme .card__meta { color: var(--vn-muted); font-size: 12px; line-height: 1.45; }
+.vinore-theme .card__taste { display: flex; flex-wrap: wrap; gap: 4px 6px; color: var(--vn-ink); }
+.vinore-theme .card__taste span {
+  padding: 2px 9px; border: 1px solid var(--vn-line); border-radius: var(--vn-radius-pill);
+  background: var(--vn-glass); font-size: 12px; line-height: 1.5;
+}
+.vinore-theme .card__reason { color: var(--vn-highlight); }
+.vinore-theme .card__food { color: var(--vn-muted); font-size: 12px; }
+
+/* 결과 하단 버튼 */
+.vinore-theme .result__body > .action { margin-top: 2px; }

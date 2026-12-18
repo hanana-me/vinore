@@ -340,6 +340,13 @@ const NIGHT_PHRASE: Record<Night, string> = {
   casual: '편안한 저녁',
 }
 
+/** 받침 유무에 따라 '와/과'를 붙인다 */
+function withAnd(word: string) {
+  const code = word.charCodeAt(word.length - 1) - 0xac00
+  const hasFinal = code >= 0 && code <= 11171 && code % 28 !== 0
+  return `${word}${hasFinal ? '과' : '와'}`
+}
+
 /** 7.11 — 적합도가 높은 요소로 추천 이유를 만든다 (확인된 데이터만 사용) */
 function reasonFor(w: Wine | null, fits: Recommendation['fits'], a: Answers, rank: number) {
   if (!w) return '와인 정보를 준비하고 있어요.'
@@ -357,7 +364,7 @@ function reasonFor(w: Wine | null, fits: Recommendation['fits'], a: Answers, ran
   if (fits.food === 1 && a.food === 'none') {
     parts.push('음식 없이 와인만 즐기기에도 좋아요.')
   } else if (fits.food === 1 && a.food && a.food !== 'undecided') {
-    parts.push(`${FOOD_LABEL[a.food]}와 함께 즐기기 좋아요.`)
+    parts.push(`${withAnd(FOOD_LABEL[a.food])} 함께 즐기기 좋아요.`)
   }
   if (fits.night === 1 && a.night) parts.push(`${NIGHT_PHRASE[a.night]}에 잘 어울려요.`)
 

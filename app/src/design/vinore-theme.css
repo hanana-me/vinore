@@ -1,0 +1,190 @@
+/* Vinore Wine Glass design system v1.1 — 디자인 키트 원본 (값은 tokens.json) */
+/* Import after the application's base CSS. Add .vinore-theme to the HTML element
+   or the root wrapper. Existing app data, routes, and event handlers stay intact. */
+.vinore-theme {
+  /* 색·글꼴·간격 값(--vn-bg ~ --vn-touch)은 docs/tokens.json → src/theme.ts 가 넣어 준다. */
+  --vn-glass: rgba(255, 211, 223, .075);
+  --vn-glass-strong: rgba(255, 211, 223, .13);
+  --vn-screen-min-height: 100dvh;
+  --vn-bg-grad:
+    radial-gradient(ellipse at 23% 14%, rgba(111, 28, 50, .46), transparent 43%),
+    radial-gradient(ellipse at 84% 88%, rgba(112, 24, 48, .44), transparent 42%),
+    linear-gradient(165deg, #280d1a 0%, #19090f 56%, #240b16 100%);
+  --vn-glass-grad: linear-gradient(155deg, rgba(255,220,230,.105),rgba(121,50,71,.11));
+  --vn-action-grad: linear-gradient(175deg, var(--vn-accent-top) 0%, var(--vn-accent) 48%, var(--vn-accent-bottom) 100%);
+  --vn-selected-grad: linear-gradient(165deg,var(--vn-selected-top),var(--vn-selected-bottom));
+
+  color: var(--vn-ink);
+  color-scheme: dark;
+  background: var(--vn-bg);
+  font: 400 15px/1.55 var(--vn-font-body);
+  letter-spacing: -.01em;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+html.vinore-theme, html.vinore-theme body {
+  min-height: 100%;
+  margin: 0;
+  background: #14090d;
+}
+.vinore-theme *, .vinore-theme *::before, .vinore-theme *::after { box-sizing: border-box; }
+html.vinore-theme #root {
+  display: flex;
+  flex-direction: column;
+  min-height: var(--vn-screen-min-height);
+  width: 100%;
+  max-width: var(--vn-content-max);
+  margin-inline: auto;
+  background: var(--vn-bg-grad);
+  color: var(--vn-ink);
+  font: 400 15px/1.55 var(--vn-font-body);
+}
+.vinore-theme .vn-screen {
+  min-height: var(--vn-screen-min-height);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  padding: max(22px, env(safe-area-inset-top)) 24px calc(24px + env(safe-area-inset-bottom));
+  background: var(--vn-bg-grad);
+  color: var(--vn-ink);
+}
+.vinore-theme button, .vinore-theme input { font: inherit; color: inherit; }
+.vinore-theme :where(button, a, input, [tabindex]):focus-visible {
+  outline: 3px solid var(--vn-highlight);
+  outline-offset: 3px;
+}
+.vinore-theme button:disabled { opacity: .5; cursor: not-allowed; }
+.vinore-theme .vn-brand {
+  color: var(--vn-ink);
+  font: italic 500 clamp(36px, 10vw, 52px)/.98 var(--vn-font-brand);
+  letter-spacing: -.055em;
+  margin: 0;
+}
+.vinore-theme .vn-brand--large { font-size: clamp(68px, 20vw, 90px); }
+.vinore-theme .vn-heading {
+  margin: 0;
+  font: 500 25px/1.45 var(--vn-font-head);
+  letter-spacing: -.035em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.vinore-theme .vn-copy {
+  margin: 0;
+  color: var(--vn-muted);
+  font-size: 15px;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+.vinore-theme .vn-glass {
+  border: 1px solid var(--vn-line);
+  border-radius: var(--vn-radius-card);
+  background: var(--vn-glass-grad);
+  box-shadow: inset 0 1px 0 rgba(255, 235, 239, .035);
+  /* The translucent background is the fallback on browsers without blur. */
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+.vinore-theme .vn-button, .vinore-theme .vn-chip {
+  border: 1px solid var(--vn-line);
+  min-height: var(--vn-touch);
+  border-radius: var(--vn-radius-pill);
+  padding: 12px 20px;
+  background: var(--vn-glass-grad);
+  color: var(--vn-ink);
+  text-align: center;
+  font: 500 16px/1.4 var(--vn-font-body);
+  cursor: pointer;
+  transition: background .18s ease, border-color .18s ease, transform .15s ease;
+  overflow-wrap: break-word;
+  word-break: keep-all;
+}
+.vinore-theme .vn-button { display: flex; width: 100%; flex-direction: column; align-items: center; justify-content: center; gap: 3px; }
+.vinore-theme .vn-button--primary {
+  background: var(--vn-action-grad);
+  border-color: #a45164;
+  box-shadow: inset 0 1px 0 rgba(255,235,239,.13), 0 6px 16px rgba(9,0,5,.16);
+}
+.vinore-theme .vn-button__title { font: 500 18px/1.4 var(--vn-font-head); }
+.vinore-theme .vn-button__description { color: var(--vn-ink); font-size: 13px; line-height: 1.4; }
+.vinore-theme .vn-chip:is(.is-selected,[aria-pressed="true"],[aria-checked="true"]) {
+  background: var(--vn-selected-grad);
+  color: var(--vn-selected-ink);
+  border-color: #edb5c0;
+}
+.vinore-theme .vn-button:not(:disabled):active, .vinore-theme .vn-chip:not(:disabled):active { transform: scale(.985); }
+.vinore-theme .vn-link { background: none; border: 0; color: var(--vn-ink); padding: 11px 16px; min-height: 44px; font-size: 14px; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.vinore-theme .vn-pill { border: 1px solid var(--vn-line); border-radius: var(--vn-radius-pill); padding: 4px 10px; color: var(--vn-muted); background: var(--vn-glass); font-size: 12px; }
+.vinore-theme .vn-stack { display: flex; flex-direction: column; gap: 12px; }
+.vinore-theme .vn-chip-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+.vinore-theme .vn-chip-grid--single { grid-template-columns: 1fr; }
+.vinore-theme .vn-topbar {
+  display: grid; grid-template-columns: 44px minmax(0,1fr) 44px; align-items: center;
+  min-height: 56px; text-align: center; padding-inline: 12px;
+}
+.vinore-theme .vn-topbar__title { margin: 0; font: 500 19px/1.35 var(--vn-font-head); }
+.vinore-theme .vn-topbar__back { border: 0; background: transparent; min-width: 44px; min-height: 44px; font-size: 24px; cursor: pointer; }
+.vinore-theme .vn-progress { display: flex; align-items: center; gap: 14px; }
+.vinore-theme .vn-progress__track { height: 7px; flex: 1; background: rgba(255,227,233,.14); border-radius: 20px; overflow: hidden; }
+.vinore-theme .vn-progress__bar { height: 100%; background: var(--vn-selected-grad); border-radius: inherit; transition: width .25s ease; }
+.vinore-theme .vn-progress__label { font-size: 13px; font-variant-numeric: tabular-nums; }
+.vinore-theme .vn-art { display: block; color: var(--vn-art-ink); overflow: visible; flex: none; }
+.vinore-theme .vn-wine-glass { width: 96px; height: auto; }
+.vinore-theme .vn-wine-bottle { width: 60px; height: auto; }
+.vinore-theme .vn-pour { width: min(100%, 236px); height: auto; }
+.vinore-theme .vn-stream { stroke-dasharray: 100; stroke-dashoffset: 100; animation: vn-stream 2.4s ease-in-out infinite; }
+.vinore-theme .vn-liquid--animated { transform-box: fill-box; transform-origin: center bottom; animation: vn-fill 2.4s ease-in-out infinite; }
+.vinore-theme .vn-loading-dots { display: flex; justify-content: center; gap: 8px; }
+.vinore-theme .vn-loading-dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--vn-highlight); animation: vn-dot 1.2s ease-in-out infinite; }
+.vinore-theme .vn-loading-dots span:nth-child(2) { animation-delay: .18s; }
+.vinore-theme .vn-loading-dots span:nth-child(3) { animation-delay: .36s; }
+.vinore-theme .vn-loading { align-items: center; justify-content: center; gap: 20px; text-align: center; }
+.vinore-theme .vn-loading__message { margin: 0; font: 500 22px/1.55 var(--vn-font-head); white-space: pre-line; word-break: keep-all; }
+.vinore-theme .vn-splash {
+  text-align: center; align-items: center; justify-content: center; gap: 20px;
+  animation: vn-fade .45s ease both;
+}
+.vinore-theme .vn-splash__meaning { margin: 0; font: italic 500 16px/1.6 var(--vn-font-brand); color: var(--vn-ink); }
+.vinore-theme .vn-splash__meaning span { font: 400 13px/1.4 var(--vn-font-body); font-style: normal; }
+.vinore-theme .vn-splash__rule { width: 36px; height: 1px; background: var(--vn-muted); opacity: .8; }
+.vinore-theme .vn-splash__phrase { margin: 0; font: 500 20px/1.65 var(--vn-font-head); word-break: keep-all; white-space: pre-line; }
+.vinore-theme .vn-splash .vn-wine-glass { width: 94px; margin-top: 8px; }
+@keyframes vn-stream { 0% { stroke-dashoffset: 100; opacity: 0; } 18%, 78% { stroke-dashoffset: 0; opacity: 1; } 92%,100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes vn-fill { 0%,12% { transform: scaleY(.12); } 78%,95% { transform: scaleY(1); } 100% { transform: scaleY(.12); } }
+@keyframes vn-dot { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+@keyframes vn-fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) {
+  .vinore-theme *, .vinore-theme *::before, .vinore-theme *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  .vinore-theme .vn-stream { stroke-dashoffset: 0; opacity: 1; animation: none !important; }
+  .vinore-theme .vn-liquid--animated { transform: none; animation: none !important; }
+  .vinore-theme .vn-loading-dots span { opacity: .8; animation: none !important; }
+}
+@media (max-width: 340px) {
+  .vinore-theme .vn-screen { padding-inline: 18px; }
+  .vinore-theme .vn-heading { font-size: 22px; }
+  .vinore-theme .vn-chip { padding-inline: 12px; }
+}
+
+/* Exceptional states: reuse wine illustration, ivory text, glass card and rose actions. */
+.vinore-theme .vn-state { padding: 0 24px calc(24px + env(safe-area-inset-bottom)); }
+.vinore-theme .vn-state > .vn-topbar { margin-inline: -12px; }
+.vinore-theme .vn-state__body { flex: 1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:24px; padding: 20px 0 28px; }
+.vinore-theme .vn-state__illustration { width:150px; height:144px; position:relative; display:grid; place-items:center; }
+.vinore-theme .vn-state__illustration .vn-wine-bottle { width:46px; }
+.vinore-theme .vn-state__corner { position:absolute; width:25px; height:25px; border:solid var(--vn-art-ink); border-width:0; }
+.vinore-theme .vn-state__corner--tl { top:0;left:0;border-top-width:2px;border-left-width:2px;border-top-left-radius:8px; }
+.vinore-theme .vn-state__corner--tr { top:0;right:0;border-top-width:2px;border-right-width:2px;border-top-right-radius:8px; }
+.vinore-theme .vn-state__corner--bl { bottom:0;left:0;border-bottom-width:2px;border-left-width:2px;border-bottom-left-radius:8px; }
+.vinore-theme .vn-state__corner--br { bottom:0;right:0;border-bottom-width:2px;border-right-width:2px;border-bottom-right-radius:8px; }
+.vinore-theme .vn-state__message { display:flex; flex-direction:column; gap:9px; text-align:center; }
+.vinore-theme .vn-state__guide { width:100%; padding:16px; }
+.vinore-theme .vn-state__guide h2 { margin:0 0 10px; font:500 17px/1.4 var(--vn-font-head); }
+.vinore-theme .vn-state__guide ul { margin:0; padding-inline-start:18px; display:grid;gap:8px; color:var(--vn-muted); font-size:13px; line-height:1.5; word-break:keep-all; }
+.vinore-theme .vn-state__guide li::marker { color:var(--vn-highlight); }
+.vinore-theme .vn-state__actions { width:100%; margin-top:auto; }
+.vinore-theme .vn-budget-notice { display:flex; flex-direction:column; gap:14px; padding:16px; border-color:#bf798b; }
+.vinore-theme .vn-budget-notice__copy { display:flex;flex-direction:column;align-items:flex-start;gap:8px; }
+.vinore-theme .vn-budget-notice .vn-heading { font-size:21px; }
+.vinore-theme .vn-budget-notice .vn-copy { font-size:14px; }
+.vinore-theme .vn-budget-notice .vn-button__title { font-size:16px; }
+@media(max-width:340px){.vinore-theme .vn-state{padding-inline:18px;}.vinore-theme .vn-state__body{gap:18px;}}

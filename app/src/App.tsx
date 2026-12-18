@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
+import { VinoreRecognitionFailure } from './design'
 import { track } from './events.ts'
 import Capture from './pages/Capture.tsx'
 import Find from './pages/Find.tsx'
@@ -15,7 +16,8 @@ export type Mode = 'find' | 'recommend'
 type Screen =
   | { name: 'home' }
   | { name: 'capture'; mode: Mode }
-  | { name: 'scanning' }
+  | { name: 'scanning'; token: number }
+  | { name: 'failed'; mode: Mode }
   | { name: 'find'; scan: Scan }
   | { name: 'questions'; scan: Scan; answers?: Answers; startKey?: 'budget' | 'abv' }
   | { name: 'result'; scan: Scan; answers: Answers; rec: RecommendResult }
@@ -76,11 +78,19 @@ function useNavigator() {
     setStack((s) => [...s.slice(0, -1), screen])
   }, [])
 
+  /** 인식이 끝났을 때, 사용자가 아직 그 인식 중 화면에 있을 때만 바꾼다 (뒤로 나갔으면 무시) */
+  const replaceScan = useCallback((token: number, screen: Screen) => {
+    setStack((s) => {
+      const top = s[s.length - 1]
+      return top.name === 'scanning' && top.token === token ? [...s.slice(0, -1), screen] : s
+    })
+  }, [])
+
   const back = useCallback((steps = 1) => goTo(depth.current - steps), [goTo])
 
   const home = useCallback(() => goTo(0), [goTo])
 
-  return { screen: stack[stack.length - 1], depth: stack.length, push, replace, back, home }
+  return { screen: stack[stack.length - 1], depth: stack.length, push, replace, replaceScan, back, home }
 }
 
 function App() {
@@ -88,10 +98,18 @@ function App() {
   const { screen } = nav
 
   const startScan = async (mode: Mode, photo: File | null) => {
-    nav.push({ name: 'scanning' }) // 결과에서 뒤로 가면 촬영 화면으로
-    const scan = await recognize(photo)
-    track('wines_detected', { mode, count: scan.wines.length, sample: scan.isSample })
-    nav.replace(mode === 'find' ? { name: 'find', scan } : { name: 'questions', scan })
+    const token = Date.now()
+    nav.push({ name: 'scanning', token }) // 결과에서 뒤로 가면 촬영 화면으로
+    try {
+      const scan = await recognize(photo)
+      track('wines_detected', { mode, count: scan.wines.length, sample: scan.isSample })
+      if (scan.wines.length === 0) throw new Error('no wines')
+      nav.replaceScan(token, mode === 'find' ? { name: 'find', scan } : { name: 'questions', scan })
+    } catch (error) {
+      console.warn('[비노레] 인식 실패', error)
+      // 인식 실패 화면 (prd.md 3.1) — 뒤로 가면 촬영 화면, 인식 중 화면으로는 돌아가지 않는다
+      nav.replaceScan(token, { name: 'failed', mode })
+    }
   }
 
   switch (screen.name) {
@@ -105,6 +123,14 @@ function App() {
       )
     case 'scanning':
       return <Scanning />
+    case 'failed':
+      return (
+        <VinoreRecognitionFailure
+          title={screen.mode === 'find' ? '와인 찾기' : '와인 추천'}
+          onRetry={() => nav.back()}
+          onBack={() => nav.back()}
+        />
+      )
     case 'find':
       return (
         <Find
@@ -136,6 +162,7 @@ function App() {
           key={nav.depth}
           scan={screen.scan}
           rec={screen.rec}
+          answers={screen.answers}
           onBack={() => nav.back()}
           onRetry={() => nav.push({ name: 'questions', scan: screen.scan })}
           onHome={nav.home}

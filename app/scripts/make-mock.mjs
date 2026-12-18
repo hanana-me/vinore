@@ -39,21 +39,14 @@ const wines = layout.map(([id, price]) => {
   return { id, name: info.name, look, price }
 })
 
+// 디자인 키트 v1.1의 예시 진열장 스타일 (tools/make-shelf.mjs 와 같은 그림 방식)
 const glass = {
-  red: '#2F3B2A',
-  white: '#B9C79A',
-  rose: '#E7A3A8',
-  sparkling: '#3C4A35',
-  orange: '#C9803E',
-  dessert: '#5A2E1E',
-}
-const foil = {
-  red: '#6E1E33',
-  white: '#C9B27A',
-  rose: '#D98C95',
-  sparkling: '#D4B24C',
-  orange: '#A0612B',
-  dessert: '#8A5A2B',
+  red: '#522039',
+  white: '#5C502D',
+  rose: '#824355',
+  sparkling: '#42533E',
+  orange: '#7A4A26',
+  dessert: '#66452D',
 }
 
 const SLOT = 190
@@ -69,53 +62,36 @@ const items = wines.map((wine, i) => {
   return { wine, x, y, shelf }
 })
 
+const xml = (s) =>
+  String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' })[c])
+
 function bottleSvg({ wine, x, y }) {
-  const cx = x + BOTTLE_W / 2
-  const neckW = 26
-  const bodyTop = y + 120
-  const g = glass[wine.look]
-  const f = foil[wine.look]
   return `
-  <g>
-    <rect x="${cx - neckW / 2}" y="${y}" width="${neckW}" height="70" rx="6" fill="${f}"/>
-    <path d="M${cx - neckW / 2} ${y + 60} L${cx - neckW / 2} ${y + 80} Q${x} ${bodyTop - 20} ${x} ${bodyTop + 10} L${x} ${y + BOTTLE_H - 10} Q${x} ${y + BOTTLE_H} ${x + 10} ${y + BOTTLE_H} L${x + BOTTLE_W - 10} ${y + BOTTLE_H} Q${x + BOTTLE_W} ${y + BOTTLE_H} ${x + BOTTLE_W} ${y + BOTTLE_H - 10} L${x + BOTTLE_W} ${bodyTop + 10} Q${x + BOTTLE_W} ${bodyTop - 20} ${cx + neckW / 2} ${y + 80} L${cx + neckW / 2} ${y + 60} Z" fill="${g}"/>
-    <rect x="${x + 10}" y="${bodyTop + 50}" width="${BOTTLE_W - 20}" height="110" rx="4" fill="#F4EEE2"/>
-    <rect x="${x + 18}" y="${bodyTop + 66}" width="${BOTTLE_W - 36}" height="8" fill="${f}"/>
-    <rect x="${x + 22}" y="${bodyTop + 86}" width="${BOTTLE_W - 44}" height="5" fill="#9C948A"/>
-    <rect x="${x + 22}" y="${bodyTop + 98}" width="${BOTTLE_W - 44}" height="5" fill="#9C948A"/>
-    <rect x="${x + 6}" y="${bodyTop}" width="8" height="${BOTTLE_H - 140}" rx="4" fill="#FFFFFF" opacity="0.18"/>
-  </g>`
+  <g><title>${xml(wine.name)}</title><svg x="${x}" y="${y}" width="${BOTTLE_W}" height="${BOTTLE_H}" viewBox="0 0 52 126" preserveAspectRatio="none">
+    <path d="M21 6H31V26C31 32 33 36 38 42C42 47 44 52 44 60V115Q44 121 38 121H14Q8 121 8 115V60Q8 51 14 42C19 36 21 32 21 26Z" fill="${glass[wine.look] ?? '#43303A'}" stroke="#F9E7D2" stroke-width="1.65"/>
+    <rect x="20" y="4" width="12" height="10" rx="1.6" fill="#E7D6C5" stroke="#F9E7D2" stroke-width="1.2"/>
+    <rect x="12.5" y="66" width="27" height="33" rx="1.4" fill="#EAD8C4"/>
+    <path d="M17 72 H35 M17 89 H30" stroke="#9A6870" stroke-width="1.2" opacity=".8"/>
+  </svg></g>`
 }
 
-function tagSvg({ wine, x, shelf }) {
-  if (wine.price == null) return '' // 가격표 없음 → "가격 미확인"
-  const tx = x - 10
-  const ty = shelf.baseY + 12
-  const label = wine.price.toLocaleString('ko-KR')
+// 가격표가 없는 병은 아무것도 그리지 않는다 (사진에 가격표가 안 보이는 상황)
+function tagSvg({ wine, x, y }) {
+  if (wine.price == null) return ''
+  const fontSize = Math.min(BOTTLE_W * 0.31, H * 0.037)
+  const tagY = Math.min(y + BOTTLE_H + fontSize + 4, H - 10)
   return `
-  <g>
-    <rect x="${tx}" y="${ty}" width="${BOTTLE_W + 20}" height="34" rx="3" fill="#FFFDF5" stroke="#D9D2C3"/>
-    <text x="${tx + (BOTTLE_W + 20) / 2}" y="${ty + 24}" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#C0392B">${label}</text>
-  </g>`
+  <text x="${x + BOTTLE_W / 2}" y="${tagY}" text-anchor="middle" font-size="${fontSize}" fill="#FFF2E7">${wine.price.toLocaleString('ko-KR')}원</text>`
 }
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
-  <rect width="${W}" height="${H}" fill="#E9E2D6"/>
-  <rect x="0" y="0" width="${W}" height="${H}" fill="url(#shade)"/>
-  <defs>
-    <linearGradient id="shade" x1="0" x2="0" y1="0" y2="1">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.25"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0.12"/>
-    </linearGradient>
-  </defs>
-  ${shelves
-    .map(
-      (s) => `<rect x="0" y="${s.baseY}" width="${W}" height="56" fill="#8B6A4E"/>
-  <rect x="0" y="${s.baseY}" width="${W}" height="8" fill="#A9876A"/>`,
-    )
-    .join('\n  ')}
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="예시 와인 진열장">
+  <rect width="${W}" height="${H}" rx="18" fill="#21131A"/>
+  <rect x="12" y="12" width="${W - 24}" height="${H - 24}" rx="15" fill="none" stroke="#80505E" stroke-width="2"/>
+  <g font-family="Pretendard, Noto Sans KR, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+  ${shelves.map((s) => `<path d="M20 ${s.baseY + 3}H${W - 20}" stroke="#AC7D84" stroke-width="3" opacity=".8"/>`).join('\n  ')}
   ${items.map(bottleSvg).join('')}
   ${items.map(tagSvg).join('')}
+  </g>
 </svg>
 `
 

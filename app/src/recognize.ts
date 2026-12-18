@@ -21,6 +21,10 @@ const SAMPLE_URL = `${import.meta.env.BASE_URL}mock/shelf.svg`
  */
 export async function recognize(photo: File | null): Promise<Scan> {
   await new Promise((resolve) => setTimeout(resolve, 700))
+  // 개발 서버에서 주소 뒤에 ?mock-fail 을 붙이면 인식 실패 화면을 확인할 수 있다
+  if (import.meta.env.DEV && new URLSearchParams(location.search).has('mock-fail')) {
+    throw new Error('mock recognition failure')
+  }
   const result = shelf as Recognition
   return {
     imageUrl: SAMPLE_URL,

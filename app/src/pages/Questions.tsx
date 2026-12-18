@@ -50,14 +50,15 @@ function Questions({ onBack, onDone, initialAnswers, startKey }: Props) {
 
       <section className="question__body" key={q.key}>
         <h1 className="question__title">{q.question}</h1>
-        <div className="choices">
+        {/* 선택지가 모두 짧으면 2열, 하나라도 길면 1열 (디자인 가이드 F) */}
+        <div className={q.options.every((o) => o.label.length <= 8) ? 'vn-chip-grid' : 'vn-chip-grid vn-chip-grid--single'}>
           {q.options.map((option) => {
             const selected = answered.has(q.key) && answers[q.key] === option.value
             return (
               <button
                 key={option.label}
                 type="button"
-                className={selected ? 'choice choice--selected' : 'choice'}
+                className="vn-chip"
                 aria-pressed={selected}
                 onClick={() => answer(option.value)}
               >

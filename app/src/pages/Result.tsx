@@ -1,9 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import BottleThumb from '../components/BottleThumb.tsx'
+import ConditionNotice from '../components/ConditionNotice.tsx'
 import PhotoBoxes from '../components/PhotoBoxes.tsx'
 import SampleNotice from '../components/SampleNotice.tsx'
 import TopBar from '../components/TopBar.tsx'
 import { track } from '../events.ts'
+import { optionLabel, type Answers } from '../questions.ts'
 import type { Scan } from '../recognize.ts'
 import { FOOD_LABEL, tasteLines, type RecommendResult } from '../recommend.ts'
 import { formatPrice, typeClass, typeLabel, type ShelfWine } from '../types.ts'
@@ -11,6 +13,7 @@ import { formatPrice, typeClass, typeLabel, type ShelfWine } from '../types.ts'
 type Props = {
   scan: Scan
   rec: RecommendResult
+  answers: Answers
   onBack: () => void
   onRetry: () => void
   onHome: () => void
@@ -21,7 +24,7 @@ type Props = {
 const FIRST = 3
 
 /** ⑤ 추천 결과 — 사진(상단 고정) + 추천 카드, 카드 탭 시 사진 위 위치 강조 (prd 7.8~7.9) */
-function Result({ scan, rec, onBack, onRetry, onHome, onAdjust }: Props) {
+function Result({ scan, rec, answers, onBack, onRetry, onHome, onAdjust }: Props) {
   const { result, imageUrl, isSample } = scan
   const [activeId, setActiveId] = useState<string | null>(null)
   const [showAll, setShowAll] = useState(false)
@@ -82,26 +85,12 @@ function Result({ scan, rec, onBack, onRetry, onHome, onAdjust }: Props) {
             : `이 진열장에서 ${rec.picks.length}병을 골랐어요`}
         </h1>
 
-        {rec.limitedBy.length > 0 && (
-          <div className="notice notice--action">
-            <p>
-              {rec.limitedBy.length === 2 ? '금액대나 도수' : rec.limitedBy[0] === 'budget' ? '금액대' : '도수'} 조건을
-              바꾸면 더 많은 와인을 볼 수 있어요.
-            </p>
-            <div className="notice__buttons">
-              {rec.limitedBy.includes('budget') && (
-                <button type="button" className="pill" onClick={() => onAdjust('budget')}>
-                  금액대 바꾸기
-                </button>
-              )}
-              {rec.limitedBy.includes('abv') && (
-                <button type="button" className="pill" onClick={() => onAdjust('abv')}>
-                  도수 바꾸기
-                </button>
-              )}
-            </div>
-          </div>
-        )}
+        <ConditionNotice
+          count={rec.candidateCount}
+          limitedBy={rec.limitedBy}
+          budgetLabel={answers.budget ? optionLabel('budget', answers.budget) : undefined}
+          onChange={onAdjust}
+        />
 
         <ol className="cards">
           {visible.map(({ wine, reason }, i) => {
