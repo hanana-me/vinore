@@ -18,9 +18,9 @@ function GlassGlyph({ animated = false, glow = false }: GlassProps) {
     <g strokeLinecap="round" strokeLinejoin="round">
       <defs><clipPath id={clip}><path d={BOWL} /></clipPath></defs>
       {glow && <GlowDefs id={ids} />}
-      {/* 빛나는 액체: 잔 뒤로 번지는 빛 */}
-      {glow && <ellipse className="vn-glow__aura" cx="48" cy="54" rx="36" ry="24" filter={`url(#${ids}-blur)`} />}
       <g clipPath={`url(#${clip})`}>
+        {/* 빛나는 액체: 빛은 잔 안에서만 번진다 */}
+        {glow && <ellipse className="vn-glow__aura" cx="48" cy="56" rx="26" ry="16" filter={`url(#${ids}-blur)`} />}
         {glow ? (
           <g className="vn-glow__liquid">
             {/* 뒤쪽 물결 (반대 방향으로 천천히) */}
@@ -67,7 +67,7 @@ function GlowDefs({ id }: { id: string }) {
         <stop offset="1" stopColor="var(--vn-art-ink)" stopOpacity="0" />
       </linearGradient>
       <filter id={`${id}-blur`} x="-60%" y="-80%" width="220%" height="260%">
-        <feGaussianBlur stdDeviation="7" />
+        <feGaussianBlur stdDeviation="5" />
       </filter>
     </defs>
   )

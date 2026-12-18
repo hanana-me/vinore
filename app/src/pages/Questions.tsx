@@ -62,7 +62,7 @@ function Questions({ onBack, onDone, initialAnswers, startKey }: Props) {
   )
 }
 
-const TYPE_MS = 22 // 질문 한 글자당 (빠르게 타이핑)
+const TYPE_MS = 30 // 질문 한 글자당 (빠르게 타이핑)
 
 const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
