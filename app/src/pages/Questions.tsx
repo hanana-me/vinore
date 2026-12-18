@@ -6,27 +6,36 @@ import { EMPTY_ANSWERS, QUESTIONS, type Answers } from '../questions.ts'
 type Props = {
   onBack: () => void
   onDone: (answers: Answers) => void
+  /** 조건만 바꾸러 돌아올 때: 이전 답과 시작할 문항 */
+  initialAnswers?: Answers
+  startKey?: keyof Answers
 }
 
 /**
- * ③ 기분 질문 — 한 화면 1문항, 칩 1탭 선택, 건너뛰기 가능.
+ * ③ 질문 8문항 (Q8 = 금액대) — 한 화면 1문항, 1탭 선택, 건너뛰기 가능.
  * 화면에는 질문 문구와 선택지만 보인다 (prd.md 5절 화면 노출 규칙).
  */
-function Questions({ onBack, onDone }: Props) {
-  const [index, setIndex] = useState(0)
-  const [answers, setAnswers] = useState<Answers>(EMPTY_ANSWERS)
+function Questions({ onBack, onDone, initialAnswers, startKey }: Props) {
+  const firstIndex = startKey ? Math.max(0, QUESTIONS.findIndex((q) => q.key === startKey)) : 0
+  const [index, setIndex] = useState(firstIndex)
+  const [answers, setAnswers] = useState<Answers>(initialAnswers ?? EMPTY_ANSWERS)
+  const [answered, setAnswered] = useState<Set<keyof Answers>>(
+    () => new Set(initialAnswers ? QUESTIONS.slice(0, firstIndex).map((q) => q.key) : []),
+  )
   const q = QUESTIONS[index]
   const total = QUESTIONS.length
 
   const answer = (value: Answers[keyof Answers], skipped = false) => {
     const next = { ...answers, [q.key]: value } as Answers
     setAnswers(next)
-    track('mood_selected', { question: index + 1, key: q.key, value, skipped })
+    setAnswered(new Set(answered).add(q.key))
+    if (q.key === 'budget') track('budget_set', { budget: value, skipped })
+    else track('mood_selected', { question: index + 1, key: q.key, value, skipped })
     if (index + 1 < total) setIndex(index + 1)
     else onDone(next)
   }
 
-  const goBack = () => (index > 0 ? setIndex(index - 1) : onBack())
+  const goBack = () => (index > firstIndex ? setIndex(index - 1) : onBack())
 
   return (
     <main className="question">
@@ -41,17 +50,21 @@ function Questions({ onBack, onDone }: Props) {
 
       <section className="question__body" key={q.key}>
         <h1 className="question__title">{q.question}</h1>
-        <div className="chips">
-          {q.options.map((option) => (
-            <button
-              key={option.label}
-              type="button"
-              className={answers[q.key] === option.value && option.value !== null ? 'chip chip--selected' : 'chip'}
-              onClick={() => answer(option.value)}
-            >
-              {option.label}
-            </button>
-          ))}
+        <div className="choices">
+          {q.options.map((option) => {
+            const selected = answered.has(q.key) && answers[q.key] === option.value
+            return (
+              <button
+                key={option.label}
+                type="button"
+                className={selected ? 'choice choice--selected' : 'choice'}
+                aria-pressed={selected}
+                onClick={() => answer(option.value)}
+              >
+                {option.label}
+              </button>
+            )
+          })}
         </div>
       </section>
 

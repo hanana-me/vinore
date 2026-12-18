@@ -1,0 +1,13 @@
+﻿id,name,type,grape,country,region,vintage,price_krw,volume_ml,sweetness,tannin,body,acidity,abv,aroma,style_tags,food_pairing,occasion_tags,summary,price_source,price_checked_at,sample
+sample-01,루나 모스카토,sparkling,Moscato,이탈리아,피에몬테,,14900,750,sweet,low,light,medium,5.5,peach|citrus,fruity|fresh,dessert|light_snack|spicy,celebrate|social|casual,복숭아향이 나는 달콤하고 톡 쏘는 스파클링,예시 데이터,,Y
+sample-02,벨라 로제,rose,Grenache,프랑스,프로방스,2024,12900,750,off_dry,low,light,medium,11.5,strawberry,fruity|fresh,vegetable|spicy|chicken|light_snack,romantic|social|refresh,딸기향이 나는 산뜻한 로제,예시 데이터,,Y
+sample-03,코스타 소비뇽 블랑,white,Sauvignon Blanc,칠레,카사블랑카,2024,16900,750,dry,low,light,high,12.5,citrus|herb,fresh|aromatic,raw_seafood|vegetable|fried,refresh|casual,상큼한 시트러스향의 깔끔한 화이트,예시 데이터,,Y
+sample-04,메리디안 샤르도네,white,Chardonnay,미국,캘리포니아,2022,28000,750,dry,low,medium,medium,13.5,apple|vanilla,smooth|oaky,cooked_seafood|cream_based|chicken,quiet|indulge|comfort,사과향과 고소한 풍미가 어우러진 부드러운 화이트,예시 데이터,,Y
+sample-05,스텔라 브뤼,sparkling,Chardonnay|Pinot Noir,프랑스,샹파뉴,,35000,750,dry,low,light,high,12,citrus|brioche,premium|fresh|complex,raw_seafood|fried|cheese_charcuterie,celebrate|romantic,고소한 빵향과 섬세한 기포의 스파클링,예시 데이터,,Y
+sample-06,카사 리슬링,white,Riesling,독일,모젤,2023,9900,750,off_dry,low,light,high,9.5,apple|peach,fruity|aromatic|fresh,spicy|chicken|vegetable,casual|refresh|sensory,은은하게 달콤하고 상큼한 화이트,예시 데이터,,Y
+sample-07,몬테 피노 누아,red,Pinot Noir,프랑스,부르고뉴,2022,24000,750,dry,low,light,high,13,cherry|strawberry,smooth|aromatic|fruity,chicken|cheese_charcuterie|cooked_seafood,romantic|sensory|quiet,붉은 과실향과 부드러운 질감이 어우러진 레드,예시 데이터,,Y
+sample-08,로소 메를로,red,Merlot,칠레,센트럴 밸리,2023,8900,750,off_dry,medium,medium,medium,13,plum|cherry,fruity|smooth|daily,pork|tomato_based|light_snack|chicken,casual|social|comfort,자두향이 풍부한 부드러운 데일리 레드,예시 데이터,,Y
+sample-09,그란 카베르네,red,Cabernet Sauvignon,미국,나파 밸리,2020,39000,750,dry,high,full,medium,14.5,blackcurrant|vanilla,complex|aged|oaky|premium,beef|cheese_charcuterie,indulge|quiet,검은 과실향이 진하게 느껴지는 묵직한 레드,예시 데이터,,Y
+sample-10,시에라 시라,red,Syrah,호주,바로사,2021,21000,750,dry,high,full,medium,14,blackberry|pepper,complex|fruity,beef|pork,indulge|social,후추향이 살짝 나는 진한 레드,예시 데이터,,Y
+sample-11,돌체 토니,red,Touriga Nacional,포르투갈,도우루,,55000,750,sweet,medium,full,medium,19,caramel|nut|dried_fruit,aged|complex|premium,chocolate|dessert|cheese_charcuterie,indulge|quiet,캐러멜향이 나는 달콤하고 진한 디저트 와인,예시 데이터,,Y
+sample-12,노블 말벡,red,Malbec,아르헨티나,멘도사,2021,,750,dry,medium,full,medium,14,plum|blackberry,smooth|fruity,beef|pork,indulge|comfort|social,진하지만 부드럽게 넘어가는 레드,예시 데이터,,Y

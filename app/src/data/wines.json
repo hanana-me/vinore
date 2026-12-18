@@ -1,0 +1,484 @@
+[
+  {
+    "id": "sample-01",
+    "name": "루나 모스카토",
+    "type": "sparkling",
+    "grape": [
+      "Moscato"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테",
+    "vintage": null,
+    "price_krw": 14900,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 5.5,
+    "aroma": [
+      "peach",
+      "citrus"
+    ],
+    "style_tags": [
+      "fruity",
+      "fresh"
+    ],
+    "food_pairing": [
+      "dessert",
+      "light_snack",
+      "spicy"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "social",
+      "casual"
+    ],
+    "summary": "복숭아향이 나는 달콤하고 톡 쏘는 스파클링",
+    "price_source": "예시 데이터",
+    "price_checked_at": null,
+    "sample": true
+  },
+  {
+    "id": "sample-02",
+    "name": "벨라 로제",
+    "type": "rose",
+    "grape": [
+      "Grenache"
+    ],
+    "country": "프랑스",
+    "region": "프로방스",
+    "vintage": 2024,
+    "price_krw": 12900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 11.5,
+    "aroma": [
+      "strawberry"
+    ],
+    "style_tags": [
+      "fruity",
+      "fresh"
+    ],
+    "food_pairing": [
+      "vegetable",
+      "spicy",
+      "chicken",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "social",
+      "refresh"
+    ],
+    "summary": "딸기향이 나는 산뜻한 로제",
+    "price_source": "예시 데이터",
+    "price_checked_at": null,
+    "sample": true
+  },
+  {
+    "id": "sample-03",
+    "name": "코스타 소비뇽 블랑",
+    "type": "white",
+    "grape": [
+      "Sauvignon Blanc"
+    ],
+    "country": "칠레",
+    "region": "카사블랑카",
+    "vintage": 2024,
+    "price_krw": 16900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "citrus",
+      "herb"
+    ],
+    "style_tags": [
+      "fresh",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "vegetable",
+      "fried"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "상큼한 시트러스향의 깔끔한 화이트",
+    "price_source": "예시 데이터",
+    "price_checked_at": null,
+    "sample": true
+  },
+  {
+    "id": "sample-04",
+    "name": "메리디안 샤르도네",
+    "type": "white",
+    "grape": [
+      "Chardonnay"
+    ],
+    "country": "미국",
+    "region": "캘리포니아",
+    "vintage": 2022,
+    "price_krw": 28000,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "apple",
+      "vanilla"
+    ],
+    "style_tags": [
+      "smooth",
+      "oaky"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "cream_based",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge",
+      "comfort"
+    ],
+    "summary": "사과향과 고소한 풍미가 어우러진 부드러운 화이트",
+    "price_source": "예시 데이터",
+    "price_checked_at": null,
+    "sample": true
+  },
+  {
+    "id": "sample-05",
+    "name": "스텔라 브뤼",
+    "type": "sparkling",
+    "grape": [
+      "Chardonnay",
+      "Pinot Noir"
+    ],
+    "country": "프랑스",
+    "region": "샹파뉴",
+    "vintage": null,
+    "price_krw": 35000,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12,
+    "aroma": [
+      "citrus",
+      "brioche"
+    ],
+    "style_tags": [
+      "premium",
+      "fresh",
+      "complex"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "fried",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "romantic"
+    ],
+    "summary": "고소한 빵향과 섬세한 기포의 스파클링",
+    "price_source": "예시 데이터",
+    "price_checked_at": null,
+    "sample": true
+  },
+  {
+    "id": "sample-06",
+    "name": "카사 리슬링",
+    "type": "white",
+    "grape": [
+      "Riesling"
+    ],
+    "country": "독일",
+    "region": "모젤",
+    "vintage": 2023,
+    "price_krw": 9900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 9.5,
+    "aroma": [
+      "apple",
+      "peach"
+    ],
+    "style_tags": [
+      "fruity",
+      "aromatic",
+      "fresh"
+    ],
+    "food_pairing": [
+      "spicy",
+      "chicken",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "casual",
+      "refresh",
+      "sensory"
+    ],
+    "summary": "은은하게 달콤하고 상큼한 화이트",
+    "price_source": "예시 데이터",
+    "price_checked_at": null,
+    "sample": true
+  },
+  {
+    "id": "sample-07",
+    "name": "몬테 피노 누아",
+    "type": "red",
+    "grape": [
+      "Pinot Noir"
+    ],
+    "country": "프랑스",
+    "region": "부르고뉴",
+    "vintage": 2022,
+    "price_krw": 24000,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "cherry",
+      "strawberry"
+    ],
+    "style_tags": [
+      "smooth",
+      "aromatic",
+      "fruity"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cheese_charcuterie",
+      "cooked_seafood"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "sensory",
+      "quiet"
+    ],
+    "summary": "붉은 과실향과 부드러운 질감이 어우러진 레드",
+    "price_source": "예시 데이터",
+    "price_checked_at": null,
+    "sample": true
+  },
+  {
+    "id": "sample-08",
+    "name": "로소 메를로",
+    "type": "red",
+    "grape": [
+      "Merlot"
+    ],
+    "country": "칠레",
+    "region": "센트럴 밸리",
+    "vintage": 2023,
+    "price_krw": 8900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "plum",
+      "cherry"
+    ],
+    "style_tags": [
+      "fruity",
+      "smooth",
+      "daily"
+    ],
+    "food_pairing": [
+      "pork",
+      "tomato_based",
+      "light_snack",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "casual",
+      "social",
+      "comfort"
+    ],
+    "summary": "자두향이 풍부한 부드러운 데일리 레드",
+    "price_source": "예시 데이터",
+    "price_checked_at": null,
+    "sample": true
+  },
+  {
+    "id": "sample-09",
+    "name": "그란 카베르네",
+    "type": "red",
+    "grape": [
+      "Cabernet Sauvignon"
+    ],
+    "country": "미국",
+    "region": "나파 밸리",
+    "vintage": 2020,
+    "price_krw": 39000,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "blackcurrant",
+      "vanilla"
+    ],
+    "style_tags": [
+      "complex",
+      "aged",
+      "oaky",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "검은 과실향이 진하게 느껴지는 묵직한 레드",
+    "price_source": "예시 데이터",
+    "price_checked_at": null,
+    "sample": true
+  },
+  {
+    "id": "sample-10",
+    "name": "시에라 시라",
+    "type": "red",
+    "grape": [
+      "Syrah"
+    ],
+    "country": "호주",
+    "region": "바로사",
+    "vintage": 2021,
+    "price_krw": 21000,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "blackberry",
+      "pepper"
+    ],
+    "style_tags": [
+      "complex",
+      "fruity"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "social"
+    ],
+    "summary": "후추향이 살짝 나는 진한 레드",
+    "price_source": "예시 데이터",
+    "price_checked_at": null,
+    "sample": true
+  },
+  {
+    "id": "sample-11",
+    "name": "돌체 토니",
+    "type": "red",
+    "grape": [
+      "Touriga Nacional"
+    ],
+    "country": "포르투갈",
+    "region": "도우루",
+    "vintage": null,
+    "price_krw": 55000,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 19,
+    "aroma": [
+      "caramel",
+      "nut",
+      "dried_fruit"
+    ],
+    "style_tags": [
+      "aged",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "chocolate",
+      "dessert",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "캐러멜향이 나는 달콤하고 진한 디저트 와인",
+    "price_source": "예시 데이터",
+    "price_checked_at": null,
+    "sample": true
+  },
+  {
+    "id": "sample-12",
+    "name": "노블 말벡",
+    "type": "red",
+    "grape": [
+      "Malbec"
+    ],
+    "country": "아르헨티나",
+    "region": "멘도사",
+    "vintage": 2021,
+    "price_krw": null,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "plum",
+      "blackberry"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "comfort",
+      "social"
+    ],
+    "summary": "진하지만 부드럽게 넘어가는 레드",
+    "price_source": "예시 데이터",
+    "price_checked_at": null,
+    "sample": true
+  }
+]

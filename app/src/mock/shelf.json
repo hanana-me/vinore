@@ -3,17 +3,12 @@
     "width": 1200,
     "height": 900
   },
-  "wines": [
+  "bottles": [
     {
-      "id": "w1",
+      "id": "b1",
+      "wineId": "sample-01",
       "name": "루나 모스카토",
-      "type": "sparkling",
       "price": 14900,
-      "abv": 5.5,
-      "sweetness": 3,
-      "tannin": 1,
-      "body": 1,
-      "summary": "달콤하고 톡 쏘는 가벼운 스파클링",
       "priceVisible": true,
       "box": {
         "x": 77,
@@ -23,15 +18,10 @@
       }
     },
     {
-      "id": "w2",
+      "id": "b2",
+      "wineId": "sample-02",
       "name": "벨라 로제",
-      "type": "rose",
       "price": 12900,
-      "abv": 11.5,
-      "sweetness": 2,
-      "tannin": 1,
-      "body": 1,
-      "summary": "딸기향이 나는 산뜻한 로제",
       "priceVisible": true,
       "box": {
         "x": 267,
@@ -41,15 +31,10 @@
       }
     },
     {
-      "id": "w3",
+      "id": "b3",
+      "wineId": "sample-03",
       "name": "코스타 소비뇽 블랑",
-      "type": "white",
       "price": 16900,
-      "abv": 12.5,
-      "sweetness": 1,
-      "tannin": 1,
-      "body": 1,
-      "summary": "상큼하고 깔끔한 화이트, 해산물과 잘 맞아요",
       "priceVisible": true,
       "box": {
         "x": 457,
@@ -59,15 +44,10 @@
       }
     },
     {
-      "id": "w4",
+      "id": "b4",
+      "wineId": "sample-04",
       "name": "메리디안 샤르도네",
-      "type": "white",
       "price": 28000,
-      "abv": 13.5,
-      "sweetness": 1,
-      "tannin": 1,
-      "body": 2,
-      "summary": "부드럽고 고소한 화이트",
       "priceVisible": true,
       "box": {
         "x": 647,
@@ -77,15 +57,10 @@
       }
     },
     {
-      "id": "w5",
+      "id": "b5",
+      "wineId": "sample-05",
       "name": "스텔라 브뤼",
-      "type": "sparkling",
       "price": 35000,
-      "abv": 12,
-      "sweetness": 1,
-      "tannin": 1,
-      "body": 1,
-      "summary": "축하 자리에 어울리는 깔끔한 스파클링",
       "priceVisible": true,
       "box": {
         "x": 837,
@@ -95,15 +70,10 @@
       }
     },
     {
-      "id": "w6",
+      "id": "b6",
+      "wineId": "sample-06",
       "name": "카사 리슬링",
-      "type": "white",
       "price": 9900,
-      "abv": 9.5,
-      "sweetness": 2,
-      "tannin": 1,
-      "body": 1,
-      "summary": "살짝 달콤한 가벼운 화이트",
       "priceVisible": true,
       "box": {
         "x": 1027,
@@ -113,15 +83,10 @@
       }
     },
     {
-      "id": "w7",
+      "id": "b7",
+      "wineId": "sample-07",
       "name": "몬테 피노 누아",
-      "type": "red",
       "price": 24000,
-      "abv": 13,
-      "sweetness": 1,
-      "tannin": 1,
-      "body": 1,
-      "summary": "가볍고 부드러운 레드",
       "priceVisible": true,
       "box": {
         "x": 77,
@@ -131,15 +96,10 @@
       }
     },
     {
-      "id": "w8",
+      "id": "b8",
+      "wineId": "sample-08",
       "name": "로소 메를로",
-      "type": "red",
       "price": 8900,
-      "abv": 13,
-      "sweetness": 2,
-      "tannin": 2,
-      "body": 2,
-      "summary": "과일향 가득한 부드러운 레드",
       "priceVisible": true,
       "box": {
         "x": 267,
@@ -149,15 +109,10 @@
       }
     },
     {
-      "id": "w9",
+      "id": "b9",
+      "wineId": "sample-09",
       "name": "그란 카베르네",
-      "type": "red",
       "price": 39000,
-      "abv": 14.5,
-      "sweetness": 1,
-      "tannin": 3,
-      "body": 3,
-      "summary": "진하고 묵직한 레드, 고기와 잘 맞아요",
       "priceVisible": true,
       "box": {
         "x": 457,
@@ -167,15 +122,10 @@
       }
     },
     {
-      "id": "w10",
+      "id": "b10",
+      "wineId": "sample-10",
       "name": "시에라 시라",
-      "type": "red",
       "price": 21000,
-      "abv": 14,
-      "sweetness": 1,
-      "tannin": 3,
-      "body": 3,
-      "summary": "후추향이 살짝 나는 진한 레드",
       "priceVisible": true,
       "box": {
         "x": 647,
@@ -185,15 +135,10 @@
       }
     },
     {
-      "id": "w11",
+      "id": "b11",
+      "wineId": "sample-11",
       "name": "돌체 토니",
-      "type": "sweet",
       "price": 55000,
-      "abv": 19,
-      "sweetness": 3,
-      "tannin": 2,
-      "body": 3,
-      "summary": "달콤하고 진한 디저트 와인",
       "priceVisible": true,
       "box": {
         "x": 837,
@@ -203,15 +148,10 @@
       }
     },
     {
-      "id": "w12",
+      "id": "b12",
+      "wineId": "sample-12",
       "name": "노블 말벡",
-      "type": "red",
       "price": null,
-      "abv": 14,
-      "sweetness": 1,
-      "tannin": 3,
-      "body": 3,
-      "summary": "진하지만 부드럽게 넘어가는 레드",
       "priceVisible": false,
       "box": {
         "x": 1027,

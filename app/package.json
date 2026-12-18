@@ -4,7 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "wines": "node scripts/build-wines.mjs && node scripts/make-mock.mjs",
+    "predev": "npm run wines",
     "dev": "vite",
+    "prebuild": "npm run wines",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview"

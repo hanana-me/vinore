@@ -3,7 +3,6 @@ import { track } from './events.ts'
 import Capture from './pages/Capture.tsx'
 import Find from './pages/Find.tsx'
 import Home from './pages/Home.tsx'
-import Budget from './pages/Budget.tsx'
 import Questions from './pages/Questions.tsx'
 import Result from './pages/Result.tsx'
 import Scanning from './pages/Scanning.tsx'
@@ -18,9 +17,8 @@ type Screen =
   | { name: 'capture'; mode: Mode }
   | { name: 'scanning' }
   | { name: 'find'; scan: Scan }
-  | { name: 'questions'; scan: Scan }
-  | { name: 'budget'; scan: Scan; answers: Answers }
-  | { name: 'result'; scan: Scan; rec: RecommendResult }
+  | { name: 'questions'; scan: Scan; answers?: Answers; startKey?: 'budget' | 'abv' }
+  | { name: 'result'; scan: Scan; answers: Answers; rec: RecommendResult }
 
 /**
  * 화면 전환. 화면마다 브라우저 기록을 하나씩 쌓아
@@ -31,11 +29,17 @@ function useNavigator() {
   const depth = useRef(0)
 
   useEffect(() => {
+    // 새로고침하면 앱은 홈에서 다시 시작하므로, 지금 기록의 깊이도 0으로 맞춘다
+    try {
+      history.replaceState({ idx: 0 }, '')
+    } catch {
+      // 기록을 못 쓰는 환경 — push에서 처리
+    }
     // 기록마다 깊이(idx)를 넣어 두고, 여러 칸을 한 번에 뒤로 가도 그 깊이로 맞춘다
     const onPop = (event: PopStateEvent) => {
       const idx = typeof event.state?.idx === 'number' ? event.state.idx : 0
-      depth.current = idx
-      setStack((s) => s.slice(0, idx + 1))
+      depth.current = Math.min(idx, depth.current)
+      setStack((s) => s.slice(0, depth.current + 1))
     }
     window.addEventListener('popstate', onPop)
     return () => window.removeEventListener('popstate', onPop)
@@ -76,7 +80,7 @@ function useNavigator() {
 
   const home = useCallback(() => goTo(0), [goTo])
 
-  return { screen: stack[stack.length - 1], push, replace, back, home }
+  return { screen: stack[stack.length - 1], depth: stack.length, push, replace, back, home }
 }
 
 function App() {
@@ -86,7 +90,7 @@ function App() {
   const startScan = async (mode: Mode, photo: File | null) => {
     nav.push({ name: 'scanning' }) // 결과에서 뒤로 가면 촬영 화면으로
     const scan = await recognize(photo)
-    track('wines_detected', { mode, count: scan.result.wines.length, sample: scan.isSample })
+    track('wines_detected', { mode, count: scan.wines.length, sample: scan.isSample })
     nav.replace(mode === 'find' ? { name: 'find', scan } : { name: 'questions', scan })
   }
 
@@ -112,19 +116,16 @@ function App() {
     case 'questions':
       return (
         <Questions
+          key={nav.depth}
+          initialAnswers={screen.answers}
+          startKey={screen.startKey}
           onBack={() => nav.back()}
-          onDone={(answers) => nav.push({ name: 'budget', scan: screen.scan, answers })}
-        />
-      )
-    case 'budget':
-      return (
-        <Budget
-          onBack={() => nav.back()}
-          onDone={(budget) =>
+          onDone={(answers) =>
             nav.push({
               name: 'result',
               scan: screen.scan,
-              rec: recommend(screen.scan.result.wines, screen.answers, budget),
+              answers,
+              rec: recommend(screen.scan.wines, answers),
             })
           }
         />
@@ -132,11 +133,13 @@ function App() {
     case 'result':
       return (
         <Result
+          key={nav.depth}
           scan={screen.scan}
           rec={screen.rec}
           onBack={() => nav.back()}
-          onRetry={() => nav.back(2)}
+          onRetry={() => nav.push({ name: 'questions', scan: screen.scan })}
           onHome={nav.home}
+          onAdjust={(key) => nav.push({ name: 'questions', scan: screen.scan, answers: screen.answers, startKey: key })}
         />
       )
     default:

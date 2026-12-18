@@ -344,6 +344,27 @@ button {
   word-break: keep-all;
 }
 
+.notice--action p {
+  margin: 0;
+}
+
+.notice__buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.pill {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 999px;
+  background: var(--color-accent);
+  color: var(--color-bg);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
 .notice {
   margin: 0;
   padding: 10px 14px;
@@ -363,13 +384,17 @@ button {
 }
 
 .badge--red,
-.badge--sweet {
+.badge--dessert {
   background: var(--color-accent);
 }
 
 .badge--white,
 .badge--sparkling {
   background: var(--color-muted);
+}
+
+.badge--orange {
+  background: color-mix(in srgb, var(--color-highlight) 70%, var(--color-ink));
 }
 
 .badge--rose {
@@ -418,8 +443,8 @@ button {
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 28px;
-  padding: 56px 24px 24px;
+  gap: 24px;
+  padding: 40px 24px 24px;
   animation: fade-in 0.2s ease;
 }
 
@@ -435,32 +460,36 @@ button {
   margin-top: auto;
 }
 
-.chips {
+.choices {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 10px;
 }
 
-.chip {
+.choice {
+  width: 100%;
   padding: 14px 18px;
   border: 1.5px solid color-mix(in srgb, var(--color-accent) 40%, var(--color-bg));
-  border-radius: 999px;
+  border-radius: 14px;
   background: var(--color-bg);
   font-size: 16px;
+  line-height: 1.4;
+  text-align: left;
+  word-break: keep-all;
   cursor: pointer;
   transition:
     background 0.15s ease,
     color 0.15s ease;
 }
 
-.chip:active,
-.chip--selected {
+.choice:active,
+.choice--selected {
   background: var(--color-accent);
   border-color: var(--color-accent);
   color: var(--color-bg);
 }
 
-.chip:focus-visible {
+.choice:focus-visible {
   outline: 3px solid var(--color-highlight);
   outline-offset: 2px;
 }
@@ -500,6 +529,22 @@ button {
   background: var(--color-bg);
 }
 
+.card__side {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.thumb {
+  display: block;
+  width: 56px;
+  height: 120px;
+  border-radius: 10px;
+  background: var(--color-ink);
+}
+
 .card__rank {
   flex: none;
   width: 28px;
@@ -537,8 +582,17 @@ button {
   font-weight: 700;
 }
 
+.card__meta {
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
 .card__summary {
   font-size: 14px;
+}
+
+.card__food {
+  font-size: 13px;
 }
 
 .card__reason {
@@ -547,8 +601,16 @@ button {
 }
 
 .card__taste {
-  font-size: 13px;
-  color: var(--color-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+}
+
+.card__taste span {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-accent) 10%, var(--color-bg));
+  font-size: 12px;
 }
 
 .card__locate {
