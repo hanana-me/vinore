@@ -10652,5 +10652,4385 @@
     "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
     "price_checked_at": null,
     "sample": false
+  },
+  {
+    "id": "W237",
+    "name": "첸토리 모스카토 디 파비아",
+    "name_en": "Centorri Moscato Di Pavia",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "롬바르디아",
+    "vintage": null,
+    "price_krw": 13900,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 5.5,
+    "aroma": [
+      "청사과",
+      "오렌지",
+      "자몽",
+      "레몬",
+      "허니서클",
+      "복숭아"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "spicy",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "청사과·오렌지 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/4188",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W238",
+    "name": "무초 마스 레드",
+    "name_en": "Mucho Más Red",
+    "type": "red",
+    "grape": [
+      "템프라니요",
+      "시라"
+    ],
+    "country": "스페인",
+    "region": null,
+    "vintage": null,
+    "price_krw": 17700,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "블랙베리",
+      "가죽",
+      "바닐라",
+      "오크",
+      "자두",
+      "체리"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "daily"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cheese_charcuterie",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙베리·가죽 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5025",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W239",
+    "name": "파 로드 말보로 소비뇽 블랑",
+    "name_en": "Pā Road Marlborough Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 15700,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "자몽",
+      "감귤",
+      "플로럴",
+      "허브",
+      "레몬 제스트",
+      "패션프루트"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "자몽·감귤 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/13283",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W240",
+    "name": "리스트레토",
+    "name_en": "Ristretto",
+    "type": "red",
+    "grape": [
+      "산지오베제",
+      "까베르네 소비뇽",
+      "메를로"
+    ],
+    "country": "이탈리아",
+    "region": "베네토",
+    "vintage": null,
+    "price_krw": 14900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "low",
+    "abv": 14,
+    "aroma": [
+      "블랙베리",
+      "구운 향신료",
+      "다크 초콜릿",
+      "로스팅한 커피",
+      "오크"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "daily"
+    ],
+    "food_pairing": [
+      "tomato_based",
+      "beef"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블랙베리·구운 향신료 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/23300",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W241",
+    "name": "섹슈얼 초콜릿",
+    "name_en": "Sexual Chocolate",
+    "type": "red",
+    "grape": [
+      "시라",
+      "진판델"
+    ],
+    "country": "미국",
+    "region": "나파 밸리",
+    "vintage": null,
+    "price_krw": 44700,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14.5,
+    "aroma": [
+      "블랙베리",
+      "향신료",
+      "체리",
+      "꽃",
+      "자두"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "celebrate"
+    ],
+    "summary": "블랙베리·향신료 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/3881",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W242",
+    "name": "파쏘 델 써드 아파시멘토",
+    "name_en": "Passo Del Sud Appassimento",
+    "type": "red",
+    "grape": [
+      "프리미티보",
+      "네그로아마로",
+      "네로 디 트로이아",
+      "메를로"
+    ],
+    "country": "이탈리아",
+    "region": "풀리아",
+    "vintage": null,
+    "price_krw": 18600,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "카카오",
+      "바닐라빈",
+      "스파이시",
+      "체리",
+      "자두",
+      "건포도"
+    ],
+    "style_tags": [
+      "oaky",
+      "complex",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "카카오·바닐라빈 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/17762",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W243",
+    "name": "벡스 리슬링",
+    "name_en": "Bex Riesling",
+    "type": "white",
+    "grape": [
+      "리슬링"
+    ],
+    "country": "독일",
+    "region": "나헤",
+    "vintage": null,
+    "price_krw": 13900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 11.5,
+    "aroma": [
+      "오렌지 꽃",
+      "라임",
+      "시트러스",
+      "복숭아",
+      "청사과",
+      "살구"
+    ],
+    "style_tags": [
+      "smooth",
+      "aromatic",
+      "balanced",
+      "daily"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "spicy",
+      "pork"
+    ],
+    "occasion_tags": [
+      "casual",
+      "romantic"
+    ],
+    "summary": "오렌지 꽃·라임 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5624",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W244",
+    "name": "타카 소비뇽 블랑",
+    "name_en": "Taka Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 16200,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "열대 과일",
+      "레몬 제스트",
+      "키위",
+      "시트러스"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "열대 과일·레몬 제스트 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/27815",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W245",
+    "name": "스톤 베이 소비뇽 블랑",
+    "name_en": "Stone Bay Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 19900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "허브",
+      "건초",
+      "레몬",
+      "시트러스",
+      "풋사과",
+      "풀"
+    ],
+    "style_tags": [
+      "fresh",
+      "daily"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "cheese_charcuterie",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "허브·건초 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/6231",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W246",
+    "name": "봄바 템프라니요",
+    "name_en": "Bomba Selección Especial Tempranillo",
+    "type": "red",
+    "grape": [
+      "템프라니요"
+    ],
+    "country": "스페인",
+    "region": "후미야",
+    "vintage": null,
+    "price_krw": 12700,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "체리",
+      "자두",
+      "블루베리",
+      "블랙베리",
+      "부드러운 타닌"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "pork",
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "quiet"
+    ],
+    "summary": "체리·자두 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/28256",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W247",
+    "name": "오차드 레인 말보로 소비뇽 블랑",
+    "name_en": "Orchard Lane Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 18700,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "시트러스",
+      "풀잎",
+      "레몬",
+      "라임"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "시트러스·풀잎 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/27836",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W248",
+    "name": "르 그랜드 써밋",
+    "name_en": "Le Grand Sommet",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽",
+      "시라"
+    ],
+    "country": "프랑스",
+    "region": "랑그독 루씨용",
+    "vintage": null,
+    "price_krw": 18400,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "바닐라",
+      "블랙베리",
+      "오크",
+      "딸기",
+      "블랙 체리",
+      "삼나무"
+    ],
+    "style_tags": [
+      "fresh",
+      "oaky",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "quiet"
+    ],
+    "summary": "바닐라·블랙베리 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/3641",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W249",
+    "name": "루나 가이아, 지비뽀",
+    "name_en": "Luna Gaia Zibibbo",
+    "type": "white",
+    "grape": [
+      "지비뽀"
+    ],
+    "country": "이탈리아",
+    "region": "시칠리아",
+    "vintage": null,
+    "price_krw": 26900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "low",
+    "abv": 13,
+    "aroma": [
+      "꽃",
+      "풋사과",
+      "레몬",
+      "꿀",
+      "열대 과일",
+      "시트러스"
+    ],
+    "style_tags": [
+      "smooth",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "꽃·풋사과 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/9998",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W250",
+    "name": "라펠 카릴리사 모스카토 다스티 D.O.C.G",
+    "name_en": "Rapel Carilisa Moscato d'Asti D.O.C.G",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테 아스티",
+    "vintage": null,
+    "price_krw": 13900,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 5.5,
+    "aroma": [
+      "사과",
+      "배",
+      "꿀",
+      "플로럴",
+      "레몬"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "cheese_charcuterie",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "사과·배 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/10970",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W251",
+    "name": "레이크 찰리스 네스트 소비뇽 블랑",
+    "name_en": "Lake Chalice Nest Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 22900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "레몬",
+      "감귤",
+      "시트러스",
+      "자몽",
+      "망고",
+      "청사과"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "refresh"
+    ],
+    "summary": "레몬·감귤 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/6083",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W252",
+    "name": "서브미션 까베르네 소비뇽",
+    "name_en": "Submission Cabernet Sauvignon",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽",
+      "메를로",
+      "말벡"
+    ],
+    "country": "미국",
+    "region": "나파 밸리",
+    "vintage": null,
+    "price_krw": 19700,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "검붉은 과일",
+      "바닐라",
+      "오크",
+      "흑연",
+      "체리",
+      "초콜릿"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "daily"
+    ],
+    "food_pairing": [
+      "chicken",
+      "beef"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "검붉은 과일·바닐라 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5188",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W253",
+    "name": "틴테로 소리 그라멜라 모스카토 다스티",
+    "name_en": "Tintero Sori Gramella Moscato d'Asti",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테",
+    "vintage": null,
+    "price_krw": 18900,
+    "volume_ml": 750,
+    "sweetness": "medium_sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "low",
+    "abv": 5.5,
+    "aroma": [
+      "사과",
+      "복숭아",
+      "배",
+      "꿀",
+      "핵과류",
+      "엘더플라워"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "cream_based",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "사과·복숭아 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/11833",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W254",
+    "name": "엘 에네미고 말벡",
+    "name_en": "El Enemigo Malbec",
+    "type": "red",
+    "grape": [
+      "말벡",
+      "까베르네 프랑",
+      "쁘띠 베르도"
+    ],
+    "country": "아르헨티나",
+    "region": "멘도사",
+    "vintage": null,
+    "price_krw": 34900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "오크",
+      "바닐라",
+      "초콜릿",
+      "블랙베리",
+      "자두",
+      "블루베리"
+    ],
+    "style_tags": [
+      "oaky"
+    ],
+    "food_pairing": [
+      "chicken",
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "오크·바닐라 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5839",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W255",
+    "name": "배비치 블랙 라벨 말보로 소비뇽 블랑",
+    "name_en": "Babich Black Label Marlborough Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 22900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "자몽",
+      "레몬",
+      "열대 과일",
+      "패션프루트",
+      "청사과",
+      "감귤"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "refresh"
+    ],
+    "summary": "자몽·레몬 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/3709",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W256",
+    "name": "그로브 밀, 소비뇽 블랑",
+    "name_en": "Grove Mill Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 21700,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "구아바",
+      "패션프루트",
+      "시트러스",
+      "그린 애플",
+      "라임",
+      "레몬"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "구아바·패션프루트 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/13155",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W257",
+    "name": "브레드 앤 버터 피노 누아",
+    "name_en": "Bread & Butter Pinot Noir",
+    "type": "red",
+    "grape": [
+      "피노 누아"
+    ],
+    "country": "미국",
+    "region": null,
+    "vintage": null,
+    "price_krw": 29900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "체리",
+      "카시스",
+      "오크",
+      "라즈베리",
+      "산딸기",
+      "스모키"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "pork"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "quiet"
+    ],
+    "summary": "체리·카시스 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/3755",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W258",
+    "name": "생 클레어, 비카스 초이스 소비뇽 블랑 스파클링",
+    "name_en": "Saint Clair Vicar's Choice Sauvignon Blanc Bubbles",
+    "type": "sparkling",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 19400,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12.75,
+    "aroma": [
+      "멜론",
+      "자몽",
+      "블랙커런트",
+      "토마토",
+      "시트러스",
+      "패션프루트"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "멜론·자몽 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/8319",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W259",
+    "name": "소그라페 실크 앤 스파이스",
+    "name_en": "Sogrape Silk & Spice",
+    "type": "red",
+    "grape": [
+      "투리가 나시오날",
+      "알리칸테 부쉐",
+      "바가",
+      "시라"
+    ],
+    "country": "포르투갈",
+    "region": "리스본",
+    "vintage": null,
+    "price_krw": 19900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "블랙커런트",
+      "바닐라",
+      "모카",
+      "정향",
+      "초콜릿",
+      "블랙베리"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "daily"
+    ],
+    "food_pairing": [
+      "tomato_based",
+      "pork",
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙커런트·바닐라 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/4184",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W260",
+    "name": "킨즈마라울리 마라니 킨즈마라울리 레드 세미 스위트",
+    "name_en": "Kindzmarauli Marani Kindzmarauli Red Semi Sweet",
+    "type": "red",
+    "grape": [
+      "사페라비"
+    ],
+    "country": "조지아",
+    "region": "카헤티",
+    "vintage": null,
+    "price_krw": 35900,
+    "volume_ml": 750,
+    "sweetness": "medium_sweet",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 11.5,
+    "aroma": [
+      "레드베리",
+      "딸기",
+      "플로럴",
+      "쥬시",
+      "홍차"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "cheese_charcuterie",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "celebrate"
+    ],
+    "summary": "레드베리·딸기 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/17462",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W261",
+    "name": "마스카 델 타코 수수마니엘로",
+    "name_en": "Masca Del Tacco Susumaniello",
+    "type": "red",
+    "grape": [
+      "수수마니엘로"
+    ],
+    "country": "이탈리아",
+    "region": "풀리아",
+    "vintage": null,
+    "price_krw": 26900,
+    "volume_ml": 750,
+    "sweetness": "medium_sweet",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "low",
+    "abv": 14.5,
+    "aroma": [
+      "블루베리",
+      "바닐라",
+      "허브",
+      "초콜릿",
+      "자두",
+      "블랙베리"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블루베리·바닐라 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/4652",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W262",
+    "name": "싸베 씨 말보로 소비뇽 블랑",
+    "name_en": "Savee Sea Marlborough Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 19500,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "멜론",
+      "자몽",
+      "패션프루트",
+      "허브",
+      "구스베리",
+      "열대 과일"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "cheese_charcuterie",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "멜론·자몽 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/10932",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W263",
+    "name": "프로메사 모스카토",
+    "name_en": "Promesa Moscato",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "스페인",
+    "region": null,
+    "vintage": null,
+    "price_krw": 11300,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "low",
+    "abv": 7.5,
+    "aroma": [
+      "사과",
+      "감귤",
+      "시트러스",
+      "그린 애플",
+      "복숭아",
+      "파인애플"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "spicy",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "사과·감귤 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/4653",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W264",
+    "name": "인비보 X 사라 제시카 파커 말보로 소비뇽 블랑",
+    "name_en": "Invivo X Sarah Jessica Parker Marlborough Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 27900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "라임",
+      "감귤",
+      "시트러스",
+      "자몽",
+      "패션프루트",
+      "구아바"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "라임·감귤 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/4179",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W265",
+    "name": "무초 마스 화이트",
+    "name_en": "Mucho Más White",
+    "type": "white",
+    "grape": [
+      "베르데호",
+      "소비뇽 블랑",
+      "샤르도네"
+    ],
+    "country": "스페인",
+    "region": null,
+    "vintage": null,
+    "price_krw": 17700,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13.25,
+    "aroma": [
+      "복숭아",
+      "살구",
+      "시트러스",
+      "열대 과일",
+      "청사과",
+      "크리미"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "복숭아·살구 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5254",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W266",
+    "name": "보히가스 리제르바 까바 브뤼",
+    "name_en": "Bohigas Cava Brut Reserva",
+    "type": "sparkling",
+    "grape": [
+      "자렐로",
+      "마카베오",
+      "빠레야다"
+    ],
+    "country": "스페인",
+    "region": "까탈루냐 페네데스",
+    "vintage": null,
+    "price_krw": 22900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "사과",
+      "배",
+      "감귤",
+      "시트러스",
+      "흰 꽃"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "fried",
+      "chicken",
+      "cooked_seafood",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "사과·배 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 스타일(까바) 기준 추정 · https://dailyshot.co/m/item/5012",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W267",
+    "name": "바로사 잉크 쉬라즈",
+    "name_en": "Barossa Ink Shiraz",
+    "type": "red",
+    "grape": [
+      "쉬라즈"
+    ],
+    "country": "호주",
+    "region": "바로사 밸리",
+    "vintage": null,
+    "price_krw": 19900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14,
+    "aroma": [
+      "라즈베리",
+      "민트",
+      "시나몬",
+      "자두",
+      "균형 잡힌",
+      "다크 초콜릿"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "complex",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "quiet"
+    ],
+    "summary": "라즈베리·민트 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5061",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W268",
+    "name": "프루노토 모스카토 다스티",
+    "name_en": "Prunotto Moscato d'Asti",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테 아스티",
+    "vintage": null,
+    "price_krw": 26900,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "low",
+    "abv": 5,
+    "aroma": [
+      "리치",
+      "배",
+      "복숭아",
+      "생강",
+      "아카시아 꿀",
+      "멜론"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity"
+    ],
+    "food_pairing": [
+      "cheese_charcuterie",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "리치·배 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/6088",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W269",
+    "name": "세익크리드트리 그랑 리저브 까르미네르",
+    "name_en": "Sacred Tree Gran Reserve Carménère",
+    "type": "red",
+    "grape": [
+      "까르미네르"
+    ],
+    "country": "칠레",
+    "region": "마울레 밸리",
+    "vintage": null,
+    "price_krw": 12900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "블랙베리",
+      "블랙 페퍼",
+      "열대 과일"
+    ],
+    "style_tags": [
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "블랙베리·블랙 페퍼 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/27337",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W270",
+    "name": "아리온 모스카토 다스티",
+    "name_en": "Arione Moscato d'Asti",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테 아스티",
+    "vintage": null,
+    "price_krw": 12500,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "low",
+    "abv": 5,
+    "aroma": [
+      "세이지",
+      "시트러스",
+      "복숭아",
+      "살구",
+      "열대 과일"
+    ],
+    "style_tags": [
+      "smooth",
+      "daily"
+    ],
+    "food_pairing": [
+      "light_snack",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "세이지·시트러스 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/11704",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W271",
+    "name": "카파르조 브루넬로 디 몬탈치노 2021",
+    "name_en": "Caparzo Brunello di Montalcino 2021",
+    "type": "red",
+    "grape": [
+      "산지오베제"
+    ],
+    "country": "이탈리아",
+    "region": "토스카나 브루넬로 디 몬탈치노",
+    "vintage": 2021,
+    "price_krw": 49900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 14,
+    "aroma": [
+      "체리",
+      "말린 꽃",
+      "야생 베리류",
+      "가죽"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "tomato_based",
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "quiet"
+    ],
+    "summary": "체리·말린 꽃 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/39451",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W272",
+    "name": "조닌 카스텔로 델 포지오 모스카토 다스티",
+    "name_en": "Zonin Castello Del Poggio Moscato d'Asti",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테 아스티",
+    "vintage": null,
+    "price_krw": 17900,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "low",
+    "abv": 5.5,
+    "aroma": [
+      "복숭아",
+      "사과",
+      "배",
+      "꿀",
+      "미네랄리티",
+      "감귤"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "cheese_charcuterie",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "복숭아·사과 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/7710",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W273",
+    "name": "봄바 소비뇽 블랑",
+    "name_en": "Bomba Selección Especial Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "스페인",
+    "region": "후미야",
+    "vintage": null,
+    "price_krw": 12700,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 12,
+    "aroma": [
+      "멜론",
+      "청사과",
+      "레몬",
+      "시트러스",
+      "리치"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "멜론·청사과 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/28257",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W274",
+    "name": "보스키 델 시뇨리 모스카토 다스티",
+    "name_en": "Boschi Del Signori Moscato d'Asti",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테",
+    "vintage": null,
+    "price_krw": 9900,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "low",
+    "abv": 5.5,
+    "aroma": [
+      "플로럴",
+      "시트러스",
+      "레몬",
+      "배"
+    ],
+    "style_tags": [
+      "smooth",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "cream_based",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "플로럴·시트러스 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/28962",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W275",
+    "name": "릴렉스 리슬링",
+    "name_en": "Relax Riesling",
+    "type": "white",
+    "grape": [
+      "리슬링"
+    ],
+    "country": "독일",
+    "region": "모젤",
+    "vintage": null,
+    "price_krw": 9900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 9,
+    "aroma": [
+      "사과",
+      "서양 배",
+      "복숭아",
+      "시트러스",
+      "레몬"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "pork"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "사과·서양 배 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/15532",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W276",
+    "name": "마스카 델 타코 올드 바인 프리미티보",
+    "name_en": "Masca del Tacco Old Vines Primitivo",
+    "type": "red",
+    "grape": [
+      "프리미티보"
+    ],
+    "country": "이탈리아",
+    "region": "풀리아",
+    "vintage": null,
+    "price_krw": 18900,
+    "volume_ml": 750,
+    "sweetness": "medium_sweet",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "low",
+    "abv": 14,
+    "aroma": [
+      "붉은 과일",
+      "약간의 산미"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "tomato_based",
+      "pork",
+      "beef"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "casual"
+    ],
+    "summary": "붉은 과일·약간의 산미 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/30544",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W277",
+    "name": "루포 메라빌리아 트레 디 트레",
+    "name_en": "Lupo Meraviglia Tre di Tre",
+    "type": "red",
+    "grape": [
+      "네그로아마로",
+      "알리아니코",
+      "프리미티보"
+    ],
+    "country": "이탈리아",
+    "region": "풀리아",
+    "vintage": null,
+    "price_krw": 19900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "붉은 과일",
+      "오크",
+      "농축된",
+      "과일 잼",
+      "스파이시"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "balanced",
+      "daily"
+    ],
+    "food_pairing": [
+      "pork",
+      "beef",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "붉은 과일·오크 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/14946",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W278",
+    "name": "브레드 앤 버터 샤르도네",
+    "name_en": "Bread & Butter Chardonnay",
+    "type": "white",
+    "grape": [
+      "샤르도네"
+    ],
+    "country": "미국",
+    "region": "나파 밸리",
+    "vintage": null,
+    "price_krw": 29900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "버터",
+      "오크",
+      "바닐라",
+      "빵",
+      "바나나",
+      "치즈"
+    ],
+    "style_tags": [
+      "smooth",
+      "oaky"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cream_based",
+      "tomato_based",
+      "cooked_seafood"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "버터·오크 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/3753",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W279",
+    "name": "브레드 앤 버터 까베르네 소비뇽",
+    "name_en": "Bread & Butter Cabernet Sauvignon",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽"
+    ],
+    "country": "미국",
+    "region": "나파 밸리",
+    "vintage": null,
+    "price_krw": 29900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "딸기",
+      "장작",
+      "바닐라",
+      "오크",
+      "초콜릿",
+      "커피"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "pork",
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "딸기·장작 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/3754",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W280",
+    "name": "우노 프리미티보 디 만두리아",
+    "name_en": "Uno Primitivo di Manduria",
+    "type": "red",
+    "grape": [
+      "프리미티보"
+    ],
+    "country": "이탈리아",
+    "region": "풀리아 만두리아",
+    "vintage": null,
+    "price_krw": 22900,
+    "volume_ml": 750,
+    "sweetness": "medium_sweet",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "low",
+    "abv": 14,
+    "aroma": [
+      "라즈베리",
+      "블루베리",
+      "바닐라",
+      "체리",
+      "자두",
+      "초콜릿"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "tomato_based",
+      "pork",
+      "beef"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "라즈베리·블루베리 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/23583",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W281",
+    "name": "보시오 트로피칼 모스카토 망고",
+    "name_en": "Bosio Tropical Moscato Mango",
+    "type": "white",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테",
+    "vintage": null,
+    "price_krw": 11900,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "low",
+    "abv": 5.5,
+    "aroma": [
+      "망고",
+      "꽃"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "cream_based",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "refresh"
+    ],
+    "summary": "망고·꽃 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/12321",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W282",
+    "name": "베서니 퍼스트 빌리지 바로사 밸리 GSM",
+    "name_en": "Bethany First Village Barossa Valley GSM",
+    "type": "red",
+    "grape": [
+      "그르나슈",
+      "쉬라즈",
+      "무르베드르"
+    ],
+    "country": "호주",
+    "region": "바로사 밸리",
+    "vintage": null,
+    "price_krw": 33900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "레드베리",
+      "가벼운 오크",
+      "검붉은 과일",
+      "붉은 베리류"
+    ],
+    "style_tags": [
+      "fruity"
+    ],
+    "food_pairing": [
+      "pork",
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "레드베리·가벼운 오크 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/17217",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W283",
+    "name": "투핸즈 엔젤스 쉐어 쉬라즈",
+    "name_en": "Two Hands Angels' Share Shiraz",
+    "type": "red",
+    "grape": [
+      "쉬라즈"
+    ],
+    "country": "호주",
+    "region": "맥라렌 베일",
+    "vintage": null,
+    "price_krw": 38700,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "자두",
+      "블루베리",
+      "블랙베리",
+      "바닐라",
+      "초콜릿",
+      "후추"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "pork",
+      "beef"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "자두·블루베리 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5020",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W284",
+    "name": "오타루 나이아가라",
+    "name_en": "Otaru Niagara",
+    "type": "white",
+    "grape": [
+      "나이아가라"
+    ],
+    "country": "일본",
+    "region": null,
+    "vintage": null,
+    "price_krw": 25900,
+    "volume_ml": 720,
+    "sweetness": null,
+    "tannin": null,
+    "body": null,
+    "acidity": null,
+    "abv": 10,
+    "aroma": [
+      "복숭아",
+      "시트러스"
+    ],
+    "style_tags": [
+      "fruity"
+    ],
+    "food_pairing": [],
+    "occasion_tags": [],
+    "summary": "복숭아·시트러스 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 맛 정보 없음 · https://dailyshot.co/m/item/24792",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W285",
+    "name": "아리온 러스치케토 로쏘",
+    "name_en": "Arione Rustichetto Rosso",
+    "type": "red",
+    "grape": [
+      "브라케토",
+      "말바시아"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테",
+    "vintage": null,
+    "price_krw": 10900,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "low",
+    "abv": 6.5,
+    "aroma": [
+      "플로럴",
+      "붉은 베리류",
+      "쥬시"
+    ],
+    "style_tags": [
+      "smooth",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "light_snack",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "romantic"
+    ],
+    "summary": "플로럴·붉은 베리류 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/22628",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W286",
+    "name": "람부르스코 로제 아마빌레",
+    "name_en": "Lambrusco Rose Amabile",
+    "type": "rose",
+    "grape": [
+      "람부르스코"
+    ],
+    "country": "이탈리아",
+    "region": "에밀리아 로마냐",
+    "vintage": null,
+    "price_krw": 12200,
+    "volume_ml": 750,
+    "sweetness": "medium_sweet",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 7.5,
+    "aroma": [
+      "딸기",
+      "라즈베리",
+      "살구"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "cheese_charcuterie",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "celebrate"
+    ],
+    "summary": "딸기·라즈베리 향의 로제 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/25843",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W287",
+    "name": "다스 이스트 리슬링",
+    "name_en": "Das Ist Riesling",
+    "type": "white",
+    "grape": [
+      "리슬링"
+    ],
+    "country": "독일",
+    "region": "라인헤센",
+    "vintage": null,
+    "price_krw": 15900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 11,
+    "aroma": [
+      "청사과",
+      "시트러스"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "spicy",
+      "pork"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "청사과·시트러스 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/35884",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W288",
+    "name": "루이 페드리에 브뤼",
+    "name_en": "Louis Perdrier Brut",
+    "type": "sparkling",
+    "grape": [
+      "샤르도네",
+      "베르데호"
+    ],
+    "country": "프랑스",
+    "region": "부르고뉴",
+    "vintage": null,
+    "price_krw": 8900,
+    "volume_ml": 750,
+    "sweetness": "medium_sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 11,
+    "aroma": [
+      "사과",
+      "살구",
+      "복숭아",
+      "멜론",
+      "청사과",
+      "배"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "fried",
+      "chicken",
+      "tomato_based",
+      "raw_seafood",
+      "cooked_seafood"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "comfort"
+    ],
+    "summary": "사과·살구 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/4064",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W289",
+    "name": "라 스피네따 모스카토 다스티 브리꼬 콸리아",
+    "name_en": "La Spinetta Moscato d'Asti Bricco Quaglia",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테 아스티",
+    "vintage": null,
+    "price_krw": 30900,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "low",
+    "abv": 5,
+    "aroma": [
+      "감귤",
+      "시트러스",
+      "레몬",
+      "라임",
+      "오렌지",
+      "배"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity"
+    ],
+    "food_pairing": [
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "감귤·시트러스 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/4111",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W290",
+    "name": "빌라 욜란다 모스카토 다스티",
+    "name_en": "Villa Jolanda Moscato d'Asti",
+    "type": "sparkling",
+    "grape": [
+      "모스카토 비앙코"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테 아스티",
+    "vintage": null,
+    "price_krw": 16500,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "low",
+    "abv": 5.5,
+    "aroma": [
+      "꽃",
+      "꿀",
+      "감귤",
+      "시트러스",
+      "복숭아",
+      "살구"
+    ],
+    "style_tags": [
+      "smooth",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "dessert",
+      "chocolate"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "꽃·꿀 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5024",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W291",
+    "name": "베서니 블루 쿼리 쉬라즈",
+    "name_en": "Bethany Blue Quarry Shiraz",
+    "type": "red",
+    "grape": [
+      "쉬라즈"
+    ],
+    "country": "호주",
+    "region": "바로사 밸리",
+    "vintage": null,
+    "price_krw": 49900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "블랙 체리",
+      "정향",
+      "오크",
+      "다크 초콜릿",
+      "블랙베리"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "tomato_based",
+      "beef"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블랙 체리·정향 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/18836",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W292",
+    "name": "투 리버즈 소비뇽 블랑",
+    "name_en": "Two Rivers Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": null,
+    "vintage": null,
+    "price_krw": 32000,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13.25,
+    "aroma": [
+      "감귤",
+      "미네랄리티",
+      "시트러스",
+      "허브",
+      "열대 과일",
+      "파인애플"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "감귤·미네랄리티 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/6152",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W293",
+    "name": "푸나무 소비뇽 블랑",
+    "name_en": "Pounamu Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 22900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "젖은 돌",
+      "자몽",
+      "꿀",
+      "멜론",
+      "풀",
+      "복숭아"
+    ],
+    "style_tags": [
+      "fresh"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "젖은 돌·자몽 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/3686",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W294",
+    "name": "꼬또 데 이마스 그랑 리제르바",
+    "name_en": "Coto de Imaz Gran Reserva",
+    "type": "red",
+    "grape": [
+      "템프라니요"
+    ],
+    "country": "스페인",
+    "region": "리오하",
+    "vintage": null,
+    "price_krw": 43900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "low",
+    "abv": 13.5,
+    "aroma": [
+      "가죽",
+      "구운 빵",
+      "스파이시",
+      "코코넛",
+      "말린 과일",
+      "붉은 과일"
+    ],
+    "style_tags": [
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "pork",
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "가죽·구운 빵 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5534",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W295",
+    "name": "마르자스",
+    "name_en": "Marzas",
+    "type": "red",
+    "grape": [
+      "모나스트렐"
+    ],
+    "country": "스페인",
+    "region": "후미야",
+    "vintage": null,
+    "price_krw": 17900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "체리",
+      "라즈베리",
+      "블루베리",
+      "풀잎"
+    ],
+    "style_tags": [
+      "fruity",
+      "balanced",
+      "daily"
+    ],
+    "food_pairing": [
+      "pork",
+      "beef"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "quiet"
+    ],
+    "summary": "체리·라즈베리 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/32782",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W296",
+    "name": "프레시넷 꼬든 네그로 까바 브뤼",
+    "name_en": "Freixenet Cordon Negro Cava Brut",
+    "type": "sparkling",
+    "grape": [
+      "파렐라다",
+      "마카베오",
+      "자렐로"
+    ],
+    "country": "스페인",
+    "region": null,
+    "vintage": null,
+    "price_krw": 22100,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 11.5,
+    "aroma": [
+      "꽃",
+      "멜론",
+      "파인애플",
+      "레몬",
+      "풋사과",
+      "배"
+    ],
+    "style_tags": [
+      "fresh",
+      "aromatic"
+    ],
+    "food_pairing": [],
+    "occasion_tags": [
+      "celebrate",
+      "refresh"
+    ],
+    "summary": "꽃·멜론 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 스타일(까바) 기준 추정 · https://dailyshot.co/m/item/3614",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W297",
+    "name": "마스카 델 타코 루 라빠이오 프리미티보 디 만두리아",
+    "name_en": "Masca del Tacco Lu Rappaio Primitivo di Manduria",
+    "type": "red",
+    "grape": [
+      "프리미티보"
+    ],
+    "country": "이탈리아",
+    "region": "풀리아 만두리아",
+    "vintage": null,
+    "price_krw": 31000,
+    "volume_ml": 750,
+    "sweetness": "medium_sweet",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "low",
+    "abv": 14,
+    "aroma": [
+      "로즈마리",
+      "바닐라",
+      "오크",
+      "담배",
+      "딸기 잼",
+      "민트"
+    ],
+    "style_tags": [
+      "smooth",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "pork",
+      "beef"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "로즈마리·바닐라 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/4651",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W298",
+    "name": "테누타 안토니니 24 까라티 비앙코",
+    "name_en": "Tenuta Antonini 24 Carati Bianco",
+    "type": "white",
+    "grape": [
+      "페코리노"
+    ],
+    "country": "이탈리아",
+    "region": "아부르쪼",
+    "vintage": null,
+    "price_krw": 32900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 12.5,
+    "aroma": [
+      "사과",
+      "복숭아",
+      "꿀",
+      "감귤",
+      "미네랄리티"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "balanced"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "사과·복숭아 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/23438",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W299",
+    "name": "로달리 모스카토 다스티",
+    "name_en": "Lodali Moscato d'Asti",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테",
+    "vintage": null,
+    "price_krw": 30000,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 5,
+    "aroma": [
+      "복숭아",
+      "배",
+      "꽃",
+      "꿀",
+      "레몬",
+      "사과"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "chicken",
+      "tomato_based",
+      "raw_seafood",
+      "cooked_seafood",
+      "vegetable",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "복숭아·배 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/13621",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W300",
+    "name": "마츠 엘 레시오",
+    "name_en": "Matsu El Recio",
+    "type": "red",
+    "grape": [
+      "템프라니요"
+    ],
+    "country": "스페인",
+    "region": "카스티야 토로",
+    "vintage": null,
+    "price_krw": 29900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "초콜릿",
+      "바닐라",
+      "다크 초콜릿"
+    ],
+    "style_tags": [
+      "oaky"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "pork",
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "초콜릿·바닐라 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 품종(템프라니요) 기준 추정 · https://dailyshot.co/m/item/5192",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W301",
+    "name": "조지 미쉘 말보로 소비뇽 블랑",
+    "name_en": "Georges Michel Marlborough Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 25900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "감귤",
+      "시트러스",
+      "라임",
+      "레몬",
+      "열대 과일",
+      "파인애플"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "감귤·시트러스 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5226",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W302",
+    "name": "테라스 가우다",
+    "name_en": "Terras Gauda",
+    "type": "white",
+    "grape": [
+      "알바리뇨",
+      "루레로",
+      "카이뇨 블랑코"
+    ],
+    "country": "스페인",
+    "region": "리아스 바이사스",
+    "vintage": null,
+    "price_krw": 41900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 12.5,
+    "aroma": [
+      "배",
+      "사과",
+      "감귤",
+      "시트러스",
+      "라임"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "balanced"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "배·사과 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5294",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W303",
+    "name": "오이스터 베이 소비뇽 블랑",
+    "name_en": "Oyster Bay Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 30900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "열대 과일",
+      "시트러스",
+      "레몬",
+      "자몽",
+      "사과",
+      "멜론"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "열대 과일·시트러스 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 품종(소비뇽 블랑) 기준 추정 · https://dailyshot.co/m/item/3687",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W304",
+    "name": "비에티 모스카토 다스티",
+    "name_en": "Vietti Moscato d'Asti",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테 아스티",
+    "vintage": null,
+    "price_krw": 32000,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "low",
+    "abv": 5.5,
+    "aroma": [
+      "복숭아",
+      "장미",
+      "진저",
+      "균형 잡힌"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "cream_based",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "romantic"
+    ],
+    "summary": "복숭아·장미 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5005",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W305",
+    "name": "라파우라 스프링스 소비뇽 블랑",
+    "name_en": "Rapaura Springs Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 21700,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "자몽",
+      "시트러스",
+      "레몬 껍질",
+      "열대 과일",
+      "패션프루트"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "tomato_based",
+      "raw_seafood",
+      "cooked_seafood",
+      "cheese_charcuterie",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "자몽·시트러스 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/19028",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W306",
+    "name": "테리토리오 레드",
+    "name_en": "Território Tinto",
+    "type": "red",
+    "grape": [
+      "카스텔라옹",
+      "틴타 로리즈",
+      "투리가 나시오날",
+      "칼라독"
+    ],
+    "country": "포르투갈",
+    "region": "리스본",
+    "vintage": null,
+    "price_krw": 13800,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "스파이스",
+      "검붉은 과일",
+      "체리"
+    ],
+    "style_tags": [
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "스파이스·검붉은 과일 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/36545",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W307",
+    "name": "반피 로사 리갈",
+    "name_en": "Banfi Rosa Regale",
+    "type": "sparkling",
+    "grape": [
+      "브라케토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테",
+    "vintage": null,
+    "price_krw": 34900,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "low",
+    "abv": 7.5,
+    "aroma": [
+      "장미",
+      "초콜릿",
+      "딸기",
+      "딸기 잼",
+      "라즈베리",
+      "꿀"
+    ],
+    "style_tags": [
+      "smooth",
+      "aromatic",
+      "oaky"
+    ],
+    "food_pairing": [
+      "fried",
+      "chicken",
+      "tomato_based",
+      "raw_seafood"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "romantic"
+    ],
+    "summary": "장미·초콜릿 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/8944",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W308",
+    "name": "킹핀 레드",
+    "name_en": "Kingpin Red",
+    "type": "red",
+    "grape": [
+      "템프라니요",
+      "시라",
+      "까베르네 소비뇽"
+    ],
+    "country": "스페인",
+    "region": null,
+    "vintage": null,
+    "price_krw": 16900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "자두",
+      "블랙베리",
+      "바닐라",
+      "블랙커런트",
+      "체리",
+      "오크"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "자두·블랙베리 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/15247",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W309",
+    "name": "샤또 보류어 보르도 슈페리어 2019",
+    "name_en": "Chateau Beaulieu Bordeaux Superieur 2019",
+    "type": "red",
+    "grape": [
+      "메를로",
+      "까베르네 소비뇽",
+      "까베르네 프랑"
+    ],
+    "country": "프랑스",
+    "region": "보르도",
+    "vintage": 2019,
+    "price_krw": 12200,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "오크",
+      "타바코",
+      "바닐라",
+      "블랙커런트",
+      "검붉은 과일"
+    ],
+    "style_tags": [
+      "fresh",
+      "oaky",
+      "complex",
+      "daily"
+    ],
+    "food_pairing": [
+      "chicken",
+      "tomato_based",
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "오크·타바코 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/26127",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W310",
+    "name": "시데랄",
+    "name_en": "Sideral",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽",
+      "까베르네 프랑",
+      "까르미네르",
+      "시라",
+      "쁘띠 베르도"
+    ],
+    "country": "칠레",
+    "region": "카차포알 밸리",
+    "vintage": null,
+    "price_krw": 36900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14.5,
+    "aroma": [
+      "붉은 과일",
+      "블랙커런트",
+      "삼나무",
+      "체리",
+      "카시스",
+      "자두"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "celebrate"
+    ],
+    "summary": "붉은 과일·블랙커런트 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 품종(카베르네 소비뇽) 기준 추정 · https://dailyshot.co/m/item/3938",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W311",
+    "name": "보니타 모스카토",
+    "name_en": "Bonita Moscato",
+    "type": "sparkling",
+    "grape": [
+      "모스카텔"
+    ],
+    "country": "스페인",
+    "region": "발렌시아",
+    "vintage": null,
+    "price_krw": 17000,
+    "volume_ml": 750,
+    "sweetness": "medium_sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "low",
+    "abv": 7.5,
+    "aroma": [
+      "서양 배",
+      "풋사과",
+      "열대 과일",
+      "망고",
+      "시트러스"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "vegetable",
+      "light_snack",
+      "none"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "서양 배·풋사과 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/9571",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W312",
+    "name": "마츠 엘 피카로",
+    "name_en": "Matsu El Picaro",
+    "type": "red",
+    "grape": [
+      "템프라니요"
+    ],
+    "country": "스페인",
+    "region": "카스티야 토로",
+    "vintage": null,
+    "price_krw": 19900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "젤리",
+      "블랙베리 잼",
+      "감초",
+      "스파이시",
+      "블랙 체리",
+      "라즈베리"
+    ],
+    "style_tags": [
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "pork",
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "젤리·블랙베리 잼 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 품종(템프라니요) 기준 추정 · https://dailyshot.co/m/item/4210",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W313",
+    "name": "클라우디 베이 펠로루스 브뤼",
+    "name_en": "Cloudy Bay Pelorus Brut",
+    "type": "sparkling",
+    "grape": [
+      "샤르도네",
+      "피노 누아"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 40900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "사과",
+      "배",
+      "복숭아",
+      "구운 빵",
+      "브리오슈"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "dessert"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "사과·배 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/10228",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W314",
+    "name": "마스카 델 타코 루리 아파씨테 파씨토",
+    "name_en": "Masca del Tacco Lu'Li Appassite Passito",
+    "type": "red",
+    "grape": [
+      "프리미티보"
+    ],
+    "country": "이탈리아",
+    "region": "풀리아",
+    "vintage": null,
+    "price_krw": 26500,
+    "volume_ml": 750,
+    "sweetness": "medium_sweet",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "low",
+    "abv": 14.5,
+    "aroma": [
+      "야생 체리",
+      "붉은 베리류",
+      "장미꽃",
+      "허브",
+      "유칼립투스",
+      "블랙 체리"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "tomato_based",
+      "pork",
+      "beef"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "romantic"
+    ],
+    "summary": "야생 체리·붉은 베리류 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/6603",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W315",
+    "name": "클림트 키스 뀌베 브뤼",
+    "name_en": "Klimt Kiss Cuvee Brut",
+    "type": "sparkling",
+    "grape": [
+      "벨쉬리슬링",
+      "피노 블랑",
+      "샤르도네"
+    ],
+    "country": "오스트리아",
+    "region": "빈",
+    "vintage": null,
+    "price_krw": 27900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 11.5,
+    "aroma": [
+      "사과",
+      "감귤",
+      "시트러스",
+      "모과",
+      "복숭아",
+      "청사과"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "사과·감귤 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/4705",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W316",
+    "name": "파올로 사라코 모스카토 다스티",
+    "name_en": "Paolo Saracco Moscato d'Asti",
+    "type": "sparkling",
+    "grape": [
+      "모스카토 비앙코"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테 아스티",
+    "vintage": null,
+    "price_krw": 35000,
+    "volume_ml": 750,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "low",
+    "abv": 5.5,
+    "aroma": [
+      "핵과류",
+      "허브",
+      "시트러스",
+      "복숭아",
+      "배",
+      "사과"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity"
+    ],
+    "food_pairing": [
+      "cream_based",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "핵과류·허브 향의 스파클링 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5023",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W317",
+    "name": "서던 오션 소비뇽 블랑",
+    "name_en": "Southern Ocean Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 28800,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "감귤",
+      "시트러스",
+      "열대 과일",
+      "미네랄리티",
+      "패션프루트"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "감귤·시트러스 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5971",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W318",
+    "name": "거브너 화이트",
+    "name_en": "The Guv'nor White",
+    "type": "white",
+    "grape": [
+      "베르데호",
+      "소비뇽 블랑",
+      "샤르도네"
+    ],
+    "country": "스페인",
+    "region": "카스티야",
+    "vintage": null,
+    "price_krw": 14500,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 12.5,
+    "aroma": [
+      "열대 과일",
+      "시트러스",
+      "서양 배",
+      "핵과류",
+      "복숭아",
+      "약간의 산미"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "fried",
+      "raw_seafood",
+      "cooked_seafood"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "열대 과일·시트러스 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/21865",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W319",
+    "name": "지오그라피코 브루넬로 디 몬탈치노",
+    "name_en": "Geografico Brunello di Montalcino",
+    "type": "red",
+    "grape": [
+      "산지오베제 그로쏘"
+    ],
+    "country": "이탈리아",
+    "region": "토스카나",
+    "vintage": null,
+    "price_krw": 49900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 14,
+    "aroma": [
+      "딸기",
+      "감초",
+      "초콜릿",
+      "균형 잡힌"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "딸기·감초 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/18170",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W320",
+    "name": "루포 메라빌리아 두에 디 두에",
+    "name_en": "Lupo Meraviglia Due di Due",
+    "type": "red",
+    "grape": [
+      "네그로아마로",
+      "말바시아"
+    ],
+    "country": "이탈리아",
+    "region": "풀리아",
+    "vintage": null,
+    "price_krw": 22900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "블랙베리",
+      "블랙커런트",
+      "블루베리",
+      "감초"
+    ],
+    "style_tags": [
+      "fruity"
+    ],
+    "food_pairing": [
+      "tomato_based",
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "블랙베리·블랙커런트 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/15626",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W321",
+    "name": "엘 에네미고 샤르도네",
+    "name_en": "El Enemigo Chardonnay",
+    "type": "white",
+    "grape": [
+      "샤르도네"
+    ],
+    "country": "아르헨티나",
+    "region": "멘도사",
+    "vintage": null,
+    "price_krw": 39900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "오크",
+      "버터",
+      "바닐라",
+      "배",
+      "사과",
+      "청사과"
+    ],
+    "style_tags": [
+      "smooth",
+      "oaky",
+      "balanced"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cream_based",
+      "cooked_seafood"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "오크·버터 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5838",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W322",
+    "name": "루나 가이아 치아라몬테시 네로 다볼라",
+    "name_en": "Luna Gaia Chiaramontesi Nero d'Avola",
+    "type": "red",
+    "grape": [
+      "네로 다볼라"
+    ],
+    "country": "이탈리아",
+    "region": "시칠리아",
+    "vintage": null,
+    "price_krw": 31700,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "low",
+    "abv": 13.5,
+    "aroma": [
+      "블루베리",
+      "다크 초콜릿",
+      "딸기",
+      "블랙 체리",
+      "스파이시"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "블루베리·다크 초콜릿 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/10705",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W323",
+    "name": "슐로스 요하니스베르그 겔블락 리슬링 트로켄",
+    "name_en": "Schloss Johannisberg Gelblack Riesling Trocken",
+    "type": "white",
+    "grape": [
+      "리슬링"
+    ],
+    "country": "독일",
+    "region": "라인가우",
+    "vintage": null,
+    "price_krw": 34900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "배",
+      "구아바",
+      "청사과",
+      "복숭아",
+      "살구",
+      "레몬"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "spicy",
+      "pork"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "refresh"
+    ],
+    "summary": "배·구아바 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/17567",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W324",
+    "name": "타피 소비뇽 블랑",
+    "name_en": "Tapi Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 29900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "라임",
+      "자몽",
+      "열대 과일",
+      "구스베리",
+      "패션프루트",
+      "미네랄리티"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "natural"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "라임·자몽 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/8621",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W325",
+    "name": "앙시앙 땅 샤르도네 소비뇽",
+    "name_en": "Anciens Temps Chardonnay Sauvignon",
+    "type": "white",
+    "grape": [
+      "샤르도네",
+      "소비뇽 블랑"
+    ],
+    "country": "프랑스",
+    "region": null,
+    "vintage": null,
+    "price_krw": 14800,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 12.5,
+    "aroma": [
+      "라임",
+      "오렌지",
+      "베리"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "라임·오렌지 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 품종(샤르도네) 기준 추정 · https://dailyshot.co/m/item/3738",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W326",
+    "name": "엘 에네미고 까베르네 프랑",
+    "name_en": "El Enemigo Cabernet Franc",
+    "type": "red",
+    "grape": [
+      "까베르네 프랑"
+    ],
+    "country": "아르헨티나",
+    "region": "멘도사",
+    "vintage": null,
+    "price_krw": 39900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "딸기",
+      "훈제 파프리카",
+      "자두",
+      "바닐라",
+      "오크",
+      "블랙베리"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cream_based",
+      "beef",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "딸기·훈제 파프리카 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/8361",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W327",
+    "name": "지오그라피코 보스코 델 그릴로 고베르노",
+    "name_en": "Geografico Bosco del Grillo Governo",
+    "type": "red",
+    "grape": [
+      "산지오베제",
+      "메를로",
+      "콜로리노",
+      "까베르네 소비뇽"
+    ],
+    "country": "이탈리아",
+    "region": "토스카나",
+    "vintage": null,
+    "price_krw": 19900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "라즈베리",
+      "붉은 과일",
+      "체리",
+      "블랙베리",
+      "자두",
+      "초콜릿"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "balanced",
+      "daily"
+    ],
+    "food_pairing": [
+      "tomato_based",
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "라즈베리·붉은 과일 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/6244",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W328",
+    "name": "몰리두커 더 복서",
+    "name_en": "Mollydooker The Boxer",
+    "type": "red",
+    "grape": [
+      "쉬라즈"
+    ],
+    "country": "호주",
+    "region": "맥라렌 베일",
+    "vintage": null,
+    "price_krw": 42900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 16,
+    "aroma": [
+      "모카",
+      "민트",
+      "블랙베리",
+      "블루베리",
+      "체리",
+      "오크"
+    ],
+    "style_tags": [
+      "oaky"
+    ],
+    "food_pairing": [
+      "pork",
+      "beef"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "모카·민트 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5842",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W329",
+    "name": "도그 포인트 소비뇽 블랑",
+    "name_en": "Dog Point Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 32900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "시트러스",
+      "감귤",
+      "허브",
+      "열대 과일",
+      "복숭아",
+      "구아바"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "시트러스·감귤 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 품종(소비뇽 블랑) 기준 추정 · https://dailyshot.co/m/item/3724",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W330",
+    "name": "헨틀리 팜 퍼피 필드 블렌드",
+    "name_en": "Hentley Farm Poppy Field Blend",
+    "type": "white",
+    "grape": [
+      "비오니에",
+      "리슬링",
+      "가르가네가"
+    ],
+    "country": "호주",
+    "region": "바로사 밸리",
+    "vintage": null,
+    "price_krw": 32400,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "low",
+    "abv": 11.5,
+    "aroma": [
+      "레몬",
+      "라임",
+      "시트러스",
+      "복숭아",
+      "사과"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "spicy",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "레몬·라임 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 품종(비오니에) 기준 추정 · https://dailyshot.co/m/item/17700",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W331",
+    "name": "파스쿠아 스윗 로제",
+    "name_en": "Pasqua Sweet Rose",
+    "type": "rose",
+    "grape": [
+      "피노 비앙코",
+      "피노 네로",
+      "샤르도네"
+    ],
+    "country": "이탈리아",
+    "region": "베네토",
+    "vintage": null,
+    "price_krw": 20900,
+    "volume_ml": 750,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 11,
+    "aroma": [
+      "감귤",
+      "시트러스",
+      "라즈베리",
+      "딸기",
+      "복숭아",
+      "살구"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "cheese_charcuterie",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "감귤·시트러스 향의 로제 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/4180",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W332",
+    "name": "라 피우 벨 로제",
+    "name_en": "La Piu Belle Rose",
+    "type": "rose",
+    "grape": [
+      "까베르네 소비뇽",
+      "까베르네 프랑",
+      "시라"
+    ],
+    "country": "칠레",
+    "region": "미야후 밸리",
+    "vintage": null,
+    "price_krw": 46500,
+    "volume_ml": 750,
+    "sweetness": null,
+    "tannin": null,
+    "body": null,
+    "acidity": null,
+    "abv": 13.6,
+    "aroma": [
+      "딸기",
+      "체리",
+      "살구",
+      "라벤더",
+      "바이올렛",
+      "패션프루트"
+    ],
+    "style_tags": [
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "cheese_charcuterie",
+      "dessert"
+    ],
+    "occasion_tags": [],
+    "summary": "딸기·체리 향의 로제 와인",
+    "price_source": "데일리샷 최저가 · 맛 정보 없음 · https://dailyshot.co/m/item/4486",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W333",
+    "name": "빈하다폰테 투리가 나시오날",
+    "name_en": "Vinha da Fonte Touriga Nacional",
+    "type": "red",
+    "grape": [
+      "투리가 나시오날"
+    ],
+    "country": "포르투갈",
+    "region": "세투발",
+    "vintage": null,
+    "price_krw": 10900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "low",
+    "abv": 14,
+    "aroma": [
+      "자두",
+      "블랙베리",
+      "블랙커런트",
+      "바닐라",
+      "오크",
+      "초콜릿"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "oaky",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "자두·블랙베리 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/24971",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W334",
+    "name": "꿀리 뒤떼이 레 샹또",
+    "name_en": "Couly Dutheil Les Chanteaux",
+    "type": "white",
+    "grape": [
+      "슈냉 블랑"
+    ],
+    "country": "프랑스",
+    "region": "루아르",
+    "vintage": null,
+    "price_krw": 45900,
+    "volume_ml": 750,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "high",
+    "abv": 15,
+    "aroma": [
+      "서양 배",
+      "시트러스",
+      "흰 꽃",
+      "미네랄리티",
+      "생강",
+      "꿀"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "refresh"
+    ],
+    "summary": "서양 배·시트러스 향의 화이트 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/16106",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W335",
+    "name": "산 마르짜노 F 네그로아마로",
+    "name_en": "San Marzano F Negroamaro",
+    "type": "red",
+    "grape": [
+      "네그로아마로"
+    ],
+    "country": "이탈리아",
+    "region": "풀리아",
+    "vintage": null,
+    "price_krw": 48900,
+    "volume_ml": 750,
+    "sweetness": "medium_sweet",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "low",
+    "abv": 14.5,
+    "aroma": [
+      "자두",
+      "블루베리",
+      "잼",
+      "바닐라",
+      "오크",
+      "초콜릿"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "tomato_based",
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "자두·블루베리 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/5018",
+    "price_checked_at": "2026-12-18",
+    "sample": false
+  },
+  {
+    "id": "W336",
+    "name": "텔리아니 밸리 킨즈마라울리 레드 세미 스위트",
+    "name_en": "Teliani Valley Kindzmarauli Red Semi Sweet",
+    "type": "red",
+    "grape": [
+      "사페라비"
+    ],
+    "country": "조지아",
+    "region": "카헤티 킨즈마라울리",
+    "vintage": null,
+    "price_krw": 25700,
+    "volume_ml": 750,
+    "sweetness": "medium_sweet",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "라즈베리",
+      "플로럴",
+      "크랜베리",
+      "블랙체리"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "romantic"
+    ],
+    "summary": "라즈베리·플로럴 향의 레드 와인",
+    "price_source": "데일리샷 최저가 · 판매처(데일리샷) 맛 차트 · https://dailyshot.co/m/item/17654",
+    "price_checked_at": "2026-12-18",
+    "sample": false
   }
 ]
