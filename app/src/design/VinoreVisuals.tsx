@@ -5,19 +5,32 @@ import type { ReactNode, SVGProps } from 'react'
  * Vinore's visual-only primitives. No data fetching, photo recognition, scoring or navigation.
  * GlassGlyph is shared by the regular icon and pouring animation so the geometry never diverges.
  */
-type GlassProps = { animated?: boolean }
+type GlassProps = { animated?: boolean; glow?: boolean }
 const BOWL = 'M26 13 C23 21 20 35 20 46 C20 59 30 68 48 70 C66 68 76 59 76 46 C76 35 73 21 70 13 Z'
 
-function GlassGlyph({ animated = false }: GlassProps) {
+function GlassGlyph({ animated = false, glow = false }: GlassProps) {
   const clip = useId()
+  const ids = useId()
   return (
     <g strokeLinecap="round" strokeLinejoin="round">
       <defs><clipPath id={clip}><path d={BOWL} /></clipPath></defs>
+      {glow && <GlowDefs id={ids} />}
+      {/* 빛나는 액체: 잔 뒤로 번지는 빛 */}
+      {glow && <ellipse className="vn-glow__aura" cx="48" cy="54" rx="36" ry="24" filter={`url(#${ids}-blur)`} />}
       <g clipPath={`url(#${clip})`}>
+        {glow ? (
+          <g className="vn-glow__liquid">
+            <path d="M15 42 Q48 36 81 42 V74 H15Z" fill={`url(#${ids}-fill)`} />
+            <path d="M15 42 Q48 36 81 42 V74 H15Z" fill={`url(#${ids}-core)`} />
+            <rect className="vn-glow__sheen" x="-30" y="30" width="18" height="50" fill={`url(#${ids}-sheen)`} transform="skewX(-20)" />
+            <path className="vn-glow__surface" d="M15 42 Q48 36 81 42" strokeWidth="1.6" fill="none" />
+          </g>
+        ) : (
         <g className={animated ? 'vn-liquid--animated' : undefined}>
           <path d="M15 42 Q48 36 81 42 V74 H15Z" fill="var(--vn-wine-fill, #9b304d)" />
           <path d="M15 42 Q48 36 81 42" stroke="var(--vn-highlight, #ffc4d1)" strokeWidth="1.3" fill="none" />
         </g>
+        )}
       </g>
       <path d={BOWL} fill="none" stroke="currentColor" strokeWidth="1.9" />
       <ellipse cx="48" cy="13" rx="22" ry="3.8" fill="none" stroke="currentColor" strokeWidth="1.65" />
@@ -25,6 +38,30 @@ function GlassGlyph({ animated = false }: GlassProps) {
       <path d="M48 70 V123" stroke="currentColor" strokeWidth="1.9" fill="none" />
       <ellipse cx="48" cy="125" rx="18" ry="3.7" stroke="currentColor" strokeWidth="1.75" fill="none" />
     </g>
+  )
+}
+
+/** 빛나는 액체용 그라데이션·번짐 (색은 CSS에서 tokens 색으로 바뀐다) */
+function GlowDefs({ id }: { id: string }) {
+  return (
+    <defs>
+      <linearGradient id={`${id}-fill`} x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" className="vn-glow__stop-top" />
+        <stop offset="1" className="vn-glow__stop-bottom" />
+      </linearGradient>
+      <radialGradient id={`${id}-core`} cx="0.45" cy="0.35" r="0.6">
+        <stop offset="0" className="vn-glow__stop-core" stopOpacity=".75" />
+        <stop offset="1" className="vn-glow__stop-core" stopOpacity="0" />
+      </radialGradient>
+      <linearGradient id={`${id}-sheen`} x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stopColor="var(--vn-art-ink)" stopOpacity="0" />
+        <stop offset=".5" stopColor="var(--vn-art-ink)" stopOpacity=".55" />
+        <stop offset="1" stopColor="var(--vn-art-ink)" stopOpacity="0" />
+      </linearGradient>
+      <filter id={`${id}-blur`} x="-60%" y="-80%" width="220%" height="260%">
+        <feGaussianBlur stdDeviation="7" />
+      </filter>
+    </defs>
   )
 }
 
@@ -42,10 +79,10 @@ function BottleGlyph({ color = '#522039' }: { color?: string }) {
 
 type ArtProps = Omit<SVGProps<SVGSVGElement>, 'viewBox' | 'children'>
 
-export function WineGlass({ className = '', ...props }: ArtProps) {
+export function WineGlass({ className = '', glow = false, ...props }: ArtProps & { glow?: boolean }) {
   return (
     <svg {...props} className={`vn-art vn-wine-glass ${className}`} viewBox="0 0 96 136" fill="none" aria-hidden="true">
-      <GlassGlyph />
+      <GlassGlyph glow={glow} />
     </svg>
   )
 }

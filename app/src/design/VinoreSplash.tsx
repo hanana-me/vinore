@@ -14,14 +14,14 @@ export function VinoreSplash({
   brand = 'Vinore',
   wordOrigin = 'Vino + Umore',
   meaning = '(와인 + 기분)',
-  phrase = '눈앞의 진열장에서,\n나에게 어울리는 한 병',
+  phrase,
 }: SplashProps) {
   return (
     <main className="vn-screen vn-splash" aria-label={brand}>
       <VinoreBrand large>{brand}</VinoreBrand>
       <p className="vn-splash__meaning">{wordOrigin} <span>{meaning}</span></p>
-      <div className="vn-splash__rule" aria-hidden="true" />
-      <p className="vn-splash__phrase">{phrase}</p>
+      {phrase && <div className="vn-splash__rule" aria-hidden="true" />}
+      {phrase && <p className="vn-splash__phrase">{phrase}</p>}
       <WineGlass />
     </main>
   )

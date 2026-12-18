@@ -29,17 +29,49 @@
 /* 결과 하단 버튼 */
 .vinore-theme .result__body > .action { margin-top: 2px; }
 
-/* 홈 와인잔: 레드 → 로제 → 화이트 → 로제 → 레드 순으로 색이 계속 바뀜 */
-.vinore-theme .home__glass path[fill^="var(--vn-wine-fill"] {
+/* 홈 와인잔: 빛나는 액체 — 레드 → 로제 → 화이트 → 로제 → 레드로 색이 계속 바뀜 */
+/* 색 변화를 부드럽게 보간하려면 등록이 필요 — initial-value는 문법상 고정값만 가능, 바로 tokens 색(--vn-red)으로 덮어쓴다 */
+@property --vn-liquid { syntax: '<color>'; inherits: true; initial-value: #AB4D63; }
+.vinore-theme .home__glass {
+  --vn-liquid: var(--vn-red);
   animation: vn-wine-cycle 8s ease-in-out infinite;
 }
 @keyframes vn-wine-cycle {
-  0%, 100% { fill: var(--vn-red); }
-  25%, 75% { fill: var(--vn-rose); }
-  50% { fill: var(--vn-white); }
+  0%, 100% { --vn-liquid: var(--vn-red); }
+  25%, 75% { --vn-liquid: var(--vn-rose); }
+  50% { --vn-liquid: var(--vn-white); }
 }
+.vinore-theme .vn-glow__stop-top { stop-color: color-mix(in srgb, var(--vn-liquid) 70%, var(--vn-art-ink)); }
+.vinore-theme .vn-glow__stop-bottom { stop-color: color-mix(in srgb, var(--vn-liquid) 75%, var(--vn-bg)); }
+.vinore-theme .vn-glow__stop-core { stop-color: color-mix(in srgb, var(--vn-liquid) 40%, var(--vn-art-ink)); }
+.vinore-theme .vn-glow__aura {
+  fill: var(--vn-liquid); opacity: .55;
+  animation: vn-glow-pulse 2.8s ease-in-out infinite;
+}
+.vinore-theme .vn-glow__surface { stroke: color-mix(in srgb, var(--vn-liquid) 35%, var(--vn-art-ink)); }
+.vinore-theme .vn-glow__liquid { animation: vn-glow-bob 3.2s ease-in-out infinite; }
+.vinore-theme .vn-glow__sheen { animation: vn-glow-sheen 4s ease-in-out infinite; }
+@keyframes vn-glow-pulse { 0%, 100% { opacity: .55; } 50% { opacity: .95; } }
+@keyframes vn-glow-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-1.2px); } }
+@keyframes vn-glow-sheen { 0% { transform: skewX(-20deg) translateX(0); } 60%, 100% { transform: skewX(-20deg) translateX(130px); } }
 @media (prefers-reduced-motion: reduce) {
-  .vinore-theme .home__glass path[fill^="var(--vn-wine-fill"] { animation: none; }
+  .vinore-theme .home__glass, .vinore-theme .vn-glow__aura, .vinore-theme .vn-glow__liquid, .vinore-theme .vn-glow__sheen { animation: none; }
+}
+
+/* 질문: 빠른 타이핑 + 선택지가 하나씩 부드럽게 떠오름 */
+.vinore-theme .question__caret {
+  display: inline-block; width: 2px; height: 1em; margin-left: 2px; vertical-align: -0.12em;
+  background: var(--vn-highlight); animation: vn-caret .6s steps(1) infinite;
+}
+@keyframes vn-caret { 50% { opacity: 0; } }
+.vinore-theme .question__body .vn-rise { opacity: 0; transform: translateY(8px); }
+.vinore-theme .question__body.is-ready .vn-rise {
+  animation: vn-rise .34s cubic-bezier(.2, .7, .3, 1) forwards;
+  animation-delay: calc(var(--i, 0) * 50ms);
+}
+@keyframes vn-rise { to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .vinore-theme .question__body .vn-rise { opacity: 1; transform: none; animation: none; }
 }
 
 /* 홈 버튼: 가로 길이를 화면 폭의 3/5로 (좁은 폰에서도 설명이 읽히도록 최소 240px) */

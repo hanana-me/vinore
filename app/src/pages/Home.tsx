@@ -15,7 +15,7 @@ function Home({ onSelect }: Props) {
       </header>
 
       <section className="home__hero">
-        <WineGlass className="home__glass" />
+        <WineGlass className="home__glass" glow />
         <h1 className="home__copy">
           지금 내 기분,
           <br />
