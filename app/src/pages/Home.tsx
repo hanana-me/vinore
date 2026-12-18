@@ -41,7 +41,6 @@ function Home({ onSelect, onBrowse }: Props) {
           onClick={() => press('recommend')}
         >
           <span className="action__title">와인 추천</span>
-          <span className="action__desc">진열장을 찍고 기분에 맞는 와인 고르기</span>
         </button>
         <button
           type="button"
@@ -49,7 +48,6 @@ function Home({ onSelect, onBrowse }: Props) {
           onClick={() => press('find')}
         >
           <span className="action__title">와인 찾기</span>
-          <span className="action__desc">진열장을 찍고 어떤 와인이 있는지 보기</span>
         </button>
         <button
           type="button"
