@@ -15,7 +15,7 @@ createRoot(document.getElementById('root')!).render(
   <StrictMode>
     {/* 소개 화면 문구: docs/brand.md */}
     <VinoreSplashGate
-      durationMs={1000}
+      durationMs={3000}
       wordOrigin="Vino & Umore"
       meaning="(와인과 나의 기분)"
     >
