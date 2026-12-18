@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import type { Mode } from '../App.tsx'
 import { WineGlass } from '../design'
 
@@ -6,7 +7,15 @@ type Props = {
 }
 
 /** ① 홈 — 스플래시 카피 + [와인 추천] · [와인 찾기] 버튼 */
+const PRESS_MS = 160 // 버튼이 눌린 모습이 보이도록 잠깐 기다렸다가 넘어간다
+
 function Home({ onSelect }: Props) {
+  const [pressed, setPressed] = useState<Mode | null>(null)
+  const press = (mode: Mode) => {
+    if (pressed) return
+    setPressed(mode)
+    window.setTimeout(() => onSelect(mode), PRESS_MS)
+  }
   return (
     <main className="home">
       <header className="home__brand">
@@ -26,16 +35,16 @@ function Home({ onSelect }: Props) {
       <nav className="home__actions" aria-label="시작하기">
         <button
           type="button"
-          className="action action--primary"
-          onClick={() => onSelect('recommend')}
+          className={pressed === 'recommend' ? 'action action--primary is-pressed' : 'action action--primary'}
+          onClick={() => press('recommend')}
         >
           <span className="action__title">와인 추천</span>
           <span className="action__desc">진열장을 찍고 기분에 맞는 와인 고르기</span>
         </button>
         <button
           type="button"
-          className="action action--secondary"
-          onClick={() => onSelect('find')}
+          className={pressed === 'find' ? 'action action--secondary is-pressed' : 'action action--secondary'}
+          onClick={() => press('find')}
         >
           <span className="action__title">와인 찾기</span>
           <span className="action__desc">진열장을 찍고 어떤 와인이 있는지 보기</span>

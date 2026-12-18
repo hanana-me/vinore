@@ -6,8 +6,8 @@
   "bottles": [
     {
       "id": "b1",
-      "wineId": "W001",
-      "name": "로저 구라트 브뤼 밀레짐",
+      "wineId": null,
+      "name": "로저 구라트 브뤼",
       "price": 19990,
       "priceVisible": true,
       "box": {
@@ -19,8 +19,8 @@
     },
     {
       "id": "b2",
-      "wineId": "W005",
-      "name": "프리츠 하그 리슬링",
+      "wineId": null,
+      "name": "프리츠하그 리슬링",
       "price": 29990,
       "priceVisible": true,
       "box": {
@@ -32,8 +32,8 @@
     },
     {
       "id": "b3",
-      "wineId": "W060",
-      "name": "간치아 모스카토 다스티",
+      "wineId": null,
+      "name": "간치아 모스카토다스티",
       "price": 24900,
       "priceVisible": true,
       "box": {
@@ -45,8 +45,8 @@
     },
     {
       "id": "b4",
-      "wineId": "W050",
-      "name": "루피노 키안티",
+      "wineId": null,
+      "name": "루피노 키안티 DOCG",
       "price": 20900,
       "priceVisible": true,
       "box": {
@@ -58,8 +58,8 @@
     },
     {
       "id": "b5",
-      "wineId": "W034",
-      "name": "하디스 스탬프 까베르네 메를로",
+      "wineId": null,
+      "name": "하디스 스탬프 까베르네메를로",
       "price": 9900,
       "priceVisible": true,
       "box": {
@@ -71,8 +71,8 @@
     },
     {
       "id": "b6",
-      "wineId": "W059",
-      "name": "커클랜드 말보로 소비뇽 블랑",
+      "wineId": null,
+      "name": "커클랜드 시그니처 말보로 소비뇽 블랑",
       "price": 9790,
       "priceVisible": true,
       "box": {
@@ -84,8 +84,8 @@
     },
     {
       "id": "b7",
-      "wineId": "W021",
-      "name": "까시예로 델 디아블로 까베르네 소비뇽",
+      "wineId": null,
+      "name": "까시에로 델 디아블로 카베르네 소비뇽",
       "price": 18000,
       "priceVisible": true,
       "box": {
@@ -97,8 +97,8 @@
     },
     {
       "id": "b8",
-      "wineId": "W041",
-      "name": "카멜로드 몬테레이 피노 누아",
+      "wineId": null,
+      "name": "카멜 로드 피노 누아",
       "price": 31000,
       "priceVisible": true,
       "box": {
@@ -110,8 +110,8 @@
     },
     {
       "id": "b9",
-      "wineId": "W037",
-      "name": "캔달 잭슨 빈트너스 리저브 샤르도네",
+      "wineId": null,
+      "name": "캔달잭슨 빈트너스 리저브 샤르도네",
       "price": 41000,
       "priceVisible": true,
       "box": {
@@ -123,8 +123,8 @@
     },
     {
       "id": "b10",
-      "wineId": "W009",
-      "name": "알베르 비쇼 샤블리 프리미에 크뤼 레제르브 드 로랑주리",
+      "wineId": null,
+      "name": "알베르 비쇼 샤블리 프리미에 크뤼",
       "price": 54900,
       "priceVisible": true,
       "box": {
@@ -136,8 +136,8 @@
     },
     {
       "id": "b11",
-      "wineId": "W011",
-      "name": "샤또 딸보",
+      "wineId": null,
+      "name": "샤또 딸보 2019",
       "price": 109900,
       "priceVisible": true,
       "box": {
@@ -149,7 +149,7 @@
     },
     {
       "id": "b12",
-      "wineId": "W062",
+      "wineId": null,
       "name": "간치아 모스카토 로제",
       "price": null,
       "priceVisible": false,

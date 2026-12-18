@@ -50,7 +50,7 @@ function Find({ scan, onBack, onRecommend }: Props) {
                 onClick={() => locate(wine.id)}
               >
                 <span className={`badge ${typeClass(wine)}`}>{typeLabel(wine)}</span>
-                <span className="winerow__name">{wine.name}</span>
+                <span className="winerow__name">{wine.info?.name ?? wine.name}</span>
                 <span className={wine.priceVisible ? 'winerow__price' : 'winerow__price winerow__price--unknown'}>
                   {formatPrice(wine.price)}
                 </span>

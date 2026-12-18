@@ -31,6 +31,9 @@ function GlassGlyph({ animated = false, glow = false }: GlassProps) {
               <path className="vn-glow__surface" d={WAVE_TOP} strokeWidth="1.4" fill="none" />
             </g>
             <path d="M10 40 H86 V76 H10Z" fill={`url(#${ids}-core)`} />
+            {/* 무지개빛 물결: 파도처럼 옆으로 지나가며 빛깔이 바뀐다 */}
+            <path className="vn-glow__iri" d={WAVE_TOP} stroke={`url(#${ids}-iri)`} strokeWidth="3.2" fill="none" />
+            <path className="vn-glow__iri vn-glow__iri--low" d={WAVE_TOP} stroke={`url(#${ids}-iri)`} strokeWidth="2" fill="none" />
             <rect className="vn-glow__sheen" x="-30" y="30" width="18" height="50" fill={`url(#${ids}-sheen)`} />
           </g>
         ) : (
@@ -65,6 +68,14 @@ function GlowDefs({ id }: { id: string }) {
         <stop offset="0" stopColor="var(--vn-art-ink)" stopOpacity="0" />
         <stop offset=".5" stopColor="var(--vn-art-ink)" stopOpacity=".55" />
         <stop offset="1" stopColor="var(--vn-art-ink)" stopOpacity="0" />
+      </linearGradient>
+      <linearGradient id={`${id}-iri`} x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stopColor="var(--vn-highlight)" stopOpacity="0" />
+        <stop offset=".25" stopColor="var(--vn-highlight)" />
+        <stop offset=".45" stopColor="var(--vn-white)" />
+        <stop offset=".65" stopColor="var(--vn-sparkling)" />
+        <stop offset=".8" stopColor="var(--vn-sweet)" />
+        <stop offset="1" stopColor="var(--vn-sweet)" stopOpacity="0" />
       </linearGradient>
       <filter id={`${id}-blur`} x="-60%" y="-80%" width="220%" height="260%">
         <feGaussianBlur stdDeviation="5" />

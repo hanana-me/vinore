@@ -54,13 +54,26 @@
 .vinore-theme .vn-glow__wave--back { opacity: .45; animation: vn-wave-back 3.8s linear infinite; }
 .vinore-theme .vn-glow__liquid { animation: vn-glow-bob 3.2s ease-in-out infinite; }
 .vinore-theme .vn-glow__sheen { animation: vn-glow-sheen 4s ease-in-out infinite; }
+/* 무지개빛(iridescent) 물결: 빛깔이 돌며 파도처럼 지나간다 */
+.vinore-theme .vn-glow__iri {
+  mix-blend-mode: screen; opacity: .7;
+  animation: vn-iri-swell 3.4s ease-in-out infinite, vn-iri-hue 6s linear infinite;
+}
+.vinore-theme .vn-glow__iri--low { opacity: .4; animation-name: vn-iri-swell-low, vn-iri-hue; animation-duration: 4.6s, 6s; animation-delay: -1.7s, -3s; }
+@keyframes vn-iri-swell-low { 0% { transform: translate(24px, 12px); } 50% { transform: translate(0, 10px); } 100% { transform: translate(-24px, 12px); } }
+@keyframes vn-iri-swell {
+  0% { transform: translate(-24px, 3px); }
+  50% { transform: translate(0, 1px); }
+  100% { transform: translate(24px, 3px); }
+}
+@keyframes vn-iri-hue { from { filter: hue-rotate(0deg); } to { filter: hue-rotate(360deg); } }
 @keyframes vn-wave { from { transform: translateX(0); } to { transform: translateX(24px); } }
 @keyframes vn-wave-back { from { transform: translate(24px, 1.5px); } to { transform: translate(0, 1.5px); } }
 @keyframes vn-glow-pulse { 0%, 100% { opacity: .55; } 50% { opacity: .95; } }
 @keyframes vn-glow-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-1.5px); } }
 @keyframes vn-glow-sheen { 0% { transform: skewX(-20deg) translateX(0); } 60%, 100% { transform: skewX(-20deg) translateX(130px); } }
 @media (prefers-reduced-motion: reduce) {
-  .vinore-theme .home__glass, .vinore-theme .vn-glow__aura, .vinore-theme .vn-glow__liquid, .vinore-theme .vn-glow__sheen, .vinore-theme .vn-glow__wave--front, .vinore-theme .vn-glow__wave--back { animation: none; }
+  .vinore-theme .home__glass, .vinore-theme .vn-glow__aura, .vinore-theme .vn-glow__liquid, .vinore-theme .vn-glow__sheen, .vinore-theme .vn-glow__wave--front, .vinore-theme .vn-glow__wave--back, .vinore-theme .vn-glow__iri { animation: none; }
 }
 
 /* 질문: 빠른 타이핑 + 선택지가 하나씩 부드럽게 떠오름 */
@@ -97,3 +110,19 @@
 }
 .vinore-theme .question__refs-title { margin: 0 0 2px; color: var(--vn-ink); font-weight: 600; }
 .vinore-theme .question__refs ul { margin: 0; padding-left: 1.1em; }
+
+/* 버튼 누름 반응: 살짝 눌렸다가 튕기듯 돌아온다 */
+.vinore-theme :is(.action, .vn-button, .vn-chip, .pill, .winerow) {
+  transition: transform .18s cubic-bezier(.3, 1.6, .5, 1), box-shadow .18s ease, filter .18s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.vinore-theme :is(.action, .vn-button, .vn-chip, .pill, .winerow):not(:disabled):active,
+.vinore-theme .action.is-pressed {
+  transform: scale(.96);
+  filter: brightness(1.12);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--vn-highlight) 22%, transparent), 0 0 18px color-mix(in srgb, var(--vn-highlight) 35%, transparent);
+  transition-duration: .08s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .vinore-theme :is(.action, .vn-button, .vn-chip, .pill, .winerow):active, .vinore-theme .action.is-pressed { transform: none; }
+}

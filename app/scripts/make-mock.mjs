@@ -3,7 +3,7 @@
 // 실행: node scripts/make-mock.mjs
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
-import { fileURLToPath } from 'node:url'
+import { fileURLToPath, pathToFileURL } from 'node:url'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const W = 1200
@@ -15,29 +15,35 @@ const byId = Object.fromEntries(catalog.map((w) => [w.id, w]))
 
 // 진열장 배치: 칸 순서대로 [와인 id, 가격표 가격 (null = 가격표 안 보임)]
 // 가격표 가격은 data/wines.csv 의 price_krw (사진 속 가격표를 흉내 냄)
+// 라벨 글자는 와인 정보 표 이름과 일부러 조금 다르게 적는다 (띄어쓰기·줄임·연도) — 앱이 라벨 대조로 찾는다 (prd 8.1.1)
 const layout = [
   // 윗칸
-  ['W001', 'tag'], // 스파클링
-  ['W005', 'tag'], // 리슬링 (오프드라이)
-  ['W060', 'tag'], // 모스카토 다스티 (저도수·스위트)
-  ['W050', 'tag'], // 키안티
-  ['W034', 'tag'], // 1만 원 미만 레드
-  ['W059', 'tag'], // 1만 원 미만 화이트
+  ['W001', 'tag', '로저 구라트 브뤼'], // 스파클링
+  ['W005', 'tag', '프리츠하그 리슬링'], // 리슬링 (오프드라이)
+  ['W060', 'tag', '간치아 모스카토다스티'], // 저도수·스위트
+  ['W050', 'tag', '루피노 키안티 DOCG'],
+  ['W034', 'tag', '하디스 스탬프 까베르네메를로'], // 1만 원 미만 레드
+  ['W059', 'tag', '커클랜드 시그니처 말보로 소비뇽 블랑'], // 1만 원 미만 화이트
   // 아랫칸
-  ['W021', 'tag'], // 데일리 레드
-  ['W041', 'tag'], // 피노 누아
-  ['W037', 'tag'], // 오크 샤르도네
-  ['W009', 'tag'], // 5~10만 원 화이트
-  ['W011', 'tag'], // 10만 원 이상 레드
-  ['W062', null], // 가격표가 안 보이는 병
-].map(([id, tag]) => [id, tag && byId[id] ? byId[id].price_krw : null])
+  ['W021', 'tag', '까시에로 델 디아블로 카베르네 소비뇽'], // 데일리 레드
+  ['W041', 'tag', '카멜 로드 피노 누아'],
+  ['W037', 'tag', '캔달잭슨 빈트너스 리저브 샤르도네'], // 오크 샤르도네
+  ['W009', 'tag', '알베르 비쇼 샤블리 프리미에 크뤼'], // 5~10만 원 화이트
+  ['W011', 'tag', '샤또 딸보 2019'], // 10만 원 이상 레드
+  ['W062', null, '간치아 모스카토 로제'], // 가격표가 안 보이는 병
+].map(([id, tag, label]) => [id, tag && byId[id] ? byId[id].price_krw : null, label])
 
-const wines = layout.map(([id, price]) => {
+// 앱과 같은 라벨 대조 규칙으로, 라벨 글자가 의도한 와인에 연결되는지 미리 확인한다
+const { matchLabel } = await import(pathToFileURL(resolve(root, 'src/labelMatch.ts')).href)
+
+const wines = layout.map(([id, price, label]) => {
   const info = byId[id]
   if (!info) throw new Error(`wines.csv에 ${id}가 없어요`)
+  const matched = matchLabel(label, catalog).item
+  if (matched?.id !== id) throw new Error(`라벨 "${label}"이 ${id}(${info.name})에 연결되지 않아요 → ${matched?.id ?? '연결 안 됨'}`)
   // 달콤한 레드(디저트 와인)는 병 색을 따로
   const look = info.type === 'red' && info.sweetness === 'sweet' ? 'dessert' : info.type
-  return { id, name: info.name, look, price }
+  return { id, name: info.name, label, look, price }
 })
 
 // 디자인 키트 v1.1의 예시 진열장 스타일 (tools/make-shelf.mjs 와 같은 그림 방식)
@@ -66,13 +72,41 @@ const items = wines.map((wine, i) => {
 const xml = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' })[c])
 
+/** 병 라벨 위 글자 (최대 3줄, 띄어쓰기 기준으로 나눔) */
+function labelLines(text) {
+  const words = text.split(' ')
+  const lines = []
+  for (const w of words) {
+    const last = lines[lines.length - 1]
+    if (last && (last + ' ' + w).length <= 7) lines[lines.length - 1] = last + ' ' + w
+    else lines.push(w)
+  }
+  return lines.slice(0, 3)
+}
+
+function labelSvg({ wine, x, y }) {
+  // 병 그림의 라벨 사각형(52×126 기준 x12.5 y66 w27 h33)을 진열장 좌표로
+  const lx = x + (12.5 / 52) * BOTTLE_W
+  const ly = y + (66 / 126) * BOTTLE_H
+  const lw = (27 / 52) * BOTTLE_W
+  const lh = (33 / 126) * BOTTLE_H
+  const lines = labelLines(wine.label)
+  const size = 10.5
+  const top = ly + lh / 2 - ((lines.length - 1) * (size + 2)) / 2 + size / 3
+  return lines
+    .map(
+      (line, i) =>
+        `<text x="${lx + lw / 2}" y="${top + i * (size + 2)}" text-anchor="middle" font-size="${size}" font-weight="700" fill="#5B2A35" textLength="${Math.min(lw - 6, line.length * size * 0.95)}" lengthAdjust="spacingAndGlyphs">${xml(line)}</text>`,
+    )
+    .join('')
+}
+
 function bottleSvg({ wine, x, y }) {
   return `
   <g><title>${xml(wine.name)}</title><svg x="${x}" y="${y}" width="${BOTTLE_W}" height="${BOTTLE_H}" viewBox="0 0 52 126" preserveAspectRatio="none">
     <path d="M21 6H31V26C31 32 33 36 38 42C42 47 44 52 44 60V115Q44 121 38 121H14Q8 121 8 115V60Q8 51 14 42C19 36 21 32 21 26Z" fill="${glass[wine.look] ?? '#43303A'}" stroke="#F9E7D2" stroke-width="1.65"/>
     <rect x="20" y="4" width="12" height="10" rx="1.6" fill="#E7D6C5" stroke="#F9E7D2" stroke-width="1.2"/>
     <rect x="12.5" y="66" width="27" height="33" rx="1.4" fill="#EAD8C4"/>
-    <path d="M17 72 H35 M17 89 H30" stroke="#9A6870" stroke-width="1.2" opacity=".8"/>
   </svg></g>`
 }
 
@@ -91,6 +125,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" wid
   <g font-family="Pretendard, Noto Sans KR, sans-serif" stroke-linejoin="round" stroke-linecap="round">
   ${shelves.map((s) => `<path d="M20 ${s.baseY + 3}H${W - 20}" stroke="#AC7D84" stroke-width="3" opacity=".8"/>`).join('\n  ')}
   ${items.map(bottleSvg).join('')}
+  ${items.map(labelSvg).join('')}
   ${items.map(tagSvg).join('')}
   </g>
 </svg>
@@ -101,8 +136,8 @@ const json = {
   image: { width: W, height: H },
   bottles: items.map(({ wine, x, y }, i) => ({
     id: `b${i + 1}`,
-    wineId: wine.id,
-    name: wine.name,
+    wineId: null, // 앱이 라벨 글자로 찾는다
+    name: wine.label,
     price: wine.price,
     priceVisible: wine.price != null,
     box: { x, y, w: BOTTLE_W, h: BOTTLE_H },
