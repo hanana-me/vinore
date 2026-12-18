@@ -28,3 +28,20 @@
 
 /* 결과 하단 버튼 */
 .vinore-theme .result__body > .action { margin-top: 2px; }
+
+/* 홈 와인잔: 레드 → 로제 → 화이트 → 로제 → 레드 순으로 색이 계속 바뀜 */
+.vinore-theme .home__glass path[fill^="var(--vn-wine-fill"] {
+  animation: vn-wine-cycle 8s ease-in-out infinite;
+}
+@keyframes vn-wine-cycle {
+  0%, 100% { fill: var(--vn-red); }
+  25%, 75% { fill: var(--vn-rose); }
+  50% { fill: var(--vn-white); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vinore-theme .home__glass path[fill^="var(--vn-wine-fill"] { animation: none; }
+}
+
+/* 홈 버튼: 가로 길이를 화면 폭의 3/5로 (좁은 폰에서도 설명이 읽히도록 최소 240px) */
+.vinore-theme .home__actions { align-items: center; }
+.vinore-theme .home__actions .action { width: 60%; min-width: min(100%, 240px); }
