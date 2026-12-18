@@ -41,21 +41,26 @@
   25%, 75% { --vn-liquid: var(--vn-rose); }
   50% { --vn-liquid: var(--vn-white); }
 }
-.vinore-theme .vn-glow__stop-top { stop-color: color-mix(in srgb, var(--vn-liquid) 70%, var(--vn-art-ink)); }
-.vinore-theme .vn-glow__stop-bottom { stop-color: color-mix(in srgb, var(--vn-liquid) 75%, var(--vn-bg)); }
+.vinore-theme .vn-glow__stop-top { stop-color: color-mix(in srgb, var(--vn-liquid) 60%, var(--vn-art-ink)); }
+.vinore-theme .vn-glow__stop-bottom { stop-color: color-mix(in srgb, var(--vn-liquid) 88%, var(--vn-bg)); }
 .vinore-theme .vn-glow__stop-core { stop-color: color-mix(in srgb, var(--vn-liquid) 40%, var(--vn-art-ink)); }
 .vinore-theme .vn-glow__aura {
   fill: var(--vn-liquid); opacity: .55;
   animation: vn-glow-pulse 2.8s ease-in-out infinite;
 }
-.vinore-theme .vn-glow__surface { stroke: color-mix(in srgb, var(--vn-liquid) 35%, var(--vn-art-ink)); }
+.vinore-theme .vn-glow__surface { stroke: color-mix(in srgb, var(--vn-liquid) 30%, var(--vn-art-ink)); opacity: .9; }
+/* 물처럼 맑게: 반투명 액체 두 겹이 서로 반대로 출렁인다 */
+.vinore-theme .vn-glow__wave--front { opacity: .78; animation: vn-wave 2.6s linear infinite; }
+.vinore-theme .vn-glow__wave--back { opacity: .45; animation: vn-wave-back 3.8s linear infinite; }
 .vinore-theme .vn-glow__liquid { animation: vn-glow-bob 3.2s ease-in-out infinite; }
 .vinore-theme .vn-glow__sheen { animation: vn-glow-sheen 4s ease-in-out infinite; }
+@keyframes vn-wave { from { transform: translateX(0); } to { transform: translateX(24px); } }
+@keyframes vn-wave-back { from { transform: translate(24px, 1.5px); } to { transform: translate(0, 1.5px); } }
 @keyframes vn-glow-pulse { 0%, 100% { opacity: .55; } 50% { opacity: .95; } }
-@keyframes vn-glow-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-1.2px); } }
+@keyframes vn-glow-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-1.5px); } }
 @keyframes vn-glow-sheen { 0% { transform: skewX(-20deg) translateX(0); } 60%, 100% { transform: skewX(-20deg) translateX(130px); } }
 @media (prefers-reduced-motion: reduce) {
-  .vinore-theme .home__glass, .vinore-theme .vn-glow__aura, .vinore-theme .vn-glow__liquid, .vinore-theme .vn-glow__sheen { animation: none; }
+  .vinore-theme .home__glass, .vinore-theme .vn-glow__aura, .vinore-theme .vn-glow__liquid, .vinore-theme .vn-glow__sheen, .vinore-theme .vn-glow__wave--front, .vinore-theme .vn-glow__wave--back { animation: none; }
 }
 
 /* 질문: 빠른 타이핑 + 선택지가 하나씩 부드럽게 떠오름 */

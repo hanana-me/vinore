@@ -6,6 +6,9 @@ import type { ReactNode, SVGProps } from 'react'
  * GlassGlyph is shared by the regular icon and pouring animation so the geometry never diverges.
  */
 type GlassProps = { animated?: boolean; glow?: boolean }
+/** 출렁이는 액체 표면: 파장 24, 옆으로 한 파장씩 흘러 이어진다 */
+const WAVE_TOP = 'M-48 42 q6 -3 12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t12 0'
+const WAVE = `${WAVE_TOP} V78 H-48 Z`
 const BOWL = 'M26 13 C23 21 20 35 20 46 C20 59 30 68 48 70 C66 68 76 59 76 46 C76 35 73 21 70 13 Z'
 
 function GlassGlyph({ animated = false, glow = false }: GlassProps) {
@@ -20,10 +23,15 @@ function GlassGlyph({ animated = false, glow = false }: GlassProps) {
       <g clipPath={`url(#${clip})`}>
         {glow ? (
           <g className="vn-glow__liquid">
-            <path d="M15 42 Q48 36 81 42 V74 H15Z" fill={`url(#${ids}-fill)`} />
-            <path d="M15 42 Q48 36 81 42 V74 H15Z" fill={`url(#${ids}-core)`} />
-            <rect className="vn-glow__sheen" x="-30" y="30" width="18" height="50" fill={`url(#${ids}-sheen)`} transform="skewX(-20)" />
-            <path className="vn-glow__surface" d="M15 42 Q48 36 81 42" strokeWidth="1.6" fill="none" />
+            {/* 뒤쪽 물결 (반대 방향으로 천천히) */}
+            <path className="vn-glow__wave vn-glow__wave--back" d={WAVE} fill={`url(#${ids}-fill)`} />
+            {/* 앞쪽 물결 + 표면 반짝임 */}
+            <g className="vn-glow__wave vn-glow__wave--front">
+              <path d={WAVE} fill={`url(#${ids}-fill)`} />
+              <path className="vn-glow__surface" d={WAVE_TOP} strokeWidth="1.4" fill="none" />
+            </g>
+            <path d="M10 40 H86 V76 H10Z" fill={`url(#${ids}-core)`} />
+            <rect className="vn-glow__sheen" x="-30" y="30" width="18" height="50" fill={`url(#${ids}-sheen)`} />
           </g>
         ) : (
         <g className={animated ? 'vn-liquid--animated' : undefined}>
