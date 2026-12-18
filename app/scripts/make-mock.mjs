@@ -14,22 +14,23 @@ const catalog = JSON.parse(readFileSync(resolve(root, 'src/data/wines.json'), 'u
 const byId = Object.fromEntries(catalog.map((w) => [w.id, w]))
 
 // 진열장 배치: 칸 순서대로 [와인 id, 가격표 가격 (null = 가격표 안 보임)]
+// 가격표 가격은 data/wines.csv 의 price_krw (사진 속 가격표를 흉내 냄)
 const layout = [
   // 윗칸
-  ['sample-01', 14900],
-  ['sample-02', 12900],
-  ['sample-03', 16900],
-  ['sample-04', 28000],
-  ['sample-05', 35000],
-  ['sample-06', 9900],
+  ['W001', 'tag'], // 스파클링
+  ['W005', 'tag'], // 리슬링 (오프드라이)
+  ['W060', 'tag'], // 모스카토 다스티 (저도수·스위트)
+  ['W050', 'tag'], // 키안티
+  ['W034', 'tag'], // 1만 원 미만 레드
+  ['W059', 'tag'], // 1만 원 미만 화이트
   // 아랫칸
-  ['sample-07', 24000],
-  ['sample-08', 8900],
-  ['sample-09', 39000],
-  ['sample-10', 21000],
-  ['sample-11', 55000],
-  ['sample-12', null],
-]
+  ['W021', 'tag'], // 데일리 레드
+  ['W041', 'tag'], // 피노 누아
+  ['W037', 'tag'], // 오크 샤르도네
+  ['W009', 'tag'], // 5~10만 원 화이트
+  ['W011', 'tag'], // 10만 원 이상 레드
+  ['W062', null], // 가격표가 안 보이는 병
+].map(([id, tag]) => [id, tag && byId[id] ? byId[id].price_krw : null])
 
 const wines = layout.map(([id, price]) => {
   const info = byId[id]

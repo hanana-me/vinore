@@ -20,7 +20,7 @@ export const WEIGHTS = {
   mood: 10,
   night: 10,
   food: 25,
-  choco: 20,
+  sweetness_pref: 20,
   body: 20,
   tannin: 15,
 } as const
@@ -42,9 +42,9 @@ export type RecommendResult = {
   candidateCount: number
   /** 후보가 3병 미만일 때, 어떤 조건 때문인지 */
   limitedBy: ('budget' | 'abv')[]
-  /** 모든 답이 null이라 개인화 점수 없이 범용 와인을 골랐는지 */
+  /** 유효한 가중치 항목이 없어 개인화 점수 없이 범용 와인을 골랐는지 */
   generic: boolean
-  /** 가격표가 안 보이는 와인 (참고) */
+  /** 가격표가 안 보이는 와인 (참고, 도수 조건은 적용) */
   priceUnknown: ShelfWine[]
 }
 
@@ -56,7 +56,7 @@ function abvMatches(abv: number | null, want: Abv) {
     case 'non_alcoholic':
       return abv === 0
     case 'low':
-      return abv > 0 && abv <= 10
+      return abv <= 10 // 0.0% 제품 포함 (카드에 무알코올로 표시)
     case 'mid':
       return abv > 10 && abv < 14
     case 'high':
@@ -80,99 +80,72 @@ const hasGrape = (w: Wine, name: string) => w.grape.some((g) => g.toLowerCase().
 /** 규칙: full = 높은 적합도(1) 조건, half = 부분 적합(0.5) 조건 */
 type Rule = { full: (w: Wine) => boolean; half?: (w: Wine) => boolean }
 
-const romantic: Rule = {
-  full: (w) => isType(w, 'rose') || hasGrape(w, 'pinot noir') || (isType(w, 'white') && has(w, 'aromatic')),
-  half: (w) => isType(w, 'sparkling'),
-}
-const explore: Rule = {
-  full: (w) => isType(w, 'orange') || has(w, 'natural', 'unique'),
-  half: (w) => has(w, 'aromatic'),
-}
-
-/** Q1 기분 → 와인 스타일 (neutral · restless는 적용하지 않음) */
+/** Q1 기분 → 와인 스타일 (tired · down · neutral 은 감정 가중 미적용 → 계산에서 제외) */
 const MOOD_RULES: Partial<Record<Mood, Rule>> = {
   excited: {
     full: (w) => isType(w, 'sparkling') || (isType(w, 'rose') && has(w, 'fruity')),
     half: (w) => isType(w, 'rose'),
   },
   happy: {
-    full: (w) => isType(w, 'sparkling') || (isType(w, 'white') && has(w, 'fresh')),
-    half: (w) => isType(w, 'white', 'rose'),
-  },
-  proud: {
-    full: (w) => (isType(w, 'sparkling') && has(w, 'premium')) || (isType(w, 'red') && w.body === 'full'),
-    half: (w) => isType(w, 'sparkling') || has(w, 'premium'),
+    full: (w) =>
+      isType(w, 'sparkling') || (isType(w, 'white') && has(w, 'fresh')) || (isType(w, 'red') && has(w, 'balanced')),
+    half: (w) => isType(w, 'white', 'rose') || has(w, 'balanced'),
   },
   calm: {
     full: (w) =>
       (isType(w, 'red') && w.tannin !== 'high' && has(w, 'smooth')) || (isType(w, 'white') && w.body === 'medium'),
     half: (w) => has(w, 'smooth'),
   },
-  romantic,
-  adventurous: explore,
-  // 부정적인 기분에서 높은 도수를 우선하지 않도록 도수 조건을 둔다 (7.6)
-  tired: {
-    full: (w) => w.body === 'light' && has(w, 'fruity') && w.abv != null && w.abv <= 12,
-    half: (w) => w.body === 'light',
-  },
-  reflective: {
-    full: (w) => isType(w, 'red') && has(w, 'aged', 'complex'),
-    half: (w) => has(w, 'complex', 'aged'),
-  },
-  down: {
-    full: (w) => has(w, 'smooth') && has(w, 'fruity') && w.abv != null && w.abv <= 12.5,
-    half: (w) => has(w, 'smooth', 'fruity') && w.abv != null && w.abv < 14,
-  },
 }
 
-/** Q2 분위기 — 와인 정보의 occasion_tags에 있으면 1, 없으면 규칙으로 판정 */
+/** Q2 분위기 — 와인 정보의 occasion_tags 중 연결된 태그가 있으면 1, 없으면 규칙으로 판정 (prd 7.6) */
+const NIGHT_TAGS: Record<Night, string[]> = {
+  quiet: ['quiet', 'comfort', 'casual'],
+  refresh: ['refresh', 'explore'],
+  celebrate: ['celebrate'],
+  romantic: ['romantic'],
+  social: ['social'],
+  indulge: ['indulge', 'sensory'],
+}
 const NIGHT_RULES: Record<Night, Rule> = {
   quiet: {
     full: (w) => (isType(w, 'red') && w.body === 'medium') || (isType(w, 'white') && has(w, 'smooth')),
     half: (w) => w.body === 'medium',
   },
   refresh: {
-    full: (w) => (isType(w, 'white') && w.acidity === 'high') || (isType(w, 'rose') && w.sweetness === 'dry'),
-    half: (w) => has(w, 'fresh'),
+    full: (w) =>
+      (isType(w, 'white') && (w.acidity === 'high' || has(w, 'fresh'))) ||
+      (isType(w, 'rose') && w.sweetness === 'dry') ||
+      isType(w, 'orange') ||
+      has(w, 'natural', 'unique'),
+    half: (w) => has(w, 'fresh', 'aromatic'),
   },
   celebrate: { full: (w) => isType(w, 'sparkling') },
-  comfort: {
-    full: (w) => (isType(w, 'red') && has(w, 'smooth')) || (isType(w, 'white') && has(w, 'fruity')),
-    half: (w) => has(w, 'smooth'),
+  romantic: {
+    full: (w) => isType(w, 'rose') || hasGrape(w, 'pinot noir') || hasGrape(w, '피노 누아') || (isType(w, 'white') && has(w, 'aromatic')),
+    half: (w) => isType(w, 'sparkling'),
   },
-  romantic,
   social: {
     full: (w) => (isType(w, 'red') && has(w, 'fruity')) || isType(w, 'sparkling', 'rose'),
     half: (w) => has(w, 'fruity'),
   },
-  sensory: {
-    full: (w) => (isType(w, 'white') && has(w, 'aromatic')) || (isType(w, 'red') && w.body !== 'full' && has(w, 'aromatic')),
-    half: (w) => has(w, 'aromatic'),
-  },
   indulge: {
-    full: (w) => (isType(w, 'red') && w.body === 'full') || (isType(w, 'white') && has(w, 'oaky')),
-    half: (w) => has(w, 'premium'),
+    full: (w) =>
+      (isType(w, 'red') && w.body !== 'full' && has(w, 'aromatic', 'complex')) ||
+      (isType(w, 'white') && has(w, 'aromatic')) ||
+      has(w, 'complex'),
+    half: (w) => has(w, 'aromatic', 'premium', 'aged'),
   },
-  explore,
-  casual: { full: (w) => has(w, 'daily', 'balanced'), half: (w) => w.body === 'medium' },
 }
 
-/** Q3 음식 — 와인 정보의 food_pairing으로 판정, 비슷한 음식이면 부분 적합 */
-const FOOD_NEAR: Partial<Record<Food, Food[]>> = {
-  beef: ['pork'],
-  pork: ['beef', 'chicken'],
-  chicken: ['pork', 'fried'],
-  raw_seafood: ['cooked_seafood'],
-  cooked_seafood: ['raw_seafood', 'cream_based'],
-  tomato_based: ['pork'],
-  cream_based: ['cooked_seafood', 'chicken'],
-  spicy: ['fried'],
-  fried: ['chicken', 'spicy'],
-  vegetable: ['raw_seafood'],
-  cheese_charcuterie: ['light_snack'],
-  light_snack: ['cheese_charcuterie'],
-  dessert: ['chocolate'],
-  chocolate: ['dessert'],
+/** Q3 음식 그룹 → 와인 정보의 세부 페어링 태그 (prd 7.6 표) */
+const FOOD_GROUP: Record<Exclude<Food, 'none'>, string[]> = {
+  meat: ['beef', 'pork', 'chicken', 'fried'],
+  seafood: ['raw_seafood', 'cooked_seafood'],
+  pizza_pasta: ['tomato_based', 'cream_based'],
+  spicy: ['spicy'],
+  light_snack: ['vegetable', 'cheese_charcuterie', 'light_snack'],
+  dessert: ['dessert', 'chocolate'],
 }
 
 function foodFit(w: Wine, food: Food): Fit | null {
@@ -183,14 +156,12 @@ function foodFit(w: Wine, food: Food): Fit | null {
     return w.acidity === 'medium' && w.tannin !== 'high' ? 1 : w.tannin !== 'high' ? 0.5 : 0
   }
   if (w.food_pairing.length === 0) return null
-  if (food === 'undecided') {
-    // 여러 음식과 어울리는 범용 와인
-    const n = w.food_pairing.filter((f) => f !== 'none').length
-    return n >= 4 ? 1 : n >= 3 ? 0.5 : 0
-  }
-  if (w.food_pairing.includes(food)) return 1
-  if (FOOD_NEAR[food]?.some((f) => w.food_pairing.includes(f))) return 0.5
-  return 0
+  if (w.food_pairing.includes(food)) return 1 // 그룹 태그가 직접 적힌 경우
+  const tags = FOOD_GROUP[food]
+  const n = tags.filter((t) => w.food_pairing.includes(t)).length
+  // 여러 세부 태그에 맞거나 그룹 전체(태그 1개 그룹)에 맞으면 1, 일부만 맞으면 0.5
+  if (n >= 2 || (n === 1 && tags.length === 1)) return 1
+  return n === 1 ? 0.5 : 0
 }
 
 /** 순서가 있는 속성: 같으면 1, 한 칸 차이면 0.5 */
@@ -200,8 +171,8 @@ function stepFit(value: number, target: number): Fit {
 }
 
 const SWEET_INDEX = { dry: 0, off_dry: 1, medium_sweet: 2, sweet: 3 } as const
-/** Q4 초콜릿 → 높은 적합도의 당도 범위 (prd 5절 Q4 매핑) */
-const CHOCO_RANGE = { 1: [2, 3], 2: [1, 2], 3: [0, 1] } as const
+/** Q4 달콤함 → 높은 적합도의 당도 범위 (prd 7.6: 1 미디엄 스위트~스위트, 2 오프드라이, 3 드라이) */
+const SWEET_RANGE = { 1: [2, 3], 2: [1, 1], 3: [0, 0] } as const
 const LEVEL_INDEX = { low: 1, medium: 2, high: 3 } as const
 const BODY_INDEX = { light: 1, medium: 2, full: 3 } as const
 
@@ -224,16 +195,16 @@ function itemFit(item: Item, w: Wine | null, a: Answers): Fit | null | undefined
     case 'night':
       if (!a.night) return undefined
       if (!w) return null
-      if (w.occasion_tags.includes(a.night)) return 1
+      if (NIGHT_TAGS[a.night].some((t) => w.occasion_tags.includes(t))) return 1
       return ruleFit(NIGHT_RULES[a.night], w)
     case 'food':
       if (!a.food) return undefined
       return w ? foodFit(w, a.food) : null
-    case 'choco': {
-      if (!a.choco) return undefined
+    case 'sweetness_pref': {
+      if (!a.sweetness_pref) return undefined
       if (!w?.sweetness) return null
       const s = SWEET_INDEX[w.sweetness]
-      const [lo, hi] = CHOCO_RANGE[a.choco]
+      const [lo, hi] = SWEET_RANGE[a.sweetness_pref]
       return s >= lo && s <= hi ? 1 : s === lo - 1 || s === hi + 1 ? 0.5 : 0
     }
     case 'body':
@@ -275,20 +246,20 @@ function versatility(w: Wine | null) {
 /* ---------- 7.10 · 7.11 화면 문구 ---------- */
 
 export const SWEETNESS_TEXT = {
-  dry: '달지 않고 깔끔해요',
-  off_dry: '은은한 단맛이 느껴져요',
-  medium_sweet: '기분 좋은 달콤함이 느껴져요',
+  dry: '단맛이 거의 없어요',
+  off_dry: '단맛이 살짝 느껴져요',
+  medium_sweet: '달콤한 맛이 느껴져요',
   sweet: '달콤한 맛이 풍부해요',
 } as const
 export const BODY_TEXT = {
-  light: '맑고 가볍게 넘어가요',
-  medium: '입안을 부드럽게 감싸요',
-  full: '풍성하고 묵직하게 느껴져요',
+  light: '맑고 가벼운 느낌',
+  medium: '부드럽고 편안한 느낌',
+  full: '풍성하고 묵직한 느낌',
 } as const
 export const TANNIN_TEXT = {
-  low: '떫은 느낌이 적고 매끄러워요',
-  medium: '은은한 떫은 느낌이 있어요',
-  high: '입안이 살짝 마르는 듯한 떫은 느낌이 있어요',
+  low: '떫은 느낌이 적고 부드러워요',
+  medium: '살짝 떫은 느낌이 있어요',
+  high: '떫은 느낌이 확실해요',
 } as const
 export const ACIDITY_TEXT = {
   low: '신맛이 적고 부드러워요',
@@ -306,7 +277,8 @@ export function tasteLines(w: Wine | null) {
   ].filter((v): v is NonNullable<typeof v> => Boolean(v))
 }
 
-export const FOOD_LABEL: Record<Exclude<Food, 'undecided'>, string> = {
+/** 와인 정보의 세부 페어링 태그 → 카드에 쓰는 이름 */
+export const FOOD_LABEL: Record<string, string> = {
   beef: '소고기 요리',
   pork: '돼지고기 요리',
   chicken: '닭고기 요리',
@@ -324,20 +296,25 @@ export const FOOD_LABEL: Record<Exclude<Food, 'undecided'>, string> = {
   none: '와인만',
 }
 
-const SWEET_ADJ = { dry: '달지 않고', off_dry: '은은하게 달콤하고', medium_sweet: '기분 좋게 달콤하고', sweet: '달콤하고' }
-const SWEET_ONLY = { dry: '달지 않고 깔끔한', off_dry: '은은하게 달콤한', medium_sweet: '기분 좋게 달콤한', sweet: '달콤한' }
+const SWEET_ADJ = { dry: '단맛이 거의 없고', off_dry: '은은하게 달콤하고', medium_sweet: '달콤하고', sweet: '달콤하고' }
+const SWEET_ONLY = { dry: '단맛이 거의 없는', off_dry: '은은하게 달콤한', medium_sweet: '달콤한', sweet: '달콤한' }
 const BODY_ADJ = { light: '가벼운', medium: '부드러운', full: '풍성하고 묵직한' }
 const NIGHT_PHRASE: Record<Night, string> = {
-  quiet: '여유로운 저녁',
-  refresh: '산뜻한 기분 전환',
+  quiet: '여유로운 시간',
+  refresh: '새로운 기분을 내고 싶은 날',
   celebrate: '축하하는 자리',
-  comfort: '포근한 저녁',
   romantic: '로맨틱한 시간',
   social: '사람들과 함께하는 자리',
-  sensory: '영화나 음악과 함께하는 시간',
   indulge: '나만을 위한 근사한 시간',
-  explore: '새로운 취향을 찾는 시간',
-  casual: '편안한 저녁',
+}
+/** Q3 음식 그룹 → 추천 이유 문구 */
+const FOOD_GROUP_LABEL: Record<Exclude<Food, 'none'>, string> = {
+  meat: '고기 요리',
+  seafood: '생선과 해산물',
+  pizza_pasta: '피자·파스타',
+  spicy: '매콤한 음식',
+  light_snack: '가벼운 안주',
+  dessert: '달콤한 디저트',
 }
 
 /** 받침 유무에 따라 '와/과'를 붙인다 */
@@ -353,7 +330,7 @@ function reasonFor(w: Wine | null, fits: Recommendation['fits'], a: Answers, ran
   const parts: string[] = []
 
   // 사용자 답과 실제로 맞은 맛 요소만 말한다
-  const sweet = fits.choco === 1 && w.sweetness ? SWEET_ADJ[w.sweetness] : null
+  const sweet = fits.sweetness_pref === 1 && w.sweetness ? SWEET_ADJ[w.sweetness] : null
   const body = fits.body === 1 && w.body ? BODY_ADJ[w.body] : null
   if (sweet && body) parts.push(`${sweet} ${body} 맛을 좋아하는 취향에 가까워요.`)
   else if (body) parts.push(`${body} 질감을 좋아하는 취향에 가까워요.`)
@@ -363,8 +340,8 @@ function reasonFor(w: Wine | null, fits: Recommendation['fits'], a: Answers, ran
   }
   if (fits.food === 1 && a.food === 'none') {
     parts.push('음식 없이 와인만 즐기기에도 좋아요.')
-  } else if (fits.food === 1 && a.food && a.food !== 'undecided') {
-    parts.push(`${withAnd(FOOD_LABEL[a.food])} 함께 즐기기 좋아요.`)
+  } else if (fits.food === 1 && a.food && a.food !== 'none') {
+    parts.push(`${withAnd(FOOD_GROUP_LABEL[a.food])} 함께 즐기기 좋아요.`)
   }
   if (fits.night === 1 && a.night) parts.push(`${NIGHT_PHRASE[a.night]}에 잘 어울려요.`)
 
@@ -377,15 +354,17 @@ function reasonFor(w: Wine | null, fits: Recommendation['fits'], a: Answers, ran
 /* ---------- 추천 ---------- */
 
 export function recommend(shelf: ShelfWine[], answers: Answers): RecommendResult {
-  const priceUnknown = shelf.filter((w) => !w.priceVisible || w.price == null)
-  const inBudget = shelf.filter((w) => priceMatches(w, answers))
   const want = answers.abv
+  const noPrice = shelf.filter((w) => !w.priceVisible || w.price == null)
+  // 가격 미확인 와인에도 도수 조건은 그대로 적용한다 (prd 7.8)
+  const priceUnknown = want ? noPrice.filter((w) => abvMatches(w.info?.abv ?? null, want)) : noPrice
+  const inBudget = shelf.filter((w) => priceMatches(w, answers))
   const candidates = want ? inBudget.filter((w) => abvMatches(w.info?.abv ?? null, want)) : inBudget
 
   const scored = candidates.map((wine) => ({ wine, ...scoreWine(wine, answers) }))
   const generic = !scored.some((s) => s.valid)
 
-  const taste = (f: Recommendation['fits']) => (f.choco ?? 0) + (f.body ?? 0) + (f.tannin ?? 0)
+  const taste = (f: Recommendation['fits']) => (f.sweetness_pref ?? 0) + (f.body ?? 0) + (f.tannin ?? 0)
   scored.sort((x, y) =>
     generic
       ? versatility(y.wine.info) - versatility(x.wine.info)
@@ -404,7 +383,7 @@ export function recommend(shelf: ShelfWine[], answers: Answers): RecommendResult
 
   const limitedBy: RecommendResult['limitedBy'] = []
   if (candidates.length < 3) {
-    const priced = shelf.length - priceUnknown.length
+    const priced = shelf.length - noPrice.length
     if (answers.budget && inBudget.length < priced) limitedBy.push('budget')
     if (want && candidates.length < inBudget.length) limitedBy.push('abv')
   }

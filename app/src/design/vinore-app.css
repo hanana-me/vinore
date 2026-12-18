@@ -45,3 +45,17 @@
 /* 홈 버튼: 가로 길이를 화면 폭의 3/5로 (좁은 폰에서도 설명이 읽히도록 최소 240px) */
 .vinore-theme .home__actions { align-items: center; }
 .vinore-theme .home__actions .action { width: 60%; min-width: min(100%, 240px); }
+
+/* 질문 화면 보조 문구 (prd.md 5절: Q3~Q6 선택지 설명, Q6 안내, Q7 참고 도수) */
+.vinore-theme .question__note { margin: -4px 0 4px; color: var(--vn-muted); font-size: 14px; line-height: 1.6; word-break: keep-all; }
+.vinore-theme .vn-chip:has(.vn-chip__hint) { display: flex; flex-direction: column; align-items: center; gap: 2px; border-radius: var(--vn-radius-card); }
+.vinore-theme .vn-chip__label { display: block; }
+.vinore-theme .vn-chip__hint { display: block; font-size: 12px; line-height: 1.45; color: var(--vn-muted); font-weight: 400; }
+.vinore-theme .vn-chip[aria-pressed="true"] .vn-chip__hint { color: inherit; opacity: .8; }
+.vinore-theme .question__refs {
+  margin-top: var(--vn-space-s); padding: var(--vn-space-s) var(--vn-space-m);
+  border: 1px solid var(--vn-line); border-radius: var(--vn-radius-card); background: var(--vn-glass);
+  color: var(--vn-muted); font-size: 13px; line-height: 1.6;
+}
+.vinore-theme .question__refs-title { margin: 0 0 2px; color: var(--vn-ink); font-weight: 600; }
+.vinore-theme .question__refs ul { margin: 0; padding-left: 1.1em; }

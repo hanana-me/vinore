@@ -120,7 +120,7 @@ function Result({ scan, rec, answers, onBack, onRetry, onHome, onAdjust }: Props
                     <span className="card__name">{info?.name ?? wine.name}</span>
                     {(origin || info?.grape.length) && (
                       <span className="card__meta">
-                        {[origin, info?.grape.join(', '), info?.abv != null ? `${info.abv}%` : null]
+                        {[origin, info?.grape.join(', '), info?.abv === 0 ? '무알코올 (0.0%)' : info?.abv != null ? `${info.abv}%` : null]
                           .filter(Boolean)
                           .join(' · ')}
                       </span>

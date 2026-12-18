@@ -480,5 +480,2827 @@
     "price_source": "예시 데이터",
     "price_checked_at": null,
     "sample": true
+  },
+  {
+    "id": "W001",
+    "name": "로저 구라트 브뤼 밀레짐",
+    "type": "sparkling",
+    "grape": [
+      "샤렐로",
+      "마카베오",
+      "파렐라다"
+    ],
+    "country": "스페인",
+    "region": "페네데스 (까바)",
+    "vintage": null,
+    "price_krw": 19990,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12,
+    "aroma": [
+      "청사과",
+      "배",
+      "레몬",
+      "브리오슈",
+      "토스트"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "daily"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "fried",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "청사과·배 향의 스파클링 와인",
+    "price_source": "코스트코 · 정가 · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W002",
+    "name": "JD 샤블리",
+    "type": "white",
+    "grape": [
+      "샤르도네"
+    ],
+    "country": "프랑스",
+    "region": "부르고뉴 샤블리",
+    "vintage": null,
+    "price_krw": 34980,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "레몬",
+      "청사과",
+      "부싯돌",
+      "젖은돌",
+      "짠기·해풍"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "레몬·청사과 향의 화이트 와인",
+    "price_source": "이마트 트레이더스 · 정가 (행사가 29,980) · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W003",
+    "name": "꽁떼 디 깜삐아노 프리미티보 디 만두리아",
+    "type": "red",
+    "grape": [
+      "프리미티보"
+    ],
+    "country": "이탈리아",
+    "region": "풀리아 (만두리아)",
+    "vintage": null,
+    "price_krw": 19990,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "잼",
+      "검은자두",
+      "블랙체리",
+      "아몬드",
+      "바닐라"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "tomato_based"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "잼·검은자두 향의 레드 와인",
+    "price_source": "코스트코 · 정가 (행사가 15,990대) · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W004",
+    "name": "신퀀타 꼴레지오네",
+    "type": "red",
+    "grape": [
+      "프리미티보",
+      "네그로아마로"
+    ],
+    "country": "이탈리아",
+    "region": "풀리아",
+    "vintage": null,
+    "price_krw": 29990,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "잼",
+      "블랙체리",
+      "검은자두",
+      "바닐라",
+      "코코아"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "beef",
+      "spicy"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "잼·블랙체리 향의 레드 와인",
+    "price_source": "코스트코, 트레이더스, 롯데마트 · 코스트코 29,990 / 롯데마트 31,900 / 트레이더스 34,980 · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W005",
+    "name": "프리츠 하그 리슬링",
+    "type": "white",
+    "grape": [
+      "리슬링"
+    ],
+    "country": "독일",
+    "region": "모젤",
+    "vintage": null,
+    "price_krw": 29990,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 11,
+    "aroma": [
+      "라임",
+      "자몽",
+      "복숭아",
+      "페트롤",
+      "젖은돌"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "pork",
+      "spicy"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "라임·자몽 향의 화이트 와인",
+    "price_source": "코스트코 · 정가 · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W006",
+    "name": "페리에 주에 그랑 브뤼",
+    "type": "sparkling",
+    "grape": [
+      "피노 누아",
+      "피노 뫼니에",
+      "샤르도네"
+    ],
+    "country": "프랑스",
+    "region": "샹파뉴",
+    "vintage": null,
+    "price_krw": 79990,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12,
+    "aroma": [
+      "흰꽃",
+      "배",
+      "레몬",
+      "브리오슈",
+      "토스트"
+    ],
+    "style_tags": [
+      "fresh",
+      "aromatic",
+      "oaky",
+      "premium"
+    ],
+    "food_pairing": [
+      "chicken",
+      "raw_seafood",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "흰꽃·배 향의 스파클링 와인",
+    "price_source": "코스트코 · 정가 · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W007",
+    "name": "트레져 빈센조 아마로네 델라 발폴리첼라",
+    "type": "red",
+    "grape": [
+      "코르비나",
+      "론디넬라",
+      "코르비노네"
+    ],
+    "country": "이탈리아",
+    "region": "베네토 (발폴리첼라)",
+    "vintage": null,
+    "price_krw": 42980,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 15,
+    "aroma": [
+      "건포도",
+      "말린자두",
+      "말린체리",
+      "코코아",
+      "시나몬"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "건포도·말린자두 향의 레드 와인",
+    "price_source": "이마트 트레이더스 · 정가 (행사가 30,086) · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W008",
+    "name": "커클랜드 시그니처 나파 밸리 수스콜 빈야드",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽",
+      "쁘띠 베르도"
+    ],
+    "country": "미국",
+    "region": "캘리포니아 나파 밸리",
+    "vintage": null,
+    "price_krw": 41990,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "블랙베리",
+      "바닐라",
+      "삼나무",
+      "코코아"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블랙커런트(카시스)·블랙베리 향의 레드 와인",
+    "price_source": "코스트코 · 정가 · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W009",
+    "name": "알베르 비쇼 샤블리 프리미에 크뤼 레제르브 드 로랑주리",
+    "type": "white",
+    "grape": [
+      "샤르도네"
+    ],
+    "country": "프랑스",
+    "region": "부르고뉴 샤블리",
+    "vintage": null,
+    "price_krw": 54900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "레몬",
+      "청사과",
+      "부싯돌",
+      "젖은돌",
+      "흰꽃"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic",
+      "premium"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "레몬·청사과 향의 화이트 와인",
+    "price_source": "코스트코 · 정가 (상시 판매 아님) · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W010",
+    "name": "레 오 드 스미스",
+    "type": "red",
+    "grape": [
+      "메를로",
+      "까베르네 소비뇽"
+    ],
+    "country": "프랑스",
+    "region": "보르도 페삭 레오냥",
+    "vintage": null,
+    "price_krw": 59990,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "블랙체리",
+      "검은자두",
+      "삼나무",
+      "담배잎",
+      "바닐라"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "quiet"
+    ],
+    "summary": "블랙체리·검은자두 향의 레드 와인",
+    "price_source": "코스트코 · 정가 (희소) · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W011",
+    "name": "샤또 딸보",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽",
+      "메를로",
+      "쁘띠 베르도"
+    ],
+    "country": "프랑스",
+    "region": "보르도 생쥘리앙",
+    "vintage": null,
+    "price_krw": 109900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "블랙베리",
+      "블랙커런트(카시스)",
+      "삼나무",
+      "흑연",
+      "담배잎"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙베리·블랙커런트(카시스) 향의 레드 와인",
+    "price_source": "코스트코, 트레이더스 · 코스트코 109,900 / 트레이더스 124,800 (행사 시 9만원대) · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W012",
+    "name": "반피 브루넬로 디 몬탈치노",
+    "type": "red",
+    "grape": [
+      "산지오베제"
+    ],
+    "country": "이탈리아",
+    "region": "토스카나 몬탈치노",
+    "vintage": null,
+    "price_krw": 117800,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14,
+    "aroma": [
+      "사워체리",
+      "말린체리",
+      "가죽",
+      "담배잎",
+      "말린허브"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "tomato_based",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "사워체리·말린체리 향의 레드 와인",
+    "price_source": "이마트 트레이더스 · 정가 (행사가 67,800) · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W013",
+    "name": "오린 스위프트 8 이얼스 인 더 데저트",
+    "type": "red",
+    "grape": [
+      "진판델",
+      "쁘띠트 시라",
+      "시라"
+    ],
+    "country": "미국",
+    "region": "캘리포니아",
+    "vintage": null,
+    "price_krw": 98800,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 15.5,
+    "aroma": [
+      "블랙베리",
+      "잼",
+      "흑후추",
+      "바닐라",
+      "코코아"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "pork"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블랙베리·잼 향의 레드 와인",
+    "price_source": "이마트 트레이더스 · 정가 (행사가 69,160) · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W014",
+    "name": "임페리얼 리오하 그란 레제르바",
+    "type": "red",
+    "grape": [
+      "템프라니요",
+      "그라시아노",
+      "마수엘로"
+    ],
+    "country": "스페인",
+    "region": "리오하",
+    "vintage": null,
+    "price_krw": 119900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14,
+    "aroma": [
+      "말린체리",
+      "커피",
+      "다크초콜릿",
+      "정향",
+      "가죽"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "말린체리·커피 향의 레드 와인",
+    "price_source": "코스트코 · 정가 (행사가 99,900) · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W015",
+    "name": "세냐",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽",
+      "까르미네르",
+      "말벡 등"
+    ],
+    "country": "칠레",
+    "region": "아콩카과 밸리",
+    "vintage": null,
+    "price_krw": 239800,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "블랙체리",
+      "달콤한향신료",
+      "담배잎",
+      "삼나무"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블랙커런트(카시스)·블랙체리 향의 레드 와인",
+    "price_source": "이마트 트레이더스 · 정가 (행사가 198,900) · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W016",
+    "name": "샤또 뽕떼 까네",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽",
+      "메를로"
+    ],
+    "country": "프랑스",
+    "region": "보르도 뽀이약",
+    "vintage": null,
+    "price_krw": 209980,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "삼나무",
+      "흑연",
+      "담배잎",
+      "제비꽃"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "quiet"
+    ],
+    "summary": "블랙커런트(카시스)·삼나무 향의 레드 와인",
+    "price_source": "이마트 트레이더스 · 정가 (행사가 179,800) · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W017",
+    "name": "피에르 지라르댕 레 소제트 샤르도네",
+    "type": "white",
+    "grape": [
+      "샤르도네"
+    ],
+    "country": "프랑스",
+    "region": "부르고뉴",
+    "vintage": null,
+    "price_krw": 149800,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "레몬",
+      "배",
+      "흰꽃",
+      "훈연",
+      "미네랄"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic",
+      "premium"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "cream_based"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "레몬·배 향의 화이트 와인",
+    "price_source": "이마트 트레이더스 · 정가 · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W018",
+    "name": "샤또 마고",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽",
+      "메를로 등"
+    ],
+    "country": "프랑스",
+    "region": "보르도 마고",
+    "vintage": null,
+    "price_krw": 899990,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "장미",
+      "라즈베리",
+      "블랙커런트(카시스)",
+      "삼나무",
+      "제비꽃"
+    ],
+    "style_tags": [
+      "fresh",
+      "aromatic",
+      "oaky",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "quiet"
+    ],
+    "summary": "장미·라즈베리 향의 레드 와인",
+    "price_source": "코스트코 · 정가 (쇼케이스 상품) · https://gqkorea.co.kr/2026/11/20/연말-와인-쇼핑-창고형-마트에서-끝-코스트코·트레이더스-추천-와인-18",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W019",
+    "name": "몬테스 알파 까베르네 소비뇽",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽 90%",
+      "메를로 10%"
+    ],
+    "country": "칠레",
+    "region": "콜차구아 밸리",
+    "vintage": null,
+    "price_krw": 38400,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "블랙베리",
+      "바닐라",
+      "담배잎",
+      "삼나무"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "블랙커런트(카시스)·블랙베리 향의 레드 와인",
+    "price_source": "이마트24, CU · CU 38,400 (정가 39,900) / 이마트24 행사 31,900 · https://dailyshot.co/m/item/4390",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W020",
+    "name": "몬테스 알파 M",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽 80%",
+      "까베르네 프랑",
+      "메를로",
+      "쁘띠 베르도"
+    ],
+    "country": "칠레",
+    "region": "콜차구아 밸리",
+    "vintage": null,
+    "price_krw": 159000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "검은자두",
+      "가죽",
+      "민트",
+      "바닐라"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블랙커런트(카시스)·검은자두 향의 레드 와인",
+    "price_source": "이마트24 · 예약 판매가 · https://dailyshot.co/m/item/4244",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W021",
+    "name": "까시예로 델 디아블로 까베르네 소비뇽",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽"
+    ],
+    "country": "칠레",
+    "region": "센트럴 밸리",
+    "vintage": null,
+    "price_krw": 18000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "체리",
+      "검은자두",
+      "토스트",
+      "커피"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "balanced",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "tomato_based"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙커런트(카시스)·체리 향의 레드 와인",
+    "price_source": "와인샵·편의점 · 와인샵 18,000 · https://dailyshot.co/m/item/11944",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W022",
+    "name": "디아블로 데블스 콜렉션 레드",
+    "type": "red",
+    "grape": [
+      "시라",
+      "까베르네 소비뇽"
+    ],
+    "country": "칠레",
+    "region": "센트럴 밸리",
+    "vintage": null,
+    "price_krw": 20500,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "블랙베리",
+      "블랙체리",
+      "바닐라",
+      "코코아",
+      "훈연"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙베리·블랙체리 향의 레드 와인",
+    "price_source": "와인샵 · 와인샵 20,500 · https://dailyshot.co/m/item/6317",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W023",
+    "name": "디아블로 리제르바 프리바다 까르미네르",
+    "type": "red",
+    "grape": [
+      "까르미네르"
+    ],
+    "country": "칠레",
+    "region": "센트럴 밸리",
+    "vintage": null,
+    "price_krw": 35000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "검은자두",
+      "블랙베리",
+      "피망",
+      "흑후추",
+      "코코아"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "검은자두·블랙베리 향의 레드 와인",
+    "price_source": "와인샵 · 와인샵 35,000 · https://dailyshot.co/m/item/16575",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W024",
+    "name": "1865 셀렉티드 빈야드 까베르네 소비뇽",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽"
+    ],
+    "country": "칠레",
+    "region": "마이포 밸리",
+    "vintage": null,
+    "price_krw": 35000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "라즈베리",
+      "체리",
+      "블루베리",
+      "바닐라",
+      "토스트"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "pork",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "라즈베리·체리 향의 레드 와인",
+    "price_source": "CU, 이마트24, 와인샵 · CU 35,000 (정가 36,900) · https://dailyshot.co/m/item/5033",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W025",
+    "name": "1865 셀렉티드 빈야드 샤르도네",
+    "type": "white",
+    "grape": [
+      "샤르도네"
+    ],
+    "country": "칠레",
+    "region": "칠레",
+    "vintage": null,
+    "price_krw": 45000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "노란사과",
+      "파인애플",
+      "레몬",
+      "버터",
+      "바닐라"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "oaky",
+      "balanced"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cream_based"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "노란사과·파인애플 향의 화이트 와인",
+    "price_source": "이마트24 · 예약 판매가 · https://dailyshot.co/m/item/21582",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W026",
+    "name": "1865 셀렉티드 빈야드 까르미네르",
+    "type": "red",
+    "grape": [
+      "까르미네르"
+    ],
+    "country": "칠레",
+    "region": "마울레 밸리",
+    "vintage": null,
+    "price_krw": 55000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "검은자두",
+      "블랙베리",
+      "토스트",
+      "흑후추",
+      "코코아"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "검은자두·블랙베리 향의 레드 와인",
+    "price_source": "수입사 권장가 · 수입사 제공가 · https://www.wine21.com/13_search/wine_view.html?Idx=153535",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W027",
+    "name": "발디비에소 까베르네 소비뇽",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽"
+    ],
+    "country": "칠레",
+    "region": "센트럴 밸리",
+    "vintage": null,
+    "price_krw": 15000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "체리",
+      "바닐라",
+      "흑후추"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "balanced",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙커런트(카시스)·체리 향의 레드 와인",
+    "price_source": "와인샵 · 와인샵 15,000 · https://dailyshot.co/m/item/10588",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W028",
+    "name": "옐로우 테일 쉬라즈",
+    "type": "red",
+    "grape": [
+      "쉬라즈"
+    ],
+    "country": "호주",
+    "region": "뉴 사우스 웨일스",
+    "vintage": null,
+    "price_krw": 17000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "검은자두",
+      "블랙베리",
+      "흑후추",
+      "바닐라"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "balanced",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "검은자두·블랙베리 향의 레드 와인",
+    "price_source": "CU, 이마트24, 와인샵 · 정가 17,000 (CU 행사 13,500) · https://dailyshot.co/m/item/4028",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W029",
+    "name": "옐로우 테일 쉬라즈 리저브",
+    "type": "red",
+    "grape": [
+      "쉬라즈"
+    ],
+    "country": "호주",
+    "region": "뉴 사우스 웨일스",
+    "vintage": null,
+    "price_krw": 21000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "검은자두",
+      "블랙베리",
+      "바닐라",
+      "코코아",
+      "흑후추"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "검은자두·블랙베리 향의 레드 와인",
+    "price_source": "와인샵 · 와인샵 21,000 · https://dailyshot.co/m/item/29118",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W030",
+    "name": "19 크라임스 레드 블렌드",
+    "type": "red",
+    "grape": [
+      "쉬라즈 등 레드 블렌드"
+    ],
+    "country": "호주",
+    "region": "사우스 오스트레일리아",
+    "vintage": null,
+    "price_krw": 26000,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "low",
+    "abv": 13.5,
+    "aroma": [
+      "블랙베리",
+      "바닐라",
+      "다크초콜릿",
+      "캐러멜",
+      "버터"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "beef",
+      "tomato_based"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙베리·바닐라 향의 레드 와인",
+    "price_source": "와인샵·편의점 · 와인샵 18,000~28,900 · https://dailyshot.co/m/item/4074",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W031",
+    "name": "19 크라임스 업라이징 레드",
+    "type": "red",
+    "grape": [
+      "레드 블렌드 (럼 배럴 숙성)"
+    ],
+    "country": "호주",
+    "region": "사우스 오스트레일리아",
+    "vintage": null,
+    "price_krw": 27000,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "low",
+    "abv": 13.5,
+    "aroma": [
+      "블랙베리",
+      "캐러멜",
+      "커피",
+      "바닐라",
+      "코코아"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙베리·캐러멜 향의 레드 와인",
+    "price_source": "와인샵 · 정가 27,000 (행사 19,900~) · https://dailyshot.co/m/item/4839",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W032",
+    "name": "19 크라임스 까베르네 소비뇽",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽"
+    ],
+    "country": "호주",
+    "region": "사우스 오스트레일리아",
+    "vintage": null,
+    "price_krw": 22500,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "블랙체리",
+      "블랙베리",
+      "바닐라",
+      "다크초콜릿",
+      "흑후추"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "블랙체리·블랙베리 향의 레드 와인",
+    "price_source": "와인샵 · 와인샵 22,500 · https://dailyshot.co/m/item/4840",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W033",
+    "name": "하디스 스탬프 쉬라즈 까베르네",
+    "type": "red",
+    "grape": [
+      "쉬라즈",
+      "까베르네 소비뇽"
+    ],
+    "country": "호주",
+    "region": "사우스 오스트레일리아",
+    "vintage": null,
+    "price_krw": 18000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "검은자두",
+      "블랙베리",
+      "블랙커런트(카시스)",
+      "바닐라",
+      "다크초콜릿"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "balanced",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "검은자두·블랙베리 향의 레드 와인",
+    "price_source": "와인샵·편의점 · 와인샵 13,000~18,000 · https://dailyshot.co/m/item/14113",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W034",
+    "name": "하디스 스탬프 까베르네 메를로",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽",
+      "메를로",
+      "말벡"
+    ],
+    "country": "호주",
+    "region": "사우스 오스트레일리아",
+    "vintage": null,
+    "price_krw": 9900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "검은자두",
+      "블루베리",
+      "블랙커런트(카시스)",
+      "바닐라",
+      "다크초콜릿"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "balanced",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "검은자두·블루베리 향의 레드 와인",
+    "price_source": "롯데마트 보틀벙커 · 보틀벙커 9,900 · https://dailyshot.co/m/item/14112",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W035",
+    "name": "하디스 HRB 쉬라즈",
+    "type": "red",
+    "grape": [
+      "쉬라즈"
+    ],
+    "country": "호주",
+    "region": "사우스 오스트레일리아",
+    "vintage": null,
+    "price_krw": 50000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "블랙베리",
+      "검은자두",
+      "커피",
+      "제비꽃",
+      "흑후추"
+    ],
+    "style_tags": [
+      "fruity",
+      "aromatic",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블랙베리·검은자두 향의 레드 와인",
+    "price_source": "와인샵 · 와인샵 50,000 · https://dailyshot.co/m/item/18699",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W036",
+    "name": "얄룸바 Y 시리즈 쉬라즈 비오니에",
+    "type": "red",
+    "grape": [
+      "쉬라즈",
+      "비오니에"
+    ],
+    "country": "호주",
+    "region": "사우스 오스트레일리아",
+    "vintage": null,
+    "price_krw": 19900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "블랙베리",
+      "살구",
+      "제비꽃",
+      "흑후추",
+      "검은자두"
+    ],
+    "style_tags": [
+      "fruity",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "quiet"
+    ],
+    "summary": "블랙베리·살구 향의 레드 와인",
+    "price_source": "와인샵 · 와인샵 19,900 · https://dailyshot.co/m/item/28309",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W037",
+    "name": "캔달 잭슨 빈트너스 리저브 샤르도네",
+    "type": "white",
+    "grape": [
+      "샤르도네"
+    ],
+    "country": "미국",
+    "region": "캘리포니아",
+    "vintage": null,
+    "price_krw": 41000,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "청사과",
+      "복숭아",
+      "파인애플",
+      "버터",
+      "바닐라"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "cream_based"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "청사과·복숭아 향의 화이트 와인",
+    "price_source": "이마트24, 와인샵 · 이마트24 41,000 / 와인샵 30,000~ · https://dailyshot.co/m/item/5249",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W038",
+    "name": "캔달 잭슨 빈트너스 리저브 소비뇽 블랑",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "미국",
+    "region": "캘리포니아",
+    "vintage": null,
+    "price_krw": 38000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "배",
+      "인동초꽃",
+      "살구",
+      "귤",
+      "구아바"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "spicy",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "배·인동초꽃 향의 화이트 와인",
+    "price_source": "이마트24 · 예약 판매가 · https://dailyshot.co/m/item/23636",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W039",
+    "name": "캔달 잭슨 빈트너스 리저브 피노 누아",
+    "type": "red",
+    "grape": [
+      "피노 누아"
+    ],
+    "country": "미국",
+    "region": "캘리포니아",
+    "vintage": null,
+    "price_krw": 55000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "체리",
+      "라즈베리",
+      "흙",
+      "바닐라",
+      "훈연"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "oaky",
+      "complex",
+      "balanced",
+      "premium"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cooked_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "romantic"
+    ],
+    "summary": "체리·라즈베리 향의 레드 와인",
+    "price_source": "이마트24 · 예약 판매가 · https://dailyshot.co/m/item/31822",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W040",
+    "name": "캔달 잭슨 그랑 리저브 샤르도네",
+    "type": "white",
+    "grape": [
+      "샤르도네"
+    ],
+    "country": "미국",
+    "region": "캘리포니아",
+    "vintage": null,
+    "price_krw": 58900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "노란사과",
+      "레몬",
+      "바닐라",
+      "복숭아",
+      "젖은돌"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "oaky",
+      "premium"
+    ],
+    "food_pairing": [
+      "pork",
+      "cooked_seafood"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "노란사과·레몬 향의 화이트 와인",
+    "price_source": "이마트24 · 예약 판매가 · https://dailyshot.co/m/item/12057",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W041",
+    "name": "카멜로드 몬테레이 피노 누아",
+    "type": "red",
+    "grape": [
+      "피노 누아"
+    ],
+    "country": "미국",
+    "region": "캘리포니아 몬테레이",
+    "vintage": null,
+    "price_krw": 31000,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "딸기",
+      "레드체리",
+      "바닐라",
+      "토스트"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "oaky",
+      "balanced"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cooked_seafood"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "casual"
+    ],
+    "summary": "딸기·레드체리 향의 레드 와인",
+    "price_source": "마트·와인샵 · 2만원 후반~3만원 중반 · https://ohou.se/advices/7852",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W042",
+    "name": "쿵푸걸 리슬링",
+    "type": "white",
+    "grape": [
+      "리슬링"
+    ],
+    "country": "미국",
+    "region": "워싱턴 컬럼비아 밸리",
+    "vintage": null,
+    "price_krw": 14390,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12,
+    "aroma": [
+      "백도",
+      "라임",
+      "살구",
+      "청사과",
+      "젖은돌"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "spicy"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "백도·라임 향의 화이트 와인",
+    "price_source": "코스트코 · 코스트코 14,390 (출처 게시 2021~22년, 재확인 필요) · https://ohou.se/advices/7791",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W043",
+    "name": "테이스티 캘리포니아 까베르네 소비뇽",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽"
+    ],
+    "country": "미국",
+    "region": "캘리포니아",
+    "vintage": null,
+    "price_krw": 14900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "블랙체리",
+      "바닐라",
+      "코코아"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙커런트(카시스)·블랙체리 향의 레드 와인",
+    "price_source": "롯데마트·롯데슈퍼 · 출시가 (2023-12) · https://www.sedaily.com/article/13806052",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W044",
+    "name": "테이스티 캘리포니아 샤르도네",
+    "type": "white",
+    "grape": [
+      "샤르도네"
+    ],
+    "country": "미국",
+    "region": "캘리포니아",
+    "vintage": null,
+    "price_krw": 14900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "노란사과",
+      "복숭아",
+      "파인애플",
+      "바닐라"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "oaky",
+      "balanced",
+      "daily"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cream_based"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "노란사과·복숭아 향의 화이트 와인",
+    "price_source": "롯데마트·롯데슈퍼 · 출시가 (2023-12) · https://www.sedaily.com/article/13806052",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W045",
+    "name": "테이스티 심플 까베르네 소비뇽",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽"
+    ],
+    "country": "칠레",
+    "region": "칠레",
+    "vintage": null,
+    "price_krw": 4900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "low",
+    "abv": 13,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "검은자두",
+      "체리"
+    ],
+    "style_tags": [
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "tomato_based"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙커런트(카시스)·검은자두 향의 레드 와인",
+    "price_source": "롯데마트·롯데슈퍼 · 출시가 (2025-09) · https://www.hankyung.com/article/202509091420g",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W046",
+    "name": "테이스티 심플 소비뇽 블랑",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "칠레",
+    "region": "칠레",
+    "vintage": null,
+    "price_krw": 4900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "청사과",
+      "라임",
+      "풀"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "casual",
+      "refresh"
+    ],
+    "summary": "청사과·라임 향의 화이트 와인",
+    "price_source": "롯데마트·롯데슈퍼 · 출시가 (2025-09) · https://www.hankyung.com/article/202509091420g",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W047",
+    "name": "트라피체 말벡",
+    "type": "red",
+    "grape": [
+      "말벡"
+    ],
+    "country": "아르헨티나",
+    "region": "멘도사",
+    "vintage": null,
+    "price_krw": 18900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "자두",
+      "블루베리",
+      "바닐라",
+      "훈연",
+      "코코아"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "자두·블루베리 향의 레드 와인",
+    "price_source": "마트·와인샵 · 키햐 18,900 / 와인샵 17,000 · https://m.kihya.com/goods/goods_view.php?goodsNo=1000002911",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W048",
+    "name": "트라피체 오크 캐스크 말벡",
+    "type": "red",
+    "grape": [
+      "말벡"
+    ],
+    "country": "아르헨티나",
+    "region": "멘도사",
+    "vintage": null,
+    "price_krw": 19800,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "블랙플럼",
+      "블랙베리",
+      "바닐라",
+      "코코아",
+      "제비꽃"
+    ],
+    "style_tags": [
+      "fruity",
+      "aromatic",
+      "oaky",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙플럼·블랙베리 향의 레드 와인",
+    "price_source": "마트 · 마트 19,800 · https://dailyshot.co/m/item/4873",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W049",
+    "name": "트라피체 브로켈 말벡",
+    "type": "red",
+    "grape": [
+      "말벡"
+    ],
+    "country": "아르헨티나",
+    "region": "멘도사 (우코 밸리)",
+    "vintage": null,
+    "price_krw": 31000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "블랙플럼",
+      "블랙베리",
+      "제비꽃",
+      "바닐라",
+      "담배잎"
+    ],
+    "style_tags": [
+      "fruity",
+      "aromatic",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙플럼·블랙베리 향의 레드 와인",
+    "price_source": "이마트24, 마트 · 이마트24 31,000 / 마트 23,400 · https://dailyshot.co/m/item/3681",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W050",
+    "name": "루피노 키안티",
+    "type": "red",
+    "grape": [
+      "산지오베제"
+    ],
+    "country": "이탈리아",
+    "region": "토스카나 키안티",
+    "vintage": null,
+    "price_krw": 20900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 12.5,
+    "aroma": [
+      "체리",
+      "자두",
+      "제비꽃",
+      "말린허브"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "balanced"
+    ],
+    "food_pairing": [
+      "tomato_based"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "casual"
+    ],
+    "summary": "체리·자두 향의 레드 와인",
+    "price_source": "와인샵 · 키햐 20,900 (정가 32,000) · https://m.kihya.com/goods/goods_view.php?goodsNo=1000011764",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W051",
+    "name": "피치니 메모로 로쏘",
+    "type": "red",
+    "grape": [
+      "프리미티보",
+      "네로 다볼라",
+      "몬테풀치아노",
+      "메를로"
+    ],
+    "country": "이탈리아",
+    "region": "이탈리아 (여러 지역 블렌드)",
+    "vintage": null,
+    "price_krw": 12000,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "블랙체리",
+      "검은자두",
+      "건포도",
+      "바닐라"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "balanced",
+      "daily"
+    ],
+    "food_pairing": [
+      "tomato_based",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "블랙체리·검은자두 향의 레드 와인",
+    "price_source": "마트 · 1만원 초반대 · https://ohou.se/advices/7852",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W052",
+    "name": "바론 드 레이 리오하 리제르바",
+    "type": "red",
+    "grape": [
+      "템프라니요"
+    ],
+    "country": "스페인",
+    "region": "리오하",
+    "vintage": null,
+    "price_krw": 14990,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "체리",
+      "말린체리",
+      "바닐라",
+      "가죽",
+      "흙"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "체리·말린체리 향의 레드 와인",
+    "price_source": "코스트코 · 코스트코 14,990 (출처 게시 2021~22년, 재확인 필요) · https://ohou.se/advices/7791",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W053",
+    "name": "샤또 기봉 레드",
+    "type": "red",
+    "grape": [
+      "메를로",
+      "까베르네 소비뇽"
+    ],
+    "country": "프랑스",
+    "region": "보르도",
+    "vintage": null,
+    "price_krw": 25000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "검은자두",
+      "블랙체리",
+      "삼나무",
+      "흙"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "balanced"
+    ],
+    "food_pairing": [
+      "chicken",
+      "fried"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "검은자두·블랙체리 향의 레드 와인",
+    "price_source": "마트·편의점 · 2만원 중반대 · https://ohou.se/advices/7852",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W054",
+    "name": "앙시앙땅 까베르네 쉬라",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽",
+      "시라"
+    ],
+    "country": "프랑스",
+    "region": "랑그독 (페이독)",
+    "vintage": null,
+    "price_krw": 14000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "블랙베리",
+      "레드커런트",
+      "흑후추",
+      "말린허브"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "quiet"
+    ],
+    "summary": "블랙베리·레드커런트 향의 레드 와인",
+    "price_source": "마트 · 1만원 초중반대 · https://ohou.se/advices/7852",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W055",
+    "name": "페데리코 파테르니나 까바 브뤼",
+    "type": "sparkling",
+    "grape": [
+      "마카베오 등"
+    ],
+    "country": "스페인",
+    "region": "까바",
+    "vintage": null,
+    "price_krw": 19900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 11.5,
+    "aroma": [
+      "청사과",
+      "레몬",
+      "배",
+      "브리오슈"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "daily"
+    ],
+    "food_pairing": [
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "청사과·레몬 향의 스파클링 와인",
+    "price_source": "이마트24 · 이마트24 19,900 (출처 게시 2019년, 재확인 필요) · https://www.allurekorea.com/?p=105509",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W056",
+    "name": "클라우디 베이 소비뇽 블랑",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 50000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "라임",
+      "자몽",
+      "패션프루트",
+      "구스베리",
+      "풀"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "premium"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "라임·자몽 향의 화이트 와인",
+    "price_source": "와인샵, 코스트코 · 수입사 권장가 50,000 / 와인샵 41,700~52,900 · https://www.wine21.com/13_search/wine_view.html?Idx=147912",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W057",
+    "name": "러시안잭 소비뇽 블랑",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "마틴보로",
+    "vintage": null,
+    "price_krw": 19900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "패션프루트",
+      "자몽",
+      "라임",
+      "풀"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "패션프루트·자몽 향의 화이트 와인",
+    "price_source": "롯데마트 · 롯데마트 행사가 19,900 · https://biz.newdaily.co.kr/site/data/html/2025/11/21/2025112100115.html",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W058",
+    "name": "이콰나 샤블리",
+    "type": "white",
+    "grape": [
+      "샤르도네"
+    ],
+    "country": "프랑스",
+    "region": "부르고뉴 샤블리",
+    "vintage": null,
+    "price_krw": 29000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "레몬",
+      "청사과",
+      "젖은돌",
+      "부싯돌"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "레몬·청사과 향의 화이트 와인",
+    "price_source": "롯데마트 · 롯데마트 행사가 29,000 · https://biz.newdaily.co.kr/site/data/html/2025/11/21/2025112100115.html",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W059",
+    "name": "커클랜드 말보로 소비뇽 블랑",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 9790,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "자몽",
+      "패션프루트",
+      "라임",
+      "풀"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "dessert",
+      "none"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "자몽·패션프루트 향의 화이트 와인",
+    "price_source": "코스트코 · 코스트코 9,790 (출처 게시 2021년, 재확인 필요) · https://www.clien.net/service/board/cm_wine/16065006",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W060",
+    "name": "간치아 모스카토 다스티",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테 아스티",
+    "vintage": null,
+    "price_krw": 24900,
+    "volume_ml": null,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 5.5,
+    "aroma": [
+      "배",
+      "복숭아",
+      "청사과",
+      "파인애플",
+      "인동초꽃"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "배·복숭아 향의 스파클링 와인",
+    "price_source": "CU, 와인샵 · 정가 24,900 (CU 행사 17,600) · https://dailyshot.co/m/item/6386",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W061",
+    "name": "간치아 아스티 스푸만테",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테 아스티",
+    "vintage": null,
+    "price_krw": 30000,
+    "volume_ml": null,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 7.5,
+    "aroma": [
+      "배",
+      "복숭아",
+      "오렌지껍질",
+      "꿀"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity"
+    ],
+    "food_pairing": [
+      "cheese_charcuterie",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "배·복숭아 향의 스파클링 와인",
+    "price_source": "수입사 권장가 · 수입사 제공가 · https://www.wine21.com/13_search/wine_view.html?Idx=145741",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W062",
+    "name": "간치아 모스카토 로제",
+    "type": "sparkling",
+    "grape": [
+      "모스카토",
+      "브라케토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테 아스티",
+    "vintage": null,
+    "price_krw": 32000,
+    "volume_ml": null,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 7.5,
+    "aroma": [
+      "장미",
+      "딸기",
+      "복숭아",
+      "라즈베리"
+    ],
+    "style_tags": [
+      "smooth",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "vegetable",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "romantic"
+    ],
+    "summary": "장미·딸기 향의 스파클링 와인",
+    "price_source": "와인샵 · 수입사 권장가 32,000 / 와인샵 18,200~44,800 · https://www.wine21.com/13_search/wine_view.html?Idx=154020",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W063",
+    "name": "빌라 엠 로쏘",
+    "type": "sparkling",
+    "grape": [
+      "브라케토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테",
+    "vintage": null,
+    "price_krw": 29000,
+    "volume_ml": null,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "low",
+    "abv": 5,
+    "aroma": [
+      "딸기",
+      "체리",
+      "라즈베리",
+      "다크초콜릿"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "dessert",
+      "chocolate"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "딸기·체리 향의 스파클링 와인",
+    "price_source": "이마트24 · 정가 29,000 (행사 25,900) · https://dailyshot.co/m/item/5213",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W064",
+    "name": "엠 바이 빌라 엠",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테",
+    "vintage": null,
+    "price_krw": 20000,
+    "volume_ml": null,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 3,
+    "aroma": [
+      "복숭아",
+      "배",
+      "인동초꽃",
+      "리치"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "vegetable",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "복숭아·배 향의 스파클링 와인",
+    "price_source": "수입사 권장가 · 수입사 제공가 · https://www.wine21.com/13_search/wine_view.html?Idx=150990",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W065",
+    "name": "모엣 샹동 임페리얼",
+    "type": "sparkling",
+    "grape": [
+      "피노 누아",
+      "피노 뫼니에",
+      "샤르도네"
+    ],
+    "country": "프랑스",
+    "region": "샹파뉴",
+    "vintage": null,
+    "price_krw": 63900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12,
+    "aroma": [
+      "청사과",
+      "배",
+      "복숭아",
+      "브리오슈",
+      "헤이즐넛"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "chicken",
+      "raw_seafood",
+      "fried"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "청사과·배 향의 스파클링 와인",
+    "price_source": "와인샵 · 와인샵 61,900~63,900 (정가 85,000) · https://dailyshot.co/m/item/4216",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W066",
+    "name": "모엣 샹동 로제 임페리얼",
+    "type": "sparkling",
+    "grape": [
+      "피노 누아",
+      "피노 뫼니에",
+      "샤르도네"
+    ],
+    "country": "프랑스",
+    "region": "샹파뉴",
+    "vintage": null,
+    "price_krw": 77700,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12,
+    "aroma": [
+      "장미",
+      "라즈베리",
+      "딸기",
+      "레드커런트",
+      "체리"
+    ],
+    "style_tags": [
+      "fresh",
+      "aromatic",
+      "premium"
+    ],
+    "food_pairing": [
+      "chicken",
+      "raw_seafood",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "celebrate"
+    ],
+    "summary": "장미·라즈베리 향의 스파클링 와인",
+    "price_source": "와인샵 · 와인샵 77,700 · https://dailyshot.co/m/item/4339",
+    "price_checked_at": null,
+    "sample": false
   }
 ]

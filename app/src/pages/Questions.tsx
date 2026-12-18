@@ -13,7 +13,7 @@ type Props = {
 
 /**
  * ③ 질문 8문항 (Q8 = 금액대) — 한 화면 1문항, 1탭 선택, 건너뛰기 가능.
- * 화면에는 질문 문구와 선택지만 보인다 (prd.md 5절 화면 노출 규칙).
+ * 화면에는 질문 문구·선택지와 prd.md 5절에 적힌 보조 문구만 보인다 (Q3~Q6 설명, Q6 안내, Q7 참고 도수).
  */
 function Questions({ onBack, onDone, initialAnswers, startKey }: Props) {
   const firstIndex = startKey ? Math.max(0, QUESTIONS.findIndex((q) => q.key === startKey)) : 0
@@ -50,8 +50,13 @@ function Questions({ onBack, onDone, initialAnswers, startKey }: Props) {
 
       <section className="question__body" key={q.key}>
         <h1 className="question__title">{q.question}</h1>
-        {/* 선택지가 모두 짧으면 2열, 하나라도 길면 1열 (디자인 가이드 F) */}
-        <div className={q.options.every((o) => o.label.length <= 8) ? 'vn-chip-grid' : 'vn-chip-grid vn-chip-grid--single'}>
+        {q.note && <p className="question__note">{q.note}</p>}
+        {/* 선택지가 모두 짧고 보조 문구가 없으면 2열, 아니면 1열 (디자인 가이드 F) */}
+        <div
+          className={
+            q.options.every((o) => o.label.length <= 8 && !o.hint) ? 'vn-chip-grid' : 'vn-chip-grid vn-chip-grid--single'
+          }
+        >
           {q.options.map((option) => {
             const selected = answered.has(q.key) && answers[q.key] === option.value
             return (
@@ -62,15 +67,26 @@ function Questions({ onBack, onDone, initialAnswers, startKey }: Props) {
                 aria-pressed={selected}
                 onClick={() => answer(option.value)}
               >
-                {option.label}
+                <span className="vn-chip__label">{option.label}</span>
+                {option.hint && <span className="vn-chip__hint">{option.hint}</span>}
               </button>
             )
           })}
         </div>
+        {q.refs && (
+          <aside className="question__refs" aria-label={q.refs.title}>
+            <p className="question__refs-title">{q.refs.title}</p>
+            <ul>
+              {q.refs.items.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </aside>
+        )}
       </section>
 
       <button type="button" className="textlink question__skip" onClick={() => answer(null, true)}>
-        건너뛰기
+        {q.skipLabel ?? '건너뛰기'}
       </button>
     </main>
   )

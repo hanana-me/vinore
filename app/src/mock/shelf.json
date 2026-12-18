@@ -6,9 +6,9 @@
   "bottles": [
     {
       "id": "b1",
-      "wineId": "sample-01",
-      "name": "루나 모스카토",
-      "price": 14900,
+      "wineId": "W001",
+      "name": "로저 구라트 브뤼 밀레짐",
+      "price": 19990,
       "priceVisible": true,
       "box": {
         "x": 77,
@@ -19,9 +19,9 @@
     },
     {
       "id": "b2",
-      "wineId": "sample-02",
-      "name": "벨라 로제",
-      "price": 12900,
+      "wineId": "W005",
+      "name": "프리츠 하그 리슬링",
+      "price": 29990,
       "priceVisible": true,
       "box": {
         "x": 267,
@@ -32,9 +32,9 @@
     },
     {
       "id": "b3",
-      "wineId": "sample-03",
-      "name": "코스타 소비뇽 블랑",
-      "price": 16900,
+      "wineId": "W060",
+      "name": "간치아 모스카토 다스티",
+      "price": 24900,
       "priceVisible": true,
       "box": {
         "x": 457,
@@ -45,9 +45,9 @@
     },
     {
       "id": "b4",
-      "wineId": "sample-04",
-      "name": "메리디안 샤르도네",
-      "price": 28000,
+      "wineId": "W050",
+      "name": "루피노 키안티",
+      "price": 20900,
       "priceVisible": true,
       "box": {
         "x": 647,
@@ -58,9 +58,9 @@
     },
     {
       "id": "b5",
-      "wineId": "sample-05",
-      "name": "스텔라 브뤼",
-      "price": 35000,
+      "wineId": "W034",
+      "name": "하디스 스탬프 까베르네 메를로",
+      "price": 9900,
       "priceVisible": true,
       "box": {
         "x": 837,
@@ -71,9 +71,9 @@
     },
     {
       "id": "b6",
-      "wineId": "sample-06",
-      "name": "카사 리슬링",
-      "price": 9900,
+      "wineId": "W059",
+      "name": "커클랜드 말보로 소비뇽 블랑",
+      "price": 9790,
       "priceVisible": true,
       "box": {
         "x": 1027,
@@ -84,9 +84,9 @@
     },
     {
       "id": "b7",
-      "wineId": "sample-07",
-      "name": "몬테 피노 누아",
-      "price": 24000,
+      "wineId": "W021",
+      "name": "까시예로 델 디아블로 까베르네 소비뇽",
+      "price": 18000,
       "priceVisible": true,
       "box": {
         "x": 77,
@@ -97,9 +97,9 @@
     },
     {
       "id": "b8",
-      "wineId": "sample-08",
-      "name": "로소 메를로",
-      "price": 8900,
+      "wineId": "W041",
+      "name": "카멜로드 몬테레이 피노 누아",
+      "price": 31000,
       "priceVisible": true,
       "box": {
         "x": 267,
@@ -110,9 +110,9 @@
     },
     {
       "id": "b9",
-      "wineId": "sample-09",
-      "name": "그란 카베르네",
-      "price": 39000,
+      "wineId": "W037",
+      "name": "캔달 잭슨 빈트너스 리저브 샤르도네",
+      "price": 41000,
       "priceVisible": true,
       "box": {
         "x": 457,
@@ -123,9 +123,9 @@
     },
     {
       "id": "b10",
-      "wineId": "sample-10",
-      "name": "시에라 시라",
-      "price": 21000,
+      "wineId": "W009",
+      "name": "알베르 비쇼 샤블리 프리미에 크뤼 레제르브 드 로랑주리",
+      "price": 54900,
       "priceVisible": true,
       "box": {
         "x": 647,
@@ -136,9 +136,9 @@
     },
     {
       "id": "b11",
-      "wineId": "sample-11",
-      "name": "돌체 토니",
-      "price": 55000,
+      "wineId": "W011",
+      "name": "샤또 딸보",
+      "price": 109900,
       "priceVisible": true,
       "box": {
         "x": 837,
@@ -149,8 +149,8 @@
     },
     {
       "id": "b12",
-      "wineId": "sample-12",
-      "name": "노블 말벡",
+      "wineId": "W062",
+      "name": "간치아 모스카토 로제",
       "price": null,
       "priceVisible": false,
       "box": {
