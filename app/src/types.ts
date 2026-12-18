@@ -62,12 +62,12 @@ export const TYPE_LABEL: Record<WineType, string> = {
   orange: '오렌지 와인',
 }
 
-export function typeLabel(w: ShelfWine) {
+export function typeLabel(w: { info: Wine | null }) {
   return w.info?.type ? TYPE_LABEL[w.info.type] : '정보 준비 중'
 }
 
 /** 배지 색 구분용 (달콤한 레드는 디저트 와인으로) */
-export function typeClass(w: ShelfWine) {
+export function typeClass(w: { info: Wine | null }) {
   const t = w.info?.type
   if (!t) return 'badge--unknown'
   if (t === 'red' && w.info?.sweetness === 'sweet') return 'badge--dessert'

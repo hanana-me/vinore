@@ -1499,7 +1499,7 @@
     "tannin": "high",
     "body": "full",
     "acidity": "medium",
-    "abv": 14,
+    "abv": 14.5,
     "aroma": [
       "라즈베리",
       "체리",
@@ -3300,6 +3300,7109 @@
     ],
     "summary": "장미·라즈베리 향의 스파클링 와인",
     "price_source": "와인샵 · 와인샵 77,700 · https://dailyshot.co/m/item/4339",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W067",
+    "name": "킴 크로포드 말보로 소비뇽 블랑",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 25900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "레몬",
+      "자몽",
+      "파인애플",
+      "패션프루트",
+      "청사과"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "cream_based"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "레몬·자몽 향의 화이트 와인",
+    "price_source": "CU, 와인앤모어, 와인샵 · 와인샵 25,900~34,900 · https://dailyshot.co/m/item/3692",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W068",
+    "name": "빌라 마리아 프라이빗 빈 소비뇽 블랑",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "말보로",
+    "vintage": null,
+    "price_krw": 24000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "자몽",
+      "라임",
+      "패션프루트",
+      "파인애플",
+      "청사과"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "fried",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "자몽·라임 향의 화이트 와인",
+    "price_source": "와인샵 · 와인샵 24,000~32,500 · https://dailyshot.co/m/item/10711",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W069",
+    "name": "크래기 레인지 테 무나 소비뇽 블랑",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "뉴질랜드",
+    "region": "마틴보로",
+    "vintage": null,
+    "price_krw": 41000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "구스베리",
+      "라임",
+      "자몽",
+      "청사과",
+      "미네랄"
+    ],
+    "style_tags": [
+      "fresh"
+    ],
+    "food_pairing": [
+      "raw_seafood"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "구스베리·라임 향의 화이트 와인",
+    "price_source": "와인샵 · 와인샵 41,000 · https://dailyshot.co/m/item/8415",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W070",
+    "name": "G7 셀리브레이트 소비뇽 블랑",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "칠레",
+    "region": "칠레",
+    "vintage": null,
+    "price_krw": 7900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "라임",
+      "청사과",
+      "풀"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "casual",
+      "refresh"
+    ],
+    "summary": "라임·청사과 향의 화이트 와인",
+    "price_source": "와인앤모어 (신세계 계열) · 와인앤모어 7,900 · https://dailyshot.co/m/item/39958",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W071",
+    "name": "에스쿠도 로호 소비뇽 블랑",
+    "type": "white",
+    "grape": [
+      "소비뇽 블랑"
+    ],
+    "country": "칠레",
+    "region": "마이포 밸리",
+    "vintage": null,
+    "price_krw": 24000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "자몽",
+      "오렌지꽃",
+      "말린허브",
+      "레몬"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "자몽·오렌지꽃 향의 화이트 와인",
+    "price_source": "와인샵 · 와인샵 24,000 · https://dailyshot.co/m/item/27125",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W072",
+    "name": "G7 샤르도네",
+    "type": "white",
+    "grape": [
+      "샤르도네"
+    ],
+    "country": "칠레",
+    "region": "칠레",
+    "vintage": null,
+    "price_krw": 7900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "노란사과",
+      "파인애플",
+      "레몬"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "balanced",
+      "daily"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cooked_seafood"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "노란사과·파인애플 향의 화이트 와인",
+    "price_source": "와인앤모어 (신세계 계열) · 와인앤모어 7,900 · https://dailyshot.co/m/item/17146",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W073",
+    "name": "닥터 루젠 리슬링",
+    "type": "white",
+    "grape": [
+      "리슬링"
+    ],
+    "country": "독일",
+    "region": "모젤",
+    "vintage": null,
+    "price_krw": 19000,
+    "volume_ml": null,
+    "sweetness": "medium_sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 8.5,
+    "aroma": [
+      "청사과",
+      "레몬",
+      "복숭아",
+      "꿀",
+      "미네랄"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "pork",
+      "raw_seafood",
+      "spicy"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "청사과·레몬 향의 화이트 와인",
+    "price_source": "와인샵 · 와인샵 17,000~31,900 · https://dailyshot.co/m/item/5278",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W074",
+    "name": "닥터 루젠 리슬링 드라이",
+    "type": "white",
+    "grape": [
+      "리슬링"
+    ],
+    "country": "독일",
+    "region": "모젤",
+    "vintage": null,
+    "price_krw": 19900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12,
+    "aroma": [
+      "살구",
+      "라임",
+      "망고",
+      "청사과"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "pork",
+      "raw_seafood",
+      "spicy"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "casual"
+    ],
+    "summary": "살구·라임 향의 화이트 와인",
+    "price_source": "와인샵 · 와인샵 19,900 · https://dailyshot.co/m/item/20124",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W075",
+    "name": "닥터 루젠 블루 슬레이트 리슬링 카비넷",
+    "type": "white",
+    "grape": [
+      "리슬링"
+    ],
+    "country": "독일",
+    "region": "모젤",
+    "vintage": null,
+    "price_krw": 30900,
+    "volume_ml": null,
+    "sweetness": "medium_sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 8,
+    "aroma": [
+      "청사과",
+      "복숭아",
+      "레몬",
+      "미네랄"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "spicy"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "청사과·복숭아 향의 화이트 와인",
+    "price_source": "와인샵 · 와인샵 30,900 · https://dailyshot.co/m/item/10893",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W076",
+    "name": "조닌 프로세코",
+    "type": "sparkling",
+    "grape": [
+      "글레라"
+    ],
+    "country": "이탈리아",
+    "region": "베네토",
+    "vintage": null,
+    "price_krw": 20000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 11,
+    "aroma": [
+      "청사과",
+      "흰꽃",
+      "아몬드",
+      "배"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "chicken",
+      "fried",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "romantic"
+    ],
+    "summary": "청사과·흰꽃 향의 스파클링 와인",
+    "price_source": "와인샵 · 와인샵 20,000 · https://dailyshot.co/m/item/28594",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W077",
+    "name": "토레셀라 프로세코",
+    "type": "sparkling",
+    "grape": [
+      "글레라"
+    ],
+    "country": "이탈리아",
+    "region": "베네토",
+    "vintage": null,
+    "price_krw": 23000,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 11,
+    "aroma": [
+      "레몬",
+      "청사과",
+      "복숭아"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity"
+    ],
+    "food_pairing": [
+      "spicy",
+      "none"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "레몬·청사과 향의 스파클링 와인",
+    "price_source": "와인샵 · 와인샵 23,000 · https://dailyshot.co/m/item/27120",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W078",
+    "name": "발도카 프로세코 엑스트라 드라이 밀레시마토",
+    "type": "sparkling",
+    "grape": [
+      "글레라"
+    ],
+    "country": "이탈리아",
+    "region": "베네토",
+    "vintage": null,
+    "price_krw": 34000,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 11,
+    "aroma": [
+      "배",
+      "레몬",
+      "청사과"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "배·레몬 향의 스파클링 와인",
+    "price_source": "와인샵 · 와인샵 34,000 · https://dailyshot.co/m/item/11875",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W079",
+    "name": "꽁까 도로 프로세코 뀌베 오로 엑스트라 드라이",
+    "type": "sparkling",
+    "grape": [
+      "글레라"
+    ],
+    "country": "이탈리아",
+    "region": "베네토",
+    "vintage": null,
+    "price_krw": 28000,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 11.5,
+    "aroma": [
+      "노란사과",
+      "레몬",
+      "멜론",
+      "배"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "vegetable",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "노란사과·레몬 향의 스파클링 와인",
+    "price_source": "와인샵 · 와인샵 28,000 · https://dailyshot.co/m/item/15022",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W080",
+    "name": "파스쿠아 프로세코",
+    "type": "sparkling",
+    "grape": [
+      "글레라"
+    ],
+    "country": "이탈리아",
+    "region": "베네토",
+    "vintage": null,
+    "price_krw": 33000,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 11,
+    "aroma": [
+      "귤",
+      "노란사과",
+      "복숭아",
+      "라임"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity"
+    ],
+    "food_pairing": [
+      "chicken",
+      "tomato_based",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "귤·노란사과 향의 스파클링 와인",
+    "price_source": "와인앤모어, 와인샵 · 와인샵 33,000~36,000 · https://dailyshot.co/m/item/5508",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W081",
+    "name": "샤또 데스클랑 위스퍼링 엔젤",
+    "type": "rose",
+    "grape": [
+      "그르나슈",
+      "쌩쏘",
+      "롤"
+    ],
+    "country": "프랑스",
+    "region": "프로방스 (꼬뜨 드 프로방스)",
+    "vintage": null,
+    "price_krw": 36000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "레드체리",
+      "재스민",
+      "복숭아",
+      "멜론",
+      "미네랄"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "레드체리·재스민 향의 로제 와인",
+    "price_source": "와인샵 · 와인샵 36,000 (행사 26,900) · https://dailyshot.co/m/item/6469",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W082",
+    "name": "샤또 당글레 클라시크 르 로제",
+    "type": "rose",
+    "grape": [
+      "무르베드르",
+      "그르나슈",
+      "시라"
+    ],
+    "country": "프랑스",
+    "region": "랑그독",
+    "vintage": null,
+    "price_krw": 17000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "흰꽃",
+      "레몬",
+      "라즈베리",
+      "미네랄"
+    ],
+    "style_tags": [
+      "smooth",
+      "aromatic",
+      "balanced",
+      "daily"
+    ],
+    "food_pairing": [
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "casual"
+    ],
+    "summary": "흰꽃·레몬 향의 로제 와인",
+    "price_source": "와인샵 · 와인샵 17,000 · https://dailyshot.co/m/item/24701",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W083",
+    "name": "라 바로니에르 로제 당주",
+    "type": "rose",
+    "grape": [
+      "까베르네 프랑",
+      "가메",
+      "그롤로"
+    ],
+    "country": "프랑스",
+    "region": "루아르 앙주",
+    "vintage": null,
+    "price_krw": 15500,
+    "volume_ml": null,
+    "sweetness": "medium_sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 10.5,
+    "aroma": [
+      "라즈베리",
+      "딸기",
+      "장미",
+      "귤"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "light_snack",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "casual"
+    ],
+    "summary": "라즈베리·딸기 향의 로제 와인",
+    "price_source": "와인샵 · 와인샵 15,500 · https://dailyshot.co/m/item/27889",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W084",
+    "name": "콜미 로제 헤럴드",
+    "type": "rose",
+    "grape": [
+      "템프라니요",
+      "가르나차"
+    ],
+    "country": "스페인",
+    "region": "스페인",
+    "vintage": null,
+    "price_krw": 19900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 12,
+    "aroma": [
+      "멜론",
+      "딸기",
+      "제비꽃"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "casual"
+    ],
+    "summary": "멜론·딸기 향의 로제 와인",
+    "price_source": "와인샵 · 와인샵 19,900 · https://dailyshot.co/m/item/15267",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W085",
+    "name": "스마일리 스위트 로제",
+    "type": "rose",
+    "grape": [
+      "메를로"
+    ],
+    "country": "프랑스",
+    "region": "보르도",
+    "vintage": null,
+    "price_krw": 28000,
+    "volume_ml": null,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 11,
+    "aroma": [
+      "딸기",
+      "복숭아",
+      "라즈베리"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "spicy",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "romantic"
+    ],
+    "summary": "딸기·복숭아 향의 로제 와인",
+    "price_source": "와인샵 · 와인샵 28,000 · https://dailyshot.co/m/item/16859",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W086",
+    "name": "디아블로 데블스 카나발 스위트",
+    "type": "red",
+    "grape": [
+      "레드 블렌드"
+    ],
+    "country": "칠레",
+    "region": "마이포 밸리",
+    "vintage": null,
+    "price_krw": 9900,
+    "volume_ml": null,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "low",
+    "abv": 12.5,
+    "aroma": [
+      "딸기",
+      "체리",
+      "캐러멜",
+      "흰꽃"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "oaky",
+      "daily"
+    ],
+    "food_pairing": [
+      "chicken",
+      "spicy",
+      "fried",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "comfort"
+    ],
+    "summary": "딸기·체리 향의 레드 와인",
+    "price_source": "와인샵·편의점 · 와인샵 9,900 · https://dailyshot.co/m/item/28400",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W087",
+    "name": "옐로우 테일 모스카토",
+    "type": "white",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "호주",
+    "region": "뉴 사우스 웨일스",
+    "vintage": null,
+    "price_krw": 19000,
+    "volume_ml": null,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "low",
+    "abv": 7,
+    "aroma": [
+      "복숭아",
+      "패션프루트",
+      "오렌지꽃",
+      "멜론"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "spicy"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "refresh"
+    ],
+    "summary": "복숭아·패션프루트 향의 화이트 와인",
+    "price_source": "와인샵 · 와인샵 19,000 · https://dailyshot.co/m/item/21594",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W088",
+    "name": "보테가 모스카토 페탈로",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "베네토",
+    "vintage": null,
+    "price_krw": 28000,
+    "volume_ml": null,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 6.5,
+    "aroma": [
+      "장미",
+      "복숭아",
+      "살구",
+      "레몬"
+    ],
+    "style_tags": [
+      "smooth",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "장미·복숭아 향의 스파클링 와인",
+    "price_source": "와인샵 · 와인샵 28,000 · https://dailyshot.co/m/item/4462",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W089",
+    "name": "카사 마르텔레티 모스카토 다스티",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테 아스티",
+    "vintage": null,
+    "price_krw": 19000,
+    "volume_ml": null,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 5.5,
+    "aroma": [
+      "오렌지꽃",
+      "복숭아",
+      "꿀",
+      "사과"
+    ],
+    "style_tags": [
+      "smooth",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "오렌지꽃·복숭아 향의 스파클링 와인",
+    "price_source": "와인샵 · 와인샵 19,000 · https://dailyshot.co/m/item/34652",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W090",
+    "name": "토죠 스프린토죠 모스카토 스푸만테",
+    "type": "sparkling",
+    "grape": [
+      "모스카토"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테",
+    "vintage": null,
+    "price_krw": 14900,
+    "volume_ml": null,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 6,
+    "aroma": [
+      "꿀",
+      "사과",
+      "배",
+      "파인애플",
+      "망고"
+    ],
+    "style_tags": [
+      "smooth",
+      "daily"
+    ],
+    "food_pairing": [
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "꿀·사과 향의 스파클링 와인",
+    "price_source": "와인샵 · 와인샵 14,900 · https://dailyshot.co/m/item/6206",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W091",
+    "name": "뵈브 클리코 옐로우 라벨",
+    "type": "sparkling",
+    "grape": [
+      "피노 누아",
+      "샤르도네",
+      "피노 뫼니에"
+    ],
+    "country": "프랑스",
+    "region": "샹파뉴",
+    "vintage": null,
+    "price_krw": 77000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12,
+    "aroma": [
+      "배",
+      "복숭아",
+      "브리오슈",
+      "아몬드",
+      "레몬"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "chicken",
+      "raw_seafood",
+      "fried",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "배·복숭아 향의 스파클링 와인",
+    "price_source": "와인샵 · 와인샵 69,700~97,000 (정가 110,000) · https://dailyshot.co/m/item/4469",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W092",
+    "name": "뵈브 클리코 로제",
+    "type": "sparkling",
+    "grape": [
+      "피노 누아",
+      "샤르도네",
+      "피노 뫼니에"
+    ],
+    "country": "프랑스",
+    "region": "샹파뉴",
+    "vintage": null,
+    "price_krw": 109000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "딸기",
+      "라즈베리",
+      "체리",
+      "브리오슈",
+      "아몬드"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "chicken",
+      "raw_seafood",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "딸기·라즈베리 향의 스파클링 와인",
+    "price_source": "와인샵 · 와인샵 109,000 · https://dailyshot.co/m/item/4470",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W093",
+    "name": "디아블로 데블스 브뤼",
+    "type": "sparkling",
+    "grape": [
+      "샤르도네 85%",
+      "피노 누아 15%"
+    ],
+    "country": "칠레",
+    "region": "칠레",
+    "vintage": null,
+    "price_krw": 37000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12,
+    "aroma": [
+      "레몬",
+      "청사과",
+      "라임",
+      "버터"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "레몬·청사과 향의 스파클링 와인",
+    "price_source": "와인샵 · 와인샵 37,000 · https://dailyshot.co/m/item/15450",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W094",
+    "name": "G7 까베르네 소비뇽",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽"
+    ],
+    "country": "칠레",
+    "region": "마울레 밸리 (론코미야)",
+    "vintage": null,
+    "price_krw": 9900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "블랙체리",
+      "딸기",
+      "커피",
+      "바닐라",
+      "다크초콜릿"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "balanced",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙체리·딸기 향의 레드 와인",
+    "price_source": "이마트24, CU, 와인앤모어 · CU 9,900 / 이마트24 정가 10,800 / 와인앤모어 7,900 · https://dailyshot.co/m/item/10584",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W095",
+    "name": "몬테스 클래식 까베르네 소비뇽",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽 85%",
+      "메를로 15%"
+    ],
+    "country": "칠레",
+    "region": "콜차구아 밸리",
+    "vintage": null,
+    "price_krw": 19900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "자두",
+      "블랙베리",
+      "바닐라",
+      "다크초콜릿",
+      "흑후추"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "자두·블랙베리 향의 레드 와인",
+    "price_source": "CU, 이마트24 · CU 정가 19,900 / 이마트24 행사 14,900 · https://dailyshot.co/m/item/7257",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W096",
+    "name": "몬테스 클래식 말벡",
+    "type": "red",
+    "grape": [
+      "말벡"
+    ],
+    "country": "칠레",
+    "region": "콜차구아 밸리",
+    "vintage": null,
+    "price_krw": 17500,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "블루베리",
+      "블랙베리",
+      "체리",
+      "토스트",
+      "아몬드"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블루베리·블랙베리 향의 레드 와인",
+    "price_source": "와인샵 · 와인샵 17,500 · https://dailyshot.co/m/item/26046",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W097",
+    "name": "몬테스 셀렉트 까베르네 소비뇽",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽"
+    ],
+    "country": "칠레",
+    "region": "콜차구아 밸리",
+    "vintage": null,
+    "price_krw": 23000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "체리",
+      "블랙베리",
+      "바닐라",
+      "달콤한향신료"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "체리·블랙베리 향의 레드 와인",
+    "price_source": "롯데마트 단독, 와인샵 · 와인샵 23,000 · https://dailyshot.co/m/item/33775",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W098",
+    "name": "에스쿠도 로호 그랑 리제르바",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽",
+      "까르미네르",
+      "시라"
+    ],
+    "country": "칠레",
+    "region": "마이포 밸리",
+    "vintage": null,
+    "price_krw": 29000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "자두",
+      "코코아",
+      "다크초콜릿",
+      "커피",
+      "캐러멜"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "자두·코코아 향의 레드 와인",
+    "price_source": "와인샵 · 와인샵 29,000 · https://dailyshot.co/m/item/7278",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W099",
+    "name": "로버트 몬다비 우드브릿지 까베르네 소비뇽",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽",
+      "쁘띠 시라 등"
+    ],
+    "country": "미국",
+    "region": "캘리포니아",
+    "vintage": null,
+    "price_krw": 19800,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "블랙베리",
+      "검은자두",
+      "체리",
+      "바닐라",
+      "다크초콜릿"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "balanced",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙베리·검은자두 향의 레드 와인",
+    "price_source": "와인앤모어 · 와인앤모어 19,800~25,000 · https://dailyshot.co/m/item/16951",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W100",
+    "name": "로버트 몬다비 프라이빗 셀렉션 까베르네 소비뇽",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽 등"
+    ],
+    "country": "미국",
+    "region": "캘리포니아",
+    "vintage": null,
+    "price_krw": 35000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "블랙베리",
+      "검은자두",
+      "바닐라",
+      "다크초콜릿",
+      "담배잎"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙베리·검은자두 향의 레드 와인",
+    "price_source": "와인앤모어 · 와인앤모어 35,000~40,000 · https://dailyshot.co/m/item/10740",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W101",
+    "name": "펜폴즈 쿠능가 힐 쉬라즈 까베르네",
+    "type": "red",
+    "grape": [
+      "쉬라즈 77%",
+      "까베르네 소비뇽 23%"
+    ],
+    "country": "호주",
+    "region": "사우스 오스트레일리아",
+    "vintage": null,
+    "price_krw": 25800,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "검은자두",
+      "블랙베리",
+      "블랙커런트(카시스)",
+      "바닐라",
+      "흑후추"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "검은자두·블랙베리 향의 레드 와인",
+    "price_source": "CU · CU 25,800 (정가 32,780) · https://dailyshot.co/m/item/9569",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W102",
+    "name": "펜폴즈 쿠능가 힐 까베르네 소비뇽",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽"
+    ],
+    "country": "호주",
+    "region": "사우스 오스트레일리아",
+    "vintage": null,
+    "price_krw": 25800,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "블랙베리",
+      "민트",
+      "감초",
+      "헤이즐넛",
+      "다크초콜릿"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙베리·민트 향의 레드 와인",
+    "price_source": "CU · CU 25,800 (정가 32,780) · https://dailyshot.co/m/item/15061",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W103",
+    "name": "펜폴즈 빈 8 까베르네 쉬라즈",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽",
+      "쉬라즈"
+    ],
+    "country": "호주",
+    "region": "사우스 오스트레일리아",
+    "vintage": null,
+    "price_krw": 72000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "블루베리",
+      "검은자두",
+      "훈연",
+      "삼나무",
+      "감초"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블루베리·검은자두 향의 레드 와인",
+    "price_source": "와인샵 · 와인샵 72,000 · https://dailyshot.co/m/item/7075",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W104",
+    "name": "마르케스 데 리스칼 아리엔조 크리안자",
+    "type": "red",
+    "grape": [
+      "템프라니요 90%",
+      "그라시아노",
+      "마수엘로"
+    ],
+    "country": "스페인",
+    "region": "리오하",
+    "vintage": null,
+    "price_krw": 26000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "라즈베리",
+      "코코넛",
+      "바닐라",
+      "체리",
+      "검은자두"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "balanced"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "라즈베리·코코넛 향의 레드 와인",
+    "price_source": "와인샵 · 와인샵 26,000 · https://dailyshot.co/m/item/3834",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W105",
+    "name": "페데리코 파테르니나 리오하 리제르바",
+    "type": "red",
+    "grape": [
+      "템프라니요"
+    ],
+    "country": "스페인",
+    "region": "리오하",
+    "vintage": null,
+    "price_krw": 19800,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "바닐라",
+      "훈연",
+      "시나몬",
+      "담배잎",
+      "가죽"
+    ],
+    "style_tags": [
+      "oaky",
+      "complex",
+      "balanced",
+      "daily"
+    ],
+    "food_pairing": [
+      "pork",
+      "chicken",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "바닐라·훈연 향의 레드 와인",
+    "price_source": "와인앤모어 · 와인앤모어 19,800 · https://dailyshot.co/m/item/14108",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W106",
+    "name": "깜포 비에호 와인메이커스 아트",
+    "type": "red",
+    "grape": [
+      "템프라니요"
+    ],
+    "country": "스페인",
+    "region": "리오하",
+    "vintage": null,
+    "price_krw": 40000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "바닐라",
+      "담배잎",
+      "가죽",
+      "검은자두",
+      "체리"
+    ],
+    "style_tags": [
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "바닐라·담배잎 향의 레드 와인",
+    "price_source": "와인샵 · 와인샵 40,000 · https://dailyshot.co/m/item/13511",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W107",
+    "name": "발렌시소 리오하 리제르바",
+    "type": "red",
+    "grape": [
+      "템프라니요"
+    ],
+    "country": "스페인",
+    "region": "리오하",
+    "vintage": null,
+    "price_krw": 47500,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14.5,
+    "aroma": [
+      "블랙베리",
+      "담배잎",
+      "가죽",
+      "훈연",
+      "자두"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙베리·담배잎 향의 레드 와인",
+    "price_source": "와인샵 · 와인샵 47,500 · https://dailyshot.co/m/item/12507",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W108",
+    "name": "마츠 엘 비에호",
+    "type": "red",
+    "grape": [
+      "띤따 데 토로 (템프라니요)"
+    ],
+    "country": "스페인",
+    "region": "토로",
+    "vintage": null,
+    "price_krw": 61000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 15,
+    "aroma": [
+      "잼",
+      "다크초콜릿",
+      "검은자두",
+      "바닐라"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "잼·다크초콜릿 향의 레드 와인",
+    "price_source": "와인샵 · 와인샵 61,000~62,000 · https://dailyshot.co/m/item/5752",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W109",
+    "name": "까사 로호 마초맨",
+    "type": "red",
+    "grape": [
+      "모나스트렐",
+      "시라",
+      "쁘띠 베르도"
+    ],
+    "country": "스페인",
+    "region": "후미야",
+    "vintage": null,
+    "price_krw": 50000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "체리",
+      "말린허브",
+      "가죽",
+      "검은자두",
+      "바닐라"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "체리·말린허브 향의 레드 와인",
+    "price_source": "와인샵 · 와인샵 50,000 · https://dailyshot.co/m/item/3757",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W110",
+    "name": "로버트 몬다비 나파 밸리 까베르네 소비뇽",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽 86%",
+      "메를로 등"
+    ],
+    "country": "미국",
+    "region": "나파 밸리",
+    "vintage": null,
+    "price_krw": 120000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "체리",
+      "커피",
+      "삼나무",
+      "가죽",
+      "블랙베리"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "체리·커피 향의 레드 와인",
+    "price_source": "와인앤모어 · 와인앤모어 120,000 · https://dailyshot.co/m/item/4386",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W111",
+    "name": "샤또 몬텔레나 나파 밸리 까베르네 소비뇽",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽",
+      "메를로"
+    ],
+    "country": "미국",
+    "region": "나파 밸리",
+    "vintage": null,
+    "price_krw": 189000,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14,
+    "aroma": [
+      "체리",
+      "잼",
+      "건포도",
+      "커피",
+      "흑후추"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "체리·잼 향의 레드 와인",
+    "price_source": "와인앤모어 · 와인앤모어 189,000 · https://dailyshot.co/m/item/11919",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W112",
+    "name": "데블스 캔디 레드 블렌드",
+    "type": "red",
+    "grape": [
+      "까베르네 소비뇽",
+      "진판델",
+      "쁘띠 시라"
+    ],
+    "country": "미국",
+    "region": "나파 밸리",
+    "vintage": null,
+    "price_krw": 49900,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 15.5,
+    "aroma": [
+      "블루베리",
+      "라즈베리",
+      "블랙베리",
+      "다크초콜릿",
+      "바닐라"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블루베리·라즈베리 향의 레드 와인",
+    "price_source": "와인앤모어 · 와인앤모어 49,900 · https://dailyshot.co/m/item/7921",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W113",
+    "name": "루이 자도 부르고뉴 피노 누아",
+    "type": "red",
+    "grape": [
+      "피노 누아"
+    ],
+    "country": "프랑스",
+    "region": "부르고뉴",
+    "vintage": null,
+    "price_krw": 44900,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "체리",
+      "딸기",
+      "라즈베리",
+      "버섯",
+      "미네랄"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cooked_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "체리·딸기 향의 레드 와인",
+    "price_source": "와인샵 · 와인샵 44,900 (정가 55,000) · https://dailyshot.co/m/item/3680",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W114",
+    "name": "샤토 지스쿠르 마고 2022",
+    "type": "red",
+    "grape": [
+      "Cabernet Sauvignon",
+      "Merlot",
+      "Petit Verdot",
+      "Cabernet Franc"
+    ],
+    "country": "프랑스",
+    "region": "보르도",
+    "vintage": 2022,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "카시스",
+      "자두",
+      "라일락",
+      "블랙티"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "indulge"
+    ],
+    "summary": "카시스·자두 향의 레드 와인",
+    "price_source": "Wine Spectator Top 100 (2025) (S01) · 웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W115",
+    "name": "오베르 샤르도네 소노마 코스트 UV-SL 빈야드 2023",
+    "type": "white",
+    "grape": [
+      "Chardonnay"
+    ],
+    "country": "미국",
+    "region": "캘리포니아 소노마 카운티",
+    "vintage": 2023,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 15,
+    "aroma": [
+      "크렘 브륄레",
+      "오렌지 커드",
+      "복숭아 잼",
+      "꿀",
+      "넛맥",
+      "토피"
+    ],
+    "style_tags": [
+      "smooth",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cooked_seafood",
+      "cream_based"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "크렘 브륄레·오렌지 커드 향의 화이트 와인",
+    "price_source": "Wine Spectator Top 100 (2025) (S01) · 웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W116",
+    "name": "릿지 리튼 스프링스 드라이 크릭 밸리 2023",
+    "type": "red",
+    "grape": [
+      "Zinfandel",
+      "Petite Sirah",
+      "Carignan",
+      "Mourvedre"
+    ],
+    "country": "미국",
+    "region": "캘리포니아 소노마 카운티",
+    "vintage": 2023,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.4,
+    "aroma": [
+      "블랙베리",
+      "아니스",
+      "흑후추",
+      "동양 향신료"
+    ],
+    "style_tags": [
+      "fruity"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork",
+      "tomato_based",
+      "spicy"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블랙베리·아니스 향의 레드 와인",
+    "price_source": "Wine Spectator Top 100 (2025) (S01) · 웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W117",
+    "name": "윌리엄스 셀리엄 피노 누아 러시안 리버 밸리 이스트사이드 로드 네이버스 2023",
+    "type": "red",
+    "grape": [
+      "Pinot Noir"
+    ],
+    "country": "미국",
+    "region": "캘리포니아 소노마 카운티",
+    "vintage": 2023,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 13.9,
+    "aroma": [
+      "보이즌베리",
+      "로건베리",
+      "브라이어",
+      "사과나무",
+      "히비스커스",
+      "제비꽃"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cooked_seafood",
+      "cream_based"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "보이즌베리·로건베리 향의 레드 와인",
+    "price_source": "Wine Spectator Top 100 (2025) (S01) · 웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W118",
+    "name": "샤토 보세주르 베코 생테밀리옹 2022",
+    "type": "red",
+    "grape": [
+      "Merlot",
+      "Cabernet Franc",
+      "Cabernet Sauvignon"
+    ],
+    "country": "프랑스",
+    "region": "보르도",
+    "vintage": 2022,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "제비꽃",
+      "아이리스",
+      "로즈힙",
+      "라즈베리",
+      "레드커런트",
+      "백악질"
+    ],
+    "style_tags": [
+      "aromatic"
+    ],
+    "food_pairing": [
+      "chicken",
+      "tomato_based",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "quiet"
+    ],
+    "summary": "제비꽃·아이리스 향의 레드 와인",
+    "price_source": "Wine Spectator Top 100 (2025) (S01) · 웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W119",
+    "name": "Origem Merlot",
+    "type": "red",
+    "grape": [
+      "Merlot"
+    ],
+    "country": "브라질",
+    "region": "Vale dos Vinhedos",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "블랙체리",
+      "검은자두",
+      "라즈베리",
+      "코코아",
+      "바닐라"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "beef",
+      "tomato_based"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙체리·검은자두 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W120",
+    "name": "Reserva Chardonnay",
+    "type": "white",
+    "grape": [
+      "Chardonnay"
+    ],
+    "country": "브라질",
+    "region": "Serra Gaúcha",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "노란사과",
+      "레몬",
+      "파인애플",
+      "버터",
+      "바닐라"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "oaky",
+      "balanced"
+    ],
+    "food_pairing": [
+      "chicken",
+      "raw_seafood",
+      "cooked_seafood",
+      "cream_based",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "노란사과·레몬 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W121",
+    "name": "Dona Antonia Porto Reserva Tawny",
+    "type": "red",
+    "grape": [
+      "Touriga Nacional",
+      "Touriga Franca",
+      "Tinta Barroca",
+      "Tinta Amarela"
+    ],
+    "country": "포르투갈",
+    "region": "Porto",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 20,
+    "aroma": [
+      "블랙베리",
+      "블루베리",
+      "제비꽃",
+      "검은자두",
+      "흑후추"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "cheese_charcuterie",
+      "light_snack",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "celebrate"
+    ],
+    "summary": "블랙베리·블루베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W122",
+    "name": "Fine Ruby Port",
+    "type": "red",
+    "grape": [
+      "Tinta Amarela",
+      "Tinta Barroca",
+      "Touriga Franca",
+      "Tinta Roriz",
+      "Tinto Cão"
+    ],
+    "country": "포르투갈",
+    "region": "Porto",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 19.5,
+    "aroma": [
+      "체리",
+      "말린체리",
+      "무화과",
+      "가죽",
+      "담배잎"
+    ],
+    "style_tags": [
+      "fruity",
+      "complex"
+    ],
+    "food_pairing": [
+      "cheese_charcuterie",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "체리·말린체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W123",
+    "name": "Maré Alta",
+    "type": "white",
+    "grape": [
+      "Loureiro",
+      "Alvarinho",
+      "Arinto"
+    ],
+    "country": "포르투갈",
+    "region": "Vinho Verde",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 10,
+    "aroma": [
+      "레몬제스트",
+      "자몽",
+      "천도복숭아",
+      "백도",
+      "짠기·해풍"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "vegetable",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "레몬제스트·자몽 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W124",
+    "name": "Terras de Felgueiras Espumante de Vinho Verde Seco Branco",
+    "type": "sparkling",
+    "grape": [
+      "Loureiro",
+      "Arinto",
+      "Trajadura",
+      "Azal Branco"
+    ],
+    "country": "포르투갈",
+    "region": "Vinho Verde",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": null,
+    "tannin": null,
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 11.5,
+    "aroma": [],
+    "style_tags": [],
+    "food_pairing": [
+      "cooked_seafood",
+      "cheese_charcuterie",
+      "light_snack"
+    ],
+    "occasion_tags": [],
+    "summary": "스파클링 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W125",
+    "name": "Pátria Alentejo Selection Reserva",
+    "type": "red",
+    "grape": [
+      "Alicante Bouschet",
+      "Aragonez",
+      "Trincadeira"
+    ],
+    "country": "포르투갈",
+    "region": "Alentejo",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "체리",
+      "말린체리",
+      "무화과",
+      "가죽",
+      "담배잎"
+    ],
+    "style_tags": [
+      "fruity",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "체리·말린체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W126",
+    "name": "Além do Rio Branco",
+    "type": "white",
+    "grape": [
+      "Malvasia",
+      "Seara Nova",
+      "Arinto",
+      "Fernão Pires"
+    ],
+    "country": "포르투갈",
+    "region": "Lisboa",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": null,
+    "tannin": null,
+    "body": "medium",
+    "acidity": "high",
+    "abv": 9.5,
+    "aroma": [],
+    "style_tags": [
+      "fresh"
+    ],
+    "food_pairing": [
+      "cooked_seafood"
+    ],
+    "occasion_tags": [],
+    "summary": "화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W127",
+    "name": "Calda Bordaleza Tinto",
+    "type": "red",
+    "grape": [
+      "Cabernet Sauvignon",
+      "Merlot",
+      "Petit Verdot"
+    ],
+    "country": "포르투갈",
+    "region": "Bairrada",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "블랙체리",
+      "피망",
+      "삼나무",
+      "흑연"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "블랙커런트(카시스)·블랙체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W128",
+    "name": "Regional Tinto",
+    "type": "red",
+    "grape": [
+      "Aragonez",
+      "Syrah/Shiraz"
+    ],
+    "country": "포르투갈",
+    "region": "Lisboa",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "체리",
+      "말린체리",
+      "무화과",
+      "가죽",
+      "담배잎"
+    ],
+    "style_tags": [
+      "fruity",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "체리·말린체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W129",
+    "name": "Lacrau Colheita Field Blend",
+    "type": "red",
+    "grape": [
+      "Touriga Franca",
+      "Touriga Nacional",
+      "Tinta Roriz",
+      "Tinta Barroca"
+    ],
+    "country": "포르투갈",
+    "region": "Douro",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "블랙베리",
+      "블루베리",
+      "제비꽃",
+      "검은자두",
+      "흑후추"
+    ],
+    "style_tags": [
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙베리·블루베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W130",
+    "name": "Maria Izabel Rosé",
+    "type": "rose",
+    "grape": [
+      "Tinta Roriz",
+      "Tinta Francisca",
+      "Touriga Nacional"
+    ],
+    "country": "포르투갈",
+    "region": "Douro",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "체리",
+      "말린체리",
+      "무화과",
+      "가죽",
+      "담배잎"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "tomato_based",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "quiet"
+    ],
+    "summary": "체리·말린체리 향의 로제 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W131",
+    "name": "Terras de Basto Tinto",
+    "type": "red",
+    "grape": [
+      "Azal Tinto",
+      "Vinhão",
+      "Padeiro"
+    ],
+    "country": "포르투갈",
+    "region": "Vinho Verde",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": null,
+    "tannin": null,
+    "body": "full",
+    "acidity": "medium",
+    "abv": 10.5,
+    "aroma": [],
+    "style_tags": [],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [],
+    "summary": "레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W132",
+    "name": "Primata Touriga Nacional",
+    "type": "red",
+    "grape": [
+      "Tinta Amarela",
+      "Touriga Franca",
+      "Tinta Roriz",
+      "Tinto Cão",
+      "Touriga Nacional"
+    ],
+    "country": "포르투갈",
+    "region": "Douro",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 11.2,
+    "aroma": [
+      "체리",
+      "말린체리",
+      "무화과",
+      "가죽",
+      "담배잎"
+    ],
+    "style_tags": [
+      "fruity",
+      "complex"
+    ],
+    "food_pairing": [
+      "chicken",
+      "vegetable",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "체리·말린체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W133",
+    "name": "Porto Colheita",
+    "type": "red",
+    "grape": [
+      "Touriga Nacional",
+      "Touriga Franca",
+      "Tinta Roriz"
+    ],
+    "country": "포르투갈",
+    "region": "Porto",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 20,
+    "aroma": [
+      "블랙베리",
+      "블루베리",
+      "제비꽃",
+      "검은자두",
+      "흑후추"
+    ],
+    "style_tags": [
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "cheese_charcuterie",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블랙베리·블루베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W134",
+    "name": "White Reserve Porto",
+    "type": "white",
+    "grape": [
+      "Rabigato",
+      "Viosinho",
+      "Malvasia Fina",
+      "Côdega de Larinho"
+    ],
+    "country": "포르투갈",
+    "region": "Douro",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": null,
+    "tannin": null,
+    "body": "full",
+    "acidity": "medium",
+    "abv": 19.5,
+    "aroma": [],
+    "style_tags": [],
+    "food_pairing": [
+      "cheese_charcuterie",
+      "dessert",
+      "none"
+    ],
+    "occasion_tags": [],
+    "summary": "화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W135",
+    "name": "Black Label Nik Weis Saar Riesling",
+    "type": "white",
+    "grape": [
+      "Riesling"
+    ],
+    "country": "독일",
+    "region": "Mosel",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "medium_sweet",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 11.5,
+    "aroma": [
+      "라임",
+      "청사과",
+      "백도",
+      "살구",
+      "재스민"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "pork",
+      "chicken",
+      "cooked_seafood",
+      "spicy",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "라임·청사과 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W136",
+    "name": "Felix Lemberger Trocken",
+    "type": "red",
+    "grape": [
+      "Lemberger"
+    ],
+    "country": "독일",
+    "region": "Württemberg",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": null,
+    "tannin": null,
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [],
+    "style_tags": [
+      "fresh"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [],
+    "summary": "레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W137",
+    "name": "Merlot Reserve Trocken",
+    "type": "red",
+    "grape": [
+      "Merlot"
+    ],
+    "country": "독일",
+    "region": "Württemberg",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "블랙체리",
+      "검은자두",
+      "라즈베리",
+      "코코아",
+      "바닐라"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "balanced"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙체리·검은자두 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W138",
+    "name": "Sauternes (Premier Grand Cru Classé)",
+    "type": "white",
+    "grape": [
+      "Sémillon",
+      "Sauvignon Blanc"
+    ],
+    "country": "프랑스",
+    "region": "Sauternes",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "레몬",
+      "청사과",
+      "밀랍",
+      "라놀린",
+      "꿀"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "cheese_charcuterie",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "레몬·청사과 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W139",
+    "name": "Vieille Vigne Gevrey-Chambertin",
+    "type": "red",
+    "grape": [
+      "Pinot Noir"
+    ],
+    "country": "프랑스",
+    "region": "Gevrey-Chambertin",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "히비스커스",
+      "버섯"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "balanced"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "casual"
+    ],
+    "summary": "레드체리·라즈베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W140",
+    "name": "Pommard Premier Cru 'Grand Clos des Épenots'",
+    "type": "red",
+    "grape": [
+      "Pinot Noir"
+    ],
+    "country": "프랑스",
+    "region": "Pommard",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "히비스커스",
+      "버섯"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "balanced"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "casual"
+    ],
+    "summary": "레드체리·라즈베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W141",
+    "name": "Coteaux d'Aix-en-Provence Rosé",
+    "type": "rose",
+    "grape": [
+      "Syrah/Shiraz",
+      "Cinsault",
+      "Grenache"
+    ],
+    "country": "프랑스",
+    "region": "Provence",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "블랙베리",
+      "블루베리",
+      "흑후추",
+      "검은자두",
+      "훈연"
+    ],
+    "style_tags": [
+      "fruity",
+      "complex"
+    ],
+    "food_pairing": [
+      "chicken",
+      "raw_seafood",
+      "cooked_seafood",
+      "tomato_based",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "casual"
+    ],
+    "summary": "블랙베리·블루베리 향의 로제 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W142",
+    "name": "Sancerre Les Baronnes Rosé",
+    "type": "rose",
+    "grape": [
+      "Pinot Noir"
+    ],
+    "country": "프랑스",
+    "region": "Sancerre",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "히비스커스",
+      "버섯"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "balanced"
+    ],
+    "food_pairing": [
+      "vegetable",
+      "light_snack",
+      "none"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "casual"
+    ],
+    "summary": "레드체리·라즈베리 향의 로제 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W143",
+    "name": "Pessac-Léognan",
+    "type": "red",
+    "grape": [
+      "Merlot",
+      "Cabernet Sauvignon",
+      "Petit Verdot"
+    ],
+    "country": "프랑스",
+    "region": "Pessac-Léognan",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "블랙체리",
+      "검은자두",
+      "라즈베리",
+      "코코아",
+      "바닐라"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "quiet"
+    ],
+    "summary": "블랙체리·검은자두 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W144",
+    "name": "Château Chemin Royal Moulis-en-Médoc",
+    "type": "red",
+    "grape": [
+      "Merlot",
+      "Cabernet Sauvignon"
+    ],
+    "country": "프랑스",
+    "region": "Moulis-en-Médoc",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "high",
+    "abv": 13.8,
+    "aroma": [
+      "블랙체리",
+      "검은자두",
+      "라즈베리",
+      "코코아",
+      "바닐라"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "quiet"
+    ],
+    "summary": "블랙체리·검은자두 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W145",
+    "name": "Santenay Rouge",
+    "type": "red",
+    "grape": [
+      "Pinot Noir"
+    ],
+    "country": "프랑스",
+    "region": "Santenay",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "히비스커스",
+      "버섯"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "레드체리·라즈베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W146",
+    "name": "Fleurie La Madone",
+    "type": "red",
+    "grape": [
+      "Gamay Noir"
+    ],
+    "country": "프랑스",
+    "region": "Fleurie",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "제비꽃",
+      "바나나"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "레드체리·라즈베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W147",
+    "name": "Nuits-St-Georges Les Plateaux",
+    "type": "red",
+    "grape": [
+      "Pinot Noir"
+    ],
+    "country": "프랑스",
+    "region": "Nuits-Saint-Georges",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "히비스커스",
+      "버섯"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "romantic"
+    ],
+    "summary": "레드체리·라즈베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W148",
+    "name": "Cinsault-Grenache Rosé",
+    "type": "rose",
+    "grape": [
+      "Grenache",
+      "Cinsault"
+    ],
+    "country": "프랑스",
+    "region": "Vin de France",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12,
+    "aroma": [
+      "딸기",
+      "라즈베리",
+      "자두",
+      "말린허브",
+      "백후추"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "chicken",
+      "vegetable",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "casual"
+    ],
+    "summary": "딸기·라즈베리 향의 로제 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W149",
+    "name": "Les Dessous des Dentelles",
+    "type": "red",
+    "grape": [
+      "Grenache",
+      "Mourvedre",
+      "Syrah/Shiraz"
+    ],
+    "country": "프랑스",
+    "region": "Gigondas",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.3,
+    "aroma": [
+      "딸기",
+      "라즈베리",
+      "자두",
+      "말린허브",
+      "백후추"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "딸기·라즈베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W150",
+    "name": "Les Fuées Chambolle-Musigny 1er Cru",
+    "type": "red",
+    "grape": [
+      "Pinot Noir"
+    ],
+    "country": "프랑스",
+    "region": "Chambolle-Musigny",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "히비스커스",
+      "버섯"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "quiet"
+    ],
+    "summary": "레드체리·라즈베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W151",
+    "name": "Lou Mansengou",
+    "type": "white",
+    "grape": [
+      "Petit Manseng"
+    ],
+    "country": "프랑스",
+    "region": "Jurançon",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": null,
+    "tannin": null,
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12,
+    "aroma": [],
+    "style_tags": [
+      "fresh"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cooked_seafood",
+      "vegetable",
+      "cheese_charcuterie",
+      "dessert"
+    ],
+    "occasion_tags": [],
+    "summary": "화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W152",
+    "name": "Cabardès Rosé",
+    "type": "rose",
+    "grape": [
+      "Cabernet Franc",
+      "Grenache",
+      "Cinsault",
+      "Syrah/Shiraz"
+    ],
+    "country": "프랑스",
+    "region": "Cabardès",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "라즈베리",
+      "레드커런트",
+      "피망",
+      "제비꽃",
+      "흑연"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "chicken",
+      "vegetable",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "celebrate"
+    ],
+    "summary": "라즈베리·레드커런트 향의 로제 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W154",
+    "name": "Chablis 1er Cru 'Montmains'",
+    "type": "white",
+    "grape": [
+      "Chardonnay"
+    ],
+    "country": "프랑스",
+    "region": "Chablis 1er Cru 'Montmains'",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "노란사과",
+      "레몬",
+      "파인애플",
+      "버터",
+      "바닐라"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "pork",
+      "cooked_seafood",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "노란사과·레몬 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W155",
+    "name": "Bandol Cuvée Spéciale La Louffe",
+    "type": "red",
+    "grape": [
+      "Mourvedre",
+      "Grenache",
+      "Cinsault"
+    ],
+    "country": "프랑스",
+    "region": "Bandol",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "블랙베리",
+      "검은자두",
+      "흑후추",
+      "야생고기",
+      "가죽"
+    ],
+    "style_tags": [
+      "fruity",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "블랙베리·검은자두 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W156",
+    "name": "Meursault 1er Cru 'La Pièce Sous Le Bois'",
+    "type": "white",
+    "grape": [
+      "Chardonnay"
+    ],
+    "country": "프랑스",
+    "region": "Meursault 1er Cru 'La pièce sous le Bois'",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "노란사과",
+      "레몬",
+      "파인애플",
+      "버터",
+      "바닐라"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cooked_seafood",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "casual"
+    ],
+    "summary": "노란사과·레몬 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W157",
+    "name": "Rosato",
+    "type": "rose",
+    "grape": [
+      "Barbera",
+      "Dolcetto"
+    ],
+    "country": "이탈리아",
+    "region": "Piemonte",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 12,
+    "aroma": [
+      "사워체리",
+      "자두",
+      "블랙베리",
+      "말린허브",
+      "감초"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cooked_seafood",
+      "tomato_based",
+      "vegetable",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "casual",
+      "romantic"
+    ],
+    "summary": "사워체리·자두 향의 로제 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W158",
+    "name": "Ricarico Prestige Cuvée",
+    "type": "red",
+    "grape": [
+      "Primitivo",
+      "Negroamaro"
+    ],
+    "country": "이탈리아",
+    "region": "Puglia",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "잼",
+      "블랙베리",
+      "라즈베리",
+      "무화과",
+      "시나몬"
+    ],
+    "style_tags": [
+      "fruity",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "잼·블랙베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W159",
+    "name": "오퍼스 원",
+    "type": "red",
+    "grape": [
+      "Cabernet Sauvignon",
+      "Merlot",
+      "Cabernet Franc",
+      "Petit Verdot",
+      "Malbec"
+    ],
+    "country": "미국",
+    "region": "캘리포니아 나파 밸리",
+    "vintage": 2021,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "블랙체리",
+      "피망",
+      "삼나무",
+      "흑연"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블랙커런트(카시스)·블랙체리 향의 레드 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W160",
+    "name": "펜폴즈 그랜지",
+    "type": "red",
+    "grape": [
+      "Syrah",
+      "Cabernet Sauvignon"
+    ],
+    "country": "호주",
+    "region": "사우스 오스트레일리아",
+    "vintage": 2019,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "블랙베리",
+      "블루베리",
+      "흑후추",
+      "검은자두",
+      "훈연"
+    ],
+    "style_tags": [
+      "fruity",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블랙베리·블루베리 향의 레드 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W161",
+    "name": "테누타 산 귀도 사시카이아",
+    "type": "red",
+    "grape": [
+      "Cabernet Sauvignon",
+      "Cabernet Franc"
+    ],
+    "country": "이탈리아",
+    "region": "토스카나",
+    "vintage": 2021,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "블랙체리",
+      "피망",
+      "삼나무",
+      "흑연"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블랙커런트(카시스)·블랙체리 향의 레드 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W162",
+    "name": "안티노리 티냐넬로",
+    "type": "red",
+    "grape": [
+      "Sangiovese",
+      "Cabernet Sauvignon",
+      "Cabernet Franc"
+    ],
+    "country": "이탈리아",
+    "region": "토스카나",
+    "vintage": 2021,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 14,
+    "aroma": [
+      "사워체리",
+      "자두",
+      "토마토잎",
+      "말린허브",
+      "가죽"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "tomato_based",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "사워체리·자두 향의 레드 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W163",
+    "name": "가야 바르바레스코",
+    "type": "red",
+    "grape": [
+      "Nebbiolo"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테",
+    "vintage": 2020,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14,
+    "aroma": [
+      "장미",
+      "레드체리",
+      "타르",
+      "말린체리",
+      "가죽"
+    ],
+    "style_tags": [
+      "fresh",
+      "aromatic",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "cream_based"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "장미·레드체리 향의 레드 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W164",
+    "name": "베가 시실리아 우니코",
+    "type": "red",
+    "grape": [
+      "Tempranillo",
+      "Cabernet Sauvignon"
+    ],
+    "country": "스페인",
+    "region": "카스티야 이 레온",
+    "vintage": 2014,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "체리",
+      "말린체리",
+      "무화과",
+      "가죽",
+      "담배잎"
+    ],
+    "style_tags": [
+      "fruity",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "체리·말린체리 향의 레드 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W165",
+    "name": "마르케스 데 리스칼 레세르바",
+    "type": "red",
+    "grape": [
+      "Tempranillo"
+    ],
+    "country": "스페인",
+    "region": "리오하",
+    "vintage": 2019,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "체리",
+      "말린체리",
+      "무화과",
+      "가죽",
+      "담배잎"
+    ],
+    "style_tags": [
+      "fruity",
+      "complex",
+      "daily"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "체리·말린체리 향의 레드 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W166",
+    "name": "카테나 말벡",
+    "type": "red",
+    "grape": [
+      "Malbec"
+    ],
+    "country": "아르헨티나",
+    "region": "멘도사",
+    "vintage": 2021,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "블랙플럼",
+      "블랙베리",
+      "블랙체리",
+      "제비꽃",
+      "코코아"
+    ],
+    "style_tags": [
+      "fruity",
+      "aromatic",
+      "oaky"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙플럼·블랙베리 향의 레드 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W167",
+    "name": "알마비바",
+    "type": "red",
+    "grape": [
+      "Cabernet Sauvignon",
+      "Carmenere",
+      "Cabernet Franc",
+      "Petit Verdot"
+    ],
+    "country": "칠레",
+    "region": "마이포 밸리",
+    "vintage": 2021,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 15,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "블랙체리",
+      "피망",
+      "삼나무",
+      "흑연"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "complex",
+      "premium"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블랙커런트(카시스)·블랙체리 향의 레드 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W168",
+    "name": "카농콥 피노타주",
+    "type": "red",
+    "grape": [
+      "Pinotage"
+    ],
+    "country": "남아공",
+    "region": "스텔렌보스",
+    "vintage": 2020,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "블랙베리",
+      "검은자두",
+      "훈연",
+      "커피",
+      "담배잎"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "pork",
+      "spicy"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "블랙베리·검은자두 향의 레드 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W169",
+    "name": "DRC 로마네 콩티 그랑 크뤼",
+    "type": "red",
+    "grape": [
+      "Pinot Noir"
+    ],
+    "country": "프랑스",
+    "region": "부르고뉴",
+    "vintage": 2019,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "히비스커스",
+      "버섯"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic",
+      "premium"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cooked_seafood",
+      "cream_based"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "레드체리·라즈베리 향의 레드 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W170",
+    "name": "루이 자도 보졸레 빌라주",
+    "type": "red",
+    "grape": [
+      "Gamay"
+    ],
+    "country": "프랑스",
+    "region": "보졸레",
+    "vintage": 2022,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "제비꽃",
+      "바나나"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cooked_seafood",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "레드체리·라즈베리 향의 레드 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W171",
+    "name": "샤토 생 미셸 콜롬비아 밸리 리슬링",
+    "type": "white",
+    "grape": [
+      "Riesling"
+    ],
+    "country": "미국",
+    "region": "워싱턴",
+    "vintage": 2023,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "medium_sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 12,
+    "aroma": [
+      "라임",
+      "청사과",
+      "백도",
+      "살구",
+      "재스민"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "pork",
+      "cooked_seafood",
+      "spicy"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "라임·청사과 향의 화이트 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W172",
+    "name": "산타 마르게리타 피노 그리지오",
+    "type": "white",
+    "grape": [
+      "Pinot Grigio"
+    ],
+    "country": "이탈리아",
+    "region": "트렌티노 알토 아디제",
+    "vintage": 2023,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 12.5,
+    "aroma": [
+      "레몬",
+      "청사과",
+      "배",
+      "백도",
+      "아몬드"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "daily"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "레몬·청사과 향의 화이트 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W173",
+    "name": "트림바크 게뷔르츠트라미너",
+    "type": "white",
+    "grape": [
+      "Gewurztraminer"
+    ],
+    "country": "프랑스",
+    "region": "알자스",
+    "vintage": 2020,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "low",
+    "abv": 14,
+    "aroma": [
+      "리치",
+      "장미",
+      "자몽",
+      "생강",
+      "파인애플"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "spicy",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "comfort"
+    ],
+    "summary": "리치·장미 향의 화이트 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W174",
+    "name": "샤토 디켐",
+    "type": "white",
+    "grape": [
+      "Semillon",
+      "Sauvignon Blanc"
+    ],
+    "country": "프랑스",
+    "region": "보르도",
+    "vintage": 2019,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 14.4,
+    "aroma": [
+      "레몬",
+      "청사과",
+      "밀랍",
+      "라놀린",
+      "꿀"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "balanced",
+      "premium"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "cream_based"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "레몬·청사과 향의 화이트 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W175",
+    "name": "미켈레 키아를로 니볼레 모스카토 다스티",
+    "type": "sparkling",
+    "grape": [
+      "Muscat"
+    ],
+    "country": "이탈리아",
+    "region": "피에몬테",
+    "vintage": 2023,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "low",
+    "abv": 5,
+    "aroma": [
+      "오렌지꽃",
+      "백도",
+      "귤",
+      "배",
+      "인동초꽃"
+    ],
+    "style_tags": [
+      "smooth",
+      "aromatic",
+      "daily"
+    ],
+    "food_pairing": [
+      "spicy",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "오렌지꽃·백도 향의 스파클링 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W176",
+    "name": "돔 페리뇽",
+    "type": "sparkling",
+    "grape": [
+      "Chardonnay",
+      "Pinot Noir"
+    ],
+    "country": "프랑스",
+    "region": "샹파뉴",
+    "vintage": 2015,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 12.5,
+    "aroma": [
+      "노란사과",
+      "레몬",
+      "파인애플",
+      "버터",
+      "바닐라"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "oaky",
+      "premium"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cooked_seafood",
+      "cream_based"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "노란사과·레몬 향의 스파클링 와인",
+    "price_source": "웹 검색 교차확인 (2026-12-18) (S20)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W177",
+    "name": "Nicolon Barbera d'Alba",
+    "type": "red",
+    "grape": [
+      "Barbera"
+    ],
+    "country": "이탈리아",
+    "region": "Barbera d'Alba",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 14.5,
+    "aroma": [
+      "사워체리",
+      "자두",
+      "블랙베리",
+      "말린허브",
+      "감초"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "quiet"
+    ],
+    "summary": "사워체리·자두 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W178",
+    "name": "Langhe Nebbiolo",
+    "type": "red",
+    "grape": [
+      "Nebbiolo"
+    ],
+    "country": "이탈리아",
+    "region": "Langhe",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14,
+    "aroma": [
+      "장미",
+      "레드체리",
+      "타르",
+      "말린체리",
+      "가죽"
+    ],
+    "style_tags": [
+      "fresh",
+      "aromatic",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "장미·레드체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W179",
+    "name": "Al Poggio Chardonnay di Toscana",
+    "type": "white",
+    "grape": [
+      "Chardonnay"
+    ],
+    "country": "이탈리아",
+    "region": "Toscana",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "노란사과",
+      "레몬",
+      "파인애플",
+      "버터",
+      "바닐라"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "vegetable",
+      "cheese_charcuterie",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "노란사과·레몬 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W180",
+    "name": "Gabbiano Pinot Grigio",
+    "type": "white",
+    "grape": [
+      "Pinot Grigio",
+      "Chardonnay"
+    ],
+    "country": "이탈리아",
+    "region": "Delle Venezie",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 12,
+    "aroma": [
+      "레몬",
+      "청사과",
+      "배",
+      "백도",
+      "아몬드"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "balanced"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "vegetable",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "레몬·청사과 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W181",
+    "name": "Zinfandel",
+    "type": "red",
+    "grape": [
+      "Zinfandel"
+    ],
+    "country": "이탈리아",
+    "region": "Puglia",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "잼",
+      "블랙베리",
+      "라즈베리",
+      "무화과",
+      "시나몬"
+    ],
+    "style_tags": [
+      "fruity",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "잼·블랙베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W182",
+    "name": "La Primavera in Rosa Rosé Italia",
+    "type": "rose",
+    "grape": [
+      "Negroamaro",
+      "Merlot",
+      "Refosco"
+    ],
+    "country": "이탈리아",
+    "region": "Vino d'Italia",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "블랙체리",
+      "검은자두",
+      "라즈베리",
+      "코코아",
+      "바닐라"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "balanced"
+    ],
+    "food_pairing": [
+      "beef",
+      "raw_seafood",
+      "cooked_seafood",
+      "vegetable",
+      "none"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "celebrate"
+    ],
+    "summary": "블랙체리·검은자두 향의 로제 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W183",
+    "name": "Müller Thurgau Alto Adige",
+    "type": "white",
+    "grape": [
+      "Müller-Thurgau"
+    ],
+    "country": "이탈리아",
+    "region": "Südtirol-Alto Adige",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": null,
+    "tannin": null,
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [],
+    "style_tags": [],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "cream_based",
+      "vegetable",
+      "light_snack"
+    ],
+    "occasion_tags": [],
+    "summary": "화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W184",
+    "name": "Riserva Prêt-A-Porter",
+    "type": "red",
+    "grape": [
+      "Corvina",
+      "Corvinone",
+      "Rondinella",
+      "Molinara"
+    ],
+    "country": "이탈리아",
+    "region": "Amarone della Valpolicella",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 15.5,
+    "aroma": [
+      "사워체리",
+      "레드체리",
+      "크랜베리",
+      "쌉쌀한아몬드",
+      "시나몬"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "사워체리·레드체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W185",
+    "name": "Brachetto d'Acqui",
+    "type": "sparkling",
+    "grape": [
+      "Brachetto"
+    ],
+    "country": "이탈리아",
+    "region": "Brachetto d'Acqui",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": null,
+    "tannin": null,
+    "body": "medium",
+    "acidity": "high",
+    "abv": 6,
+    "aroma": [],
+    "style_tags": [
+      "fresh"
+    ],
+    "food_pairing": [
+      "cream_based",
+      "light_snack",
+      "dessert"
+    ],
+    "occasion_tags": [],
+    "summary": "스파클링 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W186",
+    "name": "Torgaio Toscana",
+    "type": "red",
+    "grape": [
+      "Sangiovese",
+      "Merlot",
+      "Alicante Bouschet",
+      "Petit Verdot"
+    ],
+    "country": "이탈리아",
+    "region": "Toscana",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "사워체리",
+      "자두",
+      "토마토잎",
+      "말린허브",
+      "가죽"
+    ],
+    "style_tags": [
+      "fruity"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "사워체리·자두 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W187",
+    "name": "Dulcis Moscato d'Asti",
+    "type": "sparkling",
+    "grape": [
+      "Muscat/Moscato"
+    ],
+    "country": "이탈리아",
+    "region": "Moscato d'Asti",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 5.5,
+    "aroma": [
+      "오렌지꽃",
+      "백도",
+      "귤",
+      "배",
+      "인동초꽃"
+    ],
+    "style_tags": [
+      "smooth",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "light_snack",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "celebrate"
+    ],
+    "summary": "오렌지꽃·백도 향의 스파클링 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W188",
+    "name": "Narin Barbaresco",
+    "type": "red",
+    "grape": [
+      "Nebbiolo"
+    ],
+    "country": "이탈리아",
+    "region": "Barbaresco",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14.5,
+    "aroma": [
+      "장미",
+      "레드체리",
+      "타르",
+      "말린체리",
+      "가죽"
+    ],
+    "style_tags": [
+      "fresh",
+      "aromatic",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "장미·레드체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W189",
+    "name": "Solatio Moscato d'Asti",
+    "type": "white",
+    "grape": [
+      "Muscat/Moscato"
+    ],
+    "country": "이탈리아",
+    "region": "Asti",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "medium",
+    "abv": 5,
+    "aroma": [
+      "오렌지꽃",
+      "백도",
+      "귤",
+      "배",
+      "인동초꽃"
+    ],
+    "style_tags": [
+      "smooth",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "cheese_charcuterie",
+      "light_snack",
+      "dessert"
+    ],
+    "occasion_tags": [
+      "comfort",
+      "casual"
+    ],
+    "summary": "오렌지꽃·백도 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W190",
+    "name": "Barbera d'Alba",
+    "type": "red",
+    "grape": [
+      "Barbera"
+    ],
+    "country": "이탈리아",
+    "region": "Barbera d'Alba",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 15,
+    "aroma": [
+      "사워체리",
+      "자두",
+      "블랙베리",
+      "말린허브",
+      "감초"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "balanced"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "romantic"
+    ],
+    "summary": "사워체리·자두 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W191",
+    "name": "Belcaro Vin Santo del Chianti Classico",
+    "type": "white",
+    "grape": [
+      "Trebbiano",
+      "Malvasia"
+    ],
+    "country": "이탈리아",
+    "region": "Vin Santo del Chianti Classico",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": null,
+    "tannin": null,
+    "body": "medium",
+    "acidity": "high",
+    "abv": 15.5,
+    "aroma": [],
+    "style_tags": [
+      "fresh"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork",
+      "spicy"
+    ],
+    "occasion_tags": [],
+    "summary": "화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W192",
+    "name": "Bardolino Classico",
+    "type": "red",
+    "grape": [
+      "Corvina",
+      "Rondinella",
+      "Molinara"
+    ],
+    "country": "이탈리아",
+    "region": "Bardolino Classico",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 12.5,
+    "aroma": [
+      "사워체리",
+      "레드체리",
+      "크랜베리",
+      "쌉쌀한아몬드",
+      "시나몬"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "complex"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "사워체리·레드체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W193",
+    "name": "Langhe Chardonnay",
+    "type": "white",
+    "grape": [
+      "Chardonnay"
+    ],
+    "country": "이탈리아",
+    "region": "Langhe",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "노란사과",
+      "레몬",
+      "파인애플",
+      "버터",
+      "바닐라"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "oaky",
+      "balanced"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "tomato_based",
+      "cheese_charcuterie",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "노란사과·레몬 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W194",
+    "name": "Barolo Riserva",
+    "type": "red",
+    "grape": [
+      "Nebbiolo"
+    ],
+    "country": "이탈리아",
+    "region": "Barolo",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14.5,
+    "aroma": [
+      "장미",
+      "레드체리",
+      "타르",
+      "말린체리",
+      "가죽"
+    ],
+    "style_tags": [
+      "fresh",
+      "aromatic",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "장미·레드체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W195",
+    "name": "Barolo",
+    "type": "red",
+    "grape": [
+      "Nebbiolo"
+    ],
+    "country": "이탈리아",
+    "region": "Barolo",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14,
+    "aroma": [
+      "장미",
+      "레드체리",
+      "타르",
+      "말린체리",
+      "가죽"
+    ],
+    "style_tags": [
+      "fresh",
+      "aromatic",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "장미·레드체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W196",
+    "name": "Cerequio Barolo",
+    "type": "red",
+    "grape": [
+      "Nebbiolo"
+    ],
+    "country": "이탈리아",
+    "region": "Barolo",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14,
+    "aroma": [
+      "장미",
+      "레드체리",
+      "타르",
+      "말린체리",
+      "가죽"
+    ],
+    "style_tags": [
+      "fresh",
+      "aromatic",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "장미·레드체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W197",
+    "name": "Fiano del Salento",
+    "type": "white",
+    "grape": [
+      "Fiano"
+    ],
+    "country": "이탈리아",
+    "region": "Salento",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": null,
+    "tannin": null,
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [],
+    "style_tags": [
+      "fresh"
+    ],
+    "food_pairing": [
+      "raw_seafood",
+      "cooked_seafood",
+      "vegetable",
+      "light_snack"
+    ],
+    "occasion_tags": [],
+    "summary": "화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W198",
+    "name": "Manzoni Moscato Spumante",
+    "type": "sparkling",
+    "grape": [
+      "Raboso Piave",
+      "Muscat of Hamburg"
+    ],
+    "country": "이탈리아",
+    "region": "Veneto",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": null,
+    "tannin": null,
+    "body": "light",
+    "acidity": "high",
+    "abv": 11.5,
+    "aroma": [],
+    "style_tags": [
+      "fresh"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "light_snack",
+      "dessert"
+    ],
+    "occasion_tags": [],
+    "summary": "스파클링 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W199",
+    "name": "Fior di Vigna Dolce Rosso",
+    "type": "red",
+    "grape": [
+      "Brachetto"
+    ],
+    "country": "이탈리아",
+    "region": "Langhe",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": null,
+    "tannin": null,
+    "body": "full",
+    "acidity": "low",
+    "abv": 4,
+    "aroma": [],
+    "style_tags": [],
+    "food_pairing": [
+      "dessert",
+      "chocolate"
+    ],
+    "occasion_tags": [],
+    "summary": "레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W200",
+    "name": "Rare Cream Sherry Superior (Solera Reserva)",
+    "type": "white",
+    "grape": [
+      "Palomino",
+      "Pedro Ximenez"
+    ],
+    "country": "스페인",
+    "region": "Cream Sherry",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": null,
+    "tannin": null,
+    "body": "full",
+    "acidity": "high",
+    "abv": 20,
+    "aroma": [],
+    "style_tags": [
+      "fresh"
+    ],
+    "food_pairing": [
+      "cheese_charcuterie",
+      "light_snack",
+      "dessert"
+    ],
+    "occasion_tags": [],
+    "summary": "화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W201",
+    "name": "Fino Eléctrico 3 Fases",
+    "type": "white",
+    "grape": [
+      "Pedro Ximenez"
+    ],
+    "country": "스페인",
+    "region": "Montilla-Moriles",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": null,
+    "tannin": null,
+    "body": "full",
+    "acidity": "medium",
+    "abv": 15,
+    "aroma": [],
+    "style_tags": [],
+    "food_pairing": [
+      "cooked_seafood",
+      "cheese_charcuterie",
+      "dessert"
+    ],
+    "occasion_tags": [],
+    "summary": "화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W202",
+    "name": "La Tinaja de Aranzazu",
+    "type": "white",
+    "grape": [
+      "Albariño"
+    ],
+    "country": "스페인",
+    "region": "Rías Baixas",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13,
+    "aroma": [
+      "레몬제스트",
+      "자몽",
+      "천도복숭아",
+      "백도",
+      "짠기·해풍"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "balanced"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "vegetable",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "레몬제스트·자몽 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W203",
+    "name": "Coyam",
+    "type": "red",
+    "grape": [
+      "Syrah/Shiraz",
+      "Petit Verdot",
+      "Carmenère",
+      "Garnacha",
+      "Cabernet Sauvignon",
+      "Carignan/Cariñena",
+      "Malbec",
+      "Tempranillo",
+      "Mourvedre"
+    ],
+    "country": "칠레",
+    "region": "Colchagua Valley",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14,
+    "aroma": [
+      "블랙베리",
+      "블루베리",
+      "흑후추",
+      "검은자두",
+      "훈연"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "블랙베리·블루베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W204",
+    "name": "Las Mulas Reserva Sauvignon Blanc",
+    "type": "white",
+    "grape": [
+      "Sauvignon Blanc"
+    ],
+    "country": "칠레",
+    "region": "Central Valley (CL)",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "자몽",
+      "구스베리",
+      "패션프루트",
+      "라임",
+      "풀"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "vegetable",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "자몽·구스베리 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W205",
+    "name": "El Espiritu de Cachapoal Brut",
+    "type": "sparkling",
+    "grape": [
+      "Chardonnay"
+    ],
+    "country": "칠레",
+    "region": "Cachapoal Valley",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "노란사과",
+      "레몬",
+      "파인애플",
+      "버터",
+      "바닐라"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky"
+    ],
+    "food_pairing": [
+      "chicken",
+      "raw_seafood",
+      "cooked_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "노란사과·레몬 향의 스파클링 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W206",
+    "name": "Cabernet Franc",
+    "type": "red",
+    "grape": [
+      "Cabernet Franc"
+    ],
+    "country": "칠레",
+    "region": "Maule Valley",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 14.3,
+    "aroma": [
+      "라즈베리",
+      "레드커런트",
+      "피망",
+      "제비꽃",
+      "흑연"
+    ],
+    "style_tags": [
+      "fruity",
+      "aromatic",
+      "balanced"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork",
+      "spicy",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "라즈베리·레드커런트 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W207",
+    "name": "Reserva Cabernet Franc",
+    "type": "red",
+    "grape": [
+      "Cabernet Franc"
+    ],
+    "country": "우루과이",
+    "region": "Maldonado",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 14,
+    "aroma": [
+      "라즈베리",
+      "레드커런트",
+      "피망",
+      "제비꽃",
+      "흑연"
+    ],
+    "style_tags": [
+      "fruity",
+      "aromatic",
+      "balanced"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork",
+      "chicken",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "라즈베리·레드커런트 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W208",
+    "name": "Los Cardos Malbec",
+    "type": "red",
+    "grape": [
+      "Malbec"
+    ],
+    "country": "아르헨티나",
+    "region": "Mendoza",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14.5,
+    "aroma": [
+      "블랙플럼",
+      "블랙베리",
+      "블랙체리",
+      "제비꽃",
+      "코코아"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic",
+      "oaky"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken",
+      "fried"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "quiet"
+    ],
+    "summary": "블랙플럼·블랙베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W209",
+    "name": "Gran Malbec",
+    "type": "red",
+    "grape": [
+      "Malbec"
+    ],
+    "country": "아르헨티나",
+    "region": "Lujan de Cuyo",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 15,
+    "aroma": [
+      "블랙플럼",
+      "블랙베리",
+      "블랙체리",
+      "제비꽃",
+      "코코아"
+    ],
+    "style_tags": [
+      "fruity",
+      "aromatic",
+      "oaky"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블랙플럼·블랙베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W210",
+    "name": "Extra Brut Cuvée Spéciale Baron B",
+    "type": "sparkling",
+    "grape": [
+      "Chardonnay",
+      "Pinot Noir"
+    ],
+    "country": "아르헨티나",
+    "region": "Mendoza",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 12.5,
+    "aroma": [
+      "노란사과",
+      "레몬",
+      "파인애플",
+      "버터",
+      "바닐라"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "oaky",
+      "balanced"
+    ],
+    "food_pairing": [
+      "pork",
+      "chicken",
+      "cooked_seafood",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "노란사과·레몬 향의 스파클링 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W211",
+    "name": "Unwooded Chardonnay",
+    "type": "white",
+    "grape": [
+      "Chardonnay"
+    ],
+    "country": "남아공",
+    "region": "Western Cape",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.3,
+    "aroma": [
+      "노란사과",
+      "레몬",
+      "파인애플",
+      "버터",
+      "바닐라"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "oaky",
+      "balanced"
+    ],
+    "food_pairing": [
+      "pork",
+      "chicken",
+      "vegetable",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "노란사과·레몬 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W212",
+    "name": "Cabernet Sauvignon-Shiraz",
+    "type": "red",
+    "grape": [
+      "Cabernet Sauvignon",
+      "Syrah/Shiraz"
+    ],
+    "country": "호주",
+    "region": "South Australia",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "블랙체리",
+      "피망",
+      "삼나무",
+      "흑연"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "블랙커런트(카시스)·블랙체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W213",
+    "name": "The Visionary Cabernet Sauvignon",
+    "type": "red",
+    "grape": [
+      "Cabernet Sauvignon"
+    ],
+    "country": "호주",
+    "region": "Clare Valley",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.5,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "블랙체리",
+      "피망",
+      "삼나무",
+      "흑연"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "블랙커런트(카시스)·블랙체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W214",
+    "name": "Rocky Gully Cabernets",
+    "type": "red",
+    "grape": [
+      "Cabernet Sauvignon",
+      "Cabernet Franc",
+      "Merlot"
+    ],
+    "country": "호주",
+    "region": "Frankland River",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14.5,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "블랙체리",
+      "피망",
+      "삼나무",
+      "흑연"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "블랙커런트(카시스)·블랙체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W215",
+    "name": "Haven Pinot Noir",
+    "type": "red",
+    "grape": [
+      "Pinot Noir"
+    ],
+    "country": "호주",
+    "region": "Mornington Peninsula",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "히비스커스",
+      "버섯"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "balanced"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "casual"
+    ],
+    "summary": "레드체리·라즈베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W216",
+    "name": "King Estate Pinot Noir",
+    "type": "red",
+    "grape": [
+      "Pinot Noir"
+    ],
+    "country": "미국",
+    "region": "Willamette Valley",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13.5,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "히비스커스",
+      "버섯"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "romantic"
+    ],
+    "summary": "레드체리·라즈베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W217",
+    "name": "Estate Pinot Noir",
+    "type": "red",
+    "grape": [
+      "Pinot Noir"
+    ],
+    "country": "미국",
+    "region": "Willamette Valley",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 13.5,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "히비스커스",
+      "버섯"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "balanced"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "casual"
+    ],
+    "summary": "레드체리·라즈베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W218",
+    "name": "Maggio Family Vineyards Old Vine Zinfandel",
+    "type": "red",
+    "grape": [
+      "Zinfandel"
+    ],
+    "country": "미국",
+    "region": "Lodi",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 13.6,
+    "aroma": [
+      "잼",
+      "블랙베리",
+      "라즈베리",
+      "무화과",
+      "시나몬"
+    ],
+    "style_tags": [
+      "fruity",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "잼·블랙베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W219",
+    "name": "Big Smooth Old Vine Zinfandel",
+    "type": "red",
+    "grape": [
+      "Zinfandel",
+      "Petite Sirah",
+      "Mourvedre",
+      "Merlot"
+    ],
+    "country": "미국",
+    "region": "Napa Valley",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 15.5,
+    "aroma": [
+      "잼",
+      "블랙베리",
+      "라즈베리",
+      "무화과",
+      "시나몬"
+    ],
+    "style_tags": [
+      "fruity",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "잼·블랙베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W220",
+    "name": "Dry Creek Valley Zinfandel",
+    "type": "red",
+    "grape": [
+      "Zinfandel"
+    ],
+    "country": "미국",
+    "region": "Dry Creek Valley",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "off_dry",
+    "tannin": "medium",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.2,
+    "aroma": [
+      "잼",
+      "블랙베리",
+      "라즈베리",
+      "무화과",
+      "시나몬"
+    ],
+    "style_tags": [
+      "fruity",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "잼·블랙베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W221",
+    "name": "Lauréne Pinot Noir",
+    "type": "red",
+    "grape": [
+      "Pinot Noir"
+    ],
+    "country": "미국",
+    "region": "Dundee Hills",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 14,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "히비스커스",
+      "버섯"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "romantic"
+    ],
+    "summary": "레드체리·라즈베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W222",
+    "name": "Coyote Canyon Reserve Syrah",
+    "type": "red",
+    "grape": [
+      "Syrah/Shiraz"
+    ],
+    "country": "미국",
+    "region": "Horse Heaven Hills",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 15.5,
+    "aroma": [
+      "블랙베리",
+      "블루베리",
+      "흑후추",
+      "검은자두",
+      "훈연"
+    ],
+    "style_tags": [
+      "fruity",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "블랙베리·블루베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W223",
+    "name": "Rosé of Pinot Noir",
+    "type": "rose",
+    "grape": [
+      "Pinot Noir"
+    ],
+    "country": "미국",
+    "region": "Willamette Valley",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13.4,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "히비스커스",
+      "버섯"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cooked_seafood",
+      "vegetable",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "casual"
+    ],
+    "summary": "레드체리·라즈베리 향의 로제 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W224",
+    "name": "Van Ruiten Pinot Noir",
+    "type": "red",
+    "grape": [
+      "Pinot Noir"
+    ],
+    "country": "미국",
+    "region": "Lodi",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 14.1,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "히비스커스",
+      "버섯"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "balanced"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "casual"
+    ],
+    "summary": "레드체리·라즈베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W225",
+    "name": "Cabernet Sauvignon",
+    "type": "red",
+    "grape": [
+      "Cabernet Sauvignon"
+    ],
+    "country": "미국",
+    "region": "Mount Veeder",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.7,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "블랙체리",
+      "피망",
+      "삼나무",
+      "흑연"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블랙커런트(카시스)·블랙체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W226",
+    "name": "Barrel Select Fumé Blanc",
+    "type": "white",
+    "grape": [
+      "Sauvignon Blanc"
+    ],
+    "country": "미국",
+    "region": "New Mexico",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12,
+    "aroma": [
+      "자몽",
+      "구스베리",
+      "패션프루트",
+      "라임",
+      "풀"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "vegetable",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "자몽·구스베리 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W227",
+    "name": "Pedroni Vineyard Cabernet Franc",
+    "type": "red",
+    "grape": [
+      "Cabernet Franc"
+    ],
+    "country": "미국",
+    "region": "Sonoma County",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "medium",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 14.6,
+    "aroma": [
+      "라즈베리",
+      "레드커런트",
+      "피망",
+      "제비꽃",
+      "흑연"
+    ],
+    "style_tags": [
+      "fruity",
+      "aromatic",
+      "balanced"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "celebrate"
+    ],
+    "summary": "라즈베리·레드커런트 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W228",
+    "name": "Premiere Napa Valley Cabernet Sauvignon",
+    "type": "red",
+    "grape": [
+      "Cabernet Sauvignon",
+      "Malbec",
+      "Petit Verdot"
+    ],
+    "country": "미국",
+    "region": "Mount Veeder",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "high",
+    "abv": 14.8,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "블랙체리",
+      "피망",
+      "삼나무",
+      "흑연"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "indulge",
+      "quiet"
+    ],
+    "summary": "블랙커런트(카시스)·블랙체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W229",
+    "name": "Private Reserve Riesling",
+    "type": "white",
+    "grape": [
+      "Riesling"
+    ],
+    "country": "캐나다",
+    "region": "Niagara Peninsula",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "medium_sweet",
+    "tannin": "low",
+    "body": "light",
+    "acidity": "high",
+    "abv": 11,
+    "aroma": [
+      "라임",
+      "청사과",
+      "백도",
+      "살구",
+      "재스민"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "beef",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "refresh",
+      "celebrate"
+    ],
+    "summary": "라임·청사과 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W230",
+    "name": "Matua Pinot Noir",
+    "type": "red",
+    "grape": [
+      "Pinot Noir"
+    ],
+    "country": "뉴질랜드",
+    "region": "Marlborough",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "medium",
+    "abv": 12.5,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "히비스커스",
+      "버섯"
+    ],
+    "style_tags": [
+      "smooth",
+      "fruity",
+      "aromatic",
+      "balanced"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "casual"
+    ],
+    "summary": "레드체리·라즈베리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W231",
+    "name": "Zweigelt",
+    "type": "red",
+    "grape": [
+      "Zweigelt"
+    ],
+    "country": "오스트리아",
+    "region": "Niederösterreich",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": null,
+    "tannin": null,
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [],
+    "style_tags": [
+      "fresh"
+    ],
+    "food_pairing": [
+      "beef",
+      "pork"
+    ],
+    "occasion_tags": [],
+    "summary": "레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W232",
+    "name": "Cuvée Alexander Rose de Pinot Extra Brut",
+    "type": "sparkling",
+    "grape": [
+      "Pinot Noir",
+      "Cabernet Sauvignon"
+    ],
+    "country": "러시아",
+    "region": "Taman Peninsula (Таманский полуостров)",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "레드체리",
+      "라즈베리",
+      "크랜베리",
+      "히비스커스",
+      "버섯"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "romantic",
+      "celebrate"
+    ],
+    "summary": "레드체리·라즈베리 향의 스파클링 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W233",
+    "name": "Kormilitsa Red",
+    "type": "red",
+    "grape": [
+      "Cabernet Sauvignon",
+      "Limnio"
+    ],
+    "country": "그리스",
+    "region": "Chalkidiki",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "high",
+    "body": "full",
+    "acidity": "medium",
+    "abv": 14.1,
+    "aroma": [
+      "블랙커런트(카시스)",
+      "블랙체리",
+      "피망",
+      "삼나무",
+      "흑연"
+    ],
+    "style_tags": [
+      "fruity",
+      "oaky",
+      "complex"
+    ],
+    "food_pairing": [
+      "beef",
+      "chicken",
+      "spicy"
+    ],
+    "occasion_tags": [
+      "quiet",
+      "indulge"
+    ],
+    "summary": "블랙커런트(카시스)·블랙체리 향의 레드 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W234",
+    "name": "Select Rosé Brut",
+    "type": "sparkling",
+    "grape": [
+      "Pinot Blanc",
+      "Bianca",
+      "Muscat/Moscato",
+      "Saperavi",
+      "Müller-Thurgau"
+    ],
+    "country": "러시아",
+    "region": "Taman Peninsula (Таманский полуостров)",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 12.5,
+    "aroma": [
+      "노란사과",
+      "배",
+      "아몬드",
+      "레몬",
+      "흰꽃"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity",
+      "aromatic"
+    ],
+    "food_pairing": [
+      "cooked_seafood",
+      "light_snack"
+    ],
+    "occasion_tags": [
+      "celebrate"
+    ],
+    "summary": "노란사과·배 향의 스파클링 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W235",
+    "name": "Kallisto",
+    "type": "white",
+    "grape": [
+      "Assyrtiko",
+      "Robola"
+    ],
+    "country": "그리스",
+    "region": "Ilia",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "full",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "레몬",
+      "라임",
+      "짠기·해풍",
+      "젖은돌",
+      "부싯돌"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "chicken",
+      "cooked_seafood",
+      "cheese_charcuterie"
+    ],
+    "occasion_tags": [
+      "celebrate",
+      "refresh"
+    ],
+    "summary": "레몬·라임 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
+    "price_checked_at": null,
+    "sample": false
+  },
+  {
+    "id": "W236",
+    "name": "The Falcon Pinot Gris",
+    "type": "white",
+    "grape": [
+      "Pinot Gris"
+    ],
+    "country": "뉴질랜드",
+    "region": "Marlborough",
+    "vintage": null,
+    "price_krw": null,
+    "volume_ml": null,
+    "sweetness": "dry",
+    "tannin": "low",
+    "body": "medium",
+    "acidity": "high",
+    "abv": 13,
+    "aroma": [
+      "레몬",
+      "청사과",
+      "배",
+      "백도",
+      "아몬드"
+    ],
+    "style_tags": [
+      "fresh",
+      "fruity"
+    ],
+    "food_pairing": [
+      "pork",
+      "spicy",
+      "vegetable"
+    ],
+    "occasion_tags": [
+      "casual",
+      "celebrate"
+    ],
+    "summary": "레몬·청사과 향의 화이트 와인",
+    "price_source": "X-Wines 데이터셋 (GitHub) (S02)",
     "price_checked_at": null,
     "sample": false
   }

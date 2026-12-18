@@ -4,17 +4,19 @@ import { WineGlass } from '../design'
 
 type Props = {
   onSelect: (mode: Mode) => void
+  /** 와인 도감 (prd.md 3.2) */
+  onBrowse: () => void
 }
 
 /** ① 홈 — 스플래시 카피 + [와인 추천] · [와인 찾기] 버튼 */
 const PRESS_MS = 160 // 버튼이 눌린 모습이 보이도록 잠깐 기다렸다가 넘어간다
 
-function Home({ onSelect }: Props) {
-  const [pressed, setPressed] = useState<Mode | null>(null)
-  const press = (mode: Mode) => {
+function Home({ onSelect, onBrowse }: Props) {
+  const [pressed, setPressed] = useState<Mode | 'dogam' | null>(null)
+  const press = (mode: Mode | 'dogam') => {
     if (pressed) return
     setPressed(mode)
-    window.setTimeout(() => onSelect(mode), PRESS_MS)
+    window.setTimeout(() => (mode === 'dogam' ? onBrowse() : onSelect(mode)), PRESS_MS)
   }
   return (
     <main className="home">
@@ -48,6 +50,13 @@ function Home({ onSelect }: Props) {
         >
           <span className="action__title">와인 찾기</span>
           <span className="action__desc">진열장을 찍고 어떤 와인이 있는지 보기</span>
+        </button>
+        <button
+          type="button"
+          className={pressed === 'dogam' ? 'action action--tertiary is-pressed' : 'action action--tertiary'}
+          onClick={() => press('dogam')}
+        >
+          <span className="action__title">와인 도감 둘러보기</span>
         </button>
       </nav>
     </main>

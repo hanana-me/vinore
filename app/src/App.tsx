@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { VinoreRecognitionFailure } from './design'
 import { track } from './events.ts'
 import Capture from './pages/Capture.tsx'
+import Dogam from './pages/Dogam.tsx'
 import Find from './pages/Find.tsx'
 import Home from './pages/Home.tsx'
 import Questions from './pages/Questions.tsx'
@@ -15,6 +16,7 @@ export type Mode = 'find' | 'recommend'
 
 type Screen =
   | { name: 'home' }
+  | { name: 'dogam' }
   | { name: 'capture'; mode: Mode }
   | { name: 'scanning'; token: number }
   | { name: 'failed'; mode: Mode }
@@ -169,8 +171,15 @@ function App() {
           onAdjust={(key) => nav.push({ name: 'questions', scan: screen.scan, answers: screen.answers, startKey: key })}
         />
       )
+    case 'dogam':
+      return <Dogam onBack={() => nav.back()} />
     default:
-      return <Home onSelect={(mode) => nav.push({ name: 'capture', mode })} />
+      return (
+        <Home
+          onSelect={(mode) => nav.push({ name: 'capture', mode })}
+          onBrowse={() => nav.push({ name: 'dogam' })}
+        />
+      )
   }
 }
 
