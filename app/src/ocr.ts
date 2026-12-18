@@ -17,7 +17,8 @@ export type OcrResult = {
 
 async function loadPhoto(photo: File) {
   const bitmap = await createImageBitmap(photo, { imageOrientation: 'from-image' })
-  const scale = Math.min(1, MAX_SIDE / Math.max(bitmap.width, bitmap.height))
+  // 작은 사진은 키워서 읽는다 (글자가 작으면 인식기가 거의 못 읽는다) — 최대 2배
+  const scale = Math.min(2, MAX_SIDE / Math.max(bitmap.width, bitmap.height))
   const width = Math.round(bitmap.width * scale)
   const height = Math.round(bitmap.height * scale)
   const canvas = document.createElement('canvas')
@@ -26,8 +27,16 @@ async function loadPhoto(photo: File) {
   const ctx = canvas.getContext('2d')
   if (!ctx) throw new Error('canvas unavailable')
   ctx.drawImage(bitmap, 0, 0, width, height)
+  // 키운 사진이면 원래 크기 사본도 둔다 (키우면 오히려 놓치는 글자가 있다)
+  let original: HTMLCanvasElement | null = null
+  if (scale > 1.2) {
+    original = document.createElement('canvas')
+    original.width = bitmap.width
+    original.height = bitmap.height
+    original.getContext('2d')?.drawImage(bitmap, 0, 0)
+  }
   bitmap.close()
-  return { canvas, width, height }
+  return { canvas, width, height, original, scale }
 }
 
 /** 흑백 + 대비를 높인 사본 (라벨 글자를 조금 더 잘 읽는다) */
@@ -51,16 +60,24 @@ export async function readPhotosText(photos: File[]): Promise<OcrResult[]> {
     await digits.setParameters({ tessedit_pageseg_mode: PSM.SINGLE_BLOCK })
     const results: OcrResult[] = []
     for (const photo of photos) {
-      const { canvas, width, height } = await loadPhoto(photo)
+      const { canvas, width, height, original, scale } = await loadPhoto(photo)
       const input = contrastCopy(canvas)
       // 여러 번 읽어 합친다: '흩어진 글자' 모드는 병 라벨을, '한 덩어리' 모드는 줄글과 가격표 숫자를 더 잘 읽는다
       await worker.setParameters({ tessedit_pageseg_mode: PSM.SPARSE_TEXT })
-      const sparse = wordsOf((await worker.recognize(input, {}, { blocks: true })).data)
+      let sparse = wordsOf((await worker.recognize(input, {}, { blocks: true })).data)
       await worker.setParameters({ tessedit_pageseg_mode: PSM.SINGLE_BLOCK })
       const block = wordsOf((await worker.recognize(input, {}, { blocks: true })).data)
       const prices = wordsOf((await digits.recognize(canvas, {}, { blocks: true })).data).filter((w) =>
         /\d[\d,.]{3,}/.test(w.text),
       )
+      if (original) {
+        await worker.setParameters({ tessedit_pageseg_mode: PSM.SPARSE_TEXT })
+        const small = wordsOf((await worker.recognize(contrastCopy(original), {}, { blocks: true })).data).map((w) => ({
+          ...w,
+          bbox: { x0: w.bbox.x0 * scale, y0: w.bbox.y0 * scale, x1: w.bbox.x1 * scale, y1: w.bbox.y1 * scale },
+        }))
+        sparse = mergeWords(sparse, small) // 같은 자리면 더 확실하게 읽은 쪽
+      }
       // 가격표 숫자는 그 자리에 겹친 다른 글자(예: 따로 읽힌 '원')보다 앞선다
       const text = mergeWords(sparse, block).filter((w) => !prices.some((p) => overlap(p.bbox, w.bbox) > 0.5))
       results.push({ words: [...text, ...prices], image: { width, height }, canvas })

@@ -41,6 +41,14 @@ const STOP = new Set([
   '와인', '레드', '화이트', '로제',
 ])
 
+/** 종류를 나타내는 낱말 — 점수에는 안 쓰지만, 이름에 있는데 안 읽혔으면 감점 (예: Moscato vs Moscato Rosé) */
+const TYPE_WORDS = new Set(['rose', 'blanc', 'rouge', 'brut', 'rosso', 'bianco', 'tinto', 'sweet', 'dry', '로제', '브뤼'])
+/** 종류 낱말이 안 읽혔을 때 감점 (드문 이름 단어 하나쯤) */
+const TYPE_MISSING = 3
+
+/** 근거 글자 길이가 이보다 짧으면 추정하지 않는다 (RIO·PET 같은 세 글자 잡음 방지). 한글은 한 글자를 2.5로 센다 */
+export const MIN_EVIDENCE = 5
+
 const LATIN_ACCENT = /[\u00c0-\u024f]/g
 
 export function cleanToken(raw: string) {
@@ -51,10 +59,12 @@ export function cleanToken(raw: string) {
   return t.replace(/[^a-z\uac00-\ud7a3]/g, '')
 }
 
+function rawTokens(text: string) {
+  return text.split(/[\s·,./()'’&\-_|]+/).map(cleanToken)
+}
+
 function tokensOf(text: string) {
-  return text
-    .split(/[\s·,./()'’&\-_|]+/)
-    .map(cleanToken)
+  return rawTokens(text)
     .filter((t) => (/[\uac00-\ud7a3]/.test(t) ? t.length >= 2 : t.length >= 3) && !STOP.has(t))
 }
 
@@ -62,7 +72,7 @@ function tokensOf(text: string) {
 
 type Index = {
   /** tokens: 이름·품종·지역 단어 / nameTokens: 이름 단어 (안 보인 이름 단어만 감점) */
-  wines: { id: string; tokens: string[]; nameTokens: Set<string> }[]
+  wines: { id: string; tokens: string[]; nameTokens: Set<string>; typeWords: string[] }[]
   idf: Map<string, number>
   vocab: string[]
 }
@@ -75,6 +85,7 @@ function buildIndex(catalog: readonly GuessWine[]): Index {
   const wines = catalog.map((w) => ({
     id: w.id,
     nameTokens: new Set([...tokensOf(w.name_en ?? ''), ...tokensOf(w.name)]),
+    typeWords: [...new Set([...rawTokens(w.name_en ?? ''), ...rawTokens(w.name)].filter((t) => TYPE_WORDS.has(t)))],
     tokens: [
       ...new Set([
         ...tokensOf(w.name_en ?? ''),
@@ -119,7 +130,12 @@ export function tokenFit(t: string, v: string) {
   // 앞부분만 읽힘 (TALB → talbot) / 붙은 글자 (montesalpha 처럼 길게 읽힘)
   if (t.length >= minPrefix && v.startsWith(t)) return 0.6 + 0.35 * (t.length / v.length)
   if (v.length >= 5 && t.startsWith(v)) return 0.85
-  if (hangul) return 0
+  // 한글은 띄어쓰기 없이 이어 읽히기도 한다 (타카소비뇽블랑 ⊃ 타카)
+  if (hangul && v.length >= 2 && t.length > v.length && t.includes(v)) return 0.85
+  if (hangul) {
+    // 한글은 세 글자 이상에서 한 글자 틀림까지 (소비능 → 소비뇽)
+    return t.length >= 3 && v.length >= 3 && editDistance(t, v, 1) <= 1 ? 0.75 : 0
+  }
   // 한두 글자 틀림
   const max = v.length >= 8 ? 2 : v.length >= 4 ? 1 : 0
   if (max === 0) return 0
@@ -150,29 +166,47 @@ export function guessWine(fragments: string[], catalog: readonly GuessWine[]) {
   const latin = toks.some((t) => /[a-z]/.test(t))
   const hangul = toks.some((t) => /[\uac00-\ud7a3]/.test(t))
   const sameScript = (v: string) => (/[a-z]/.test(v) ? latin : hangul)
+  const seenRaw = new Set(fragments.flatMap(rawTokens))
+  const evidenceLength = (ev: string[]) =>
+    ev.reduce((n, t) => n + (/[\uac00-\ud7a3]/.test(t) ? t.length * 2.5 : t.length), 0)
 
-  const scored: { id: string; score: number; rank: number; evidence: string[] }[] = []
+  // 와인 정보 표의 어떤 단어와도 닮지 않은 '진짜 낱말' (표에 없는 와인의 이름일 가능성)
+  const matchedFrags = new Set([...fitByWord.values()].map((h) => h.from))
+  const unexplained = toks.filter((t) => /^[a-z]{5,}$/.test(t) && /[aeiou]/.test(t) && !matchedFrags.has(t))
+
+  const scored: { id: string; score: number; rank: number; evidence: string[]; strong: boolean }[] = []
   for (const w of wines) {
     let score = 0
     let missing = 0
     const evidence: string[] = []
+    let strong = false
     const used = new Set<string>()
     for (const v of w.tokens) {
       const hit = fitByWord.get(v)
-      if (!hit || used.has(hit.from)) {
+      // 이어 읽힌 긴 한글 조각은 여러 단어의 근거가 될 수 있다
+      const shareable = hit != null && /^[\uac00-\ud7a3]{4,}$/.test(hit.from)
+      if (!hit || (used.has(hit.from) && !shareable)) {
         // 읽힌 글자와 같은 문자(영문/한글)인데 안 보인 단어 → 조금 감점 (예: Shiraz vs Shiraz Reserve)
         if (w.nameTokens.has(v) && sameScript(v)) missing += idf.get(v) ?? 0
         continue
       }
       used.add(hit.from) // 한 조각은 한 단어의 근거로만
+      if (hit.fit >= 0.85) strong = true
       score += hit.fit * (idf.get(v) ?? 0)
-      evidence.push(hit.from)
+      if (!evidence.includes(hit.from)) evidence.push(hit.from)
     }
-    if (score > 0) scored.push({ id: w.id, score, rank: score - 0.3 * missing, evidence })
+    for (const t of w.typeWords) if (!seenRaw.has(t) && sameScript(t)) missing += TYPE_MISSING
+    if (score > 0 && evidenceLength(evidence) >= MIN_EVIDENCE) {
+      scored.push({ id: w.id, score, rank: score - 0.3 * missing, evidence, strong })
+    }
   }
   scored.sort((a, b) => b.rank - a.rank)
   const best = scored[0]
   if (!best || best.score < GUESS_MIN) return null
+  // 근거에 확실한 일치(같은 단어·긴 앞부분)가 하나는 있어야 한다 (PASEO → Passo, TORRE·토레 → Torresella 방지)
+  if (!best.strong) return null
+  // 같은 라벨에 표와 무관한 낱말이 근거만큼 많으면, 표에 없는 와인일 가능성이 크다 (LA TORRE DE ARINZANO → Torresella)
+  if (unexplained.length >= best.evidence.length) return null
   const second = scored[1]?.rank ?? 0
   // 1위가 확실하면 그 와인, 아니면 비슷한 후보(같은 생산자 등)가 몇 병 안 될 때만 1위를 대표로 쓴다
   const close = scored.filter((c) => c.score >= GUESS_MIN && best.rank - c.rank < GUESS_MARGIN)
@@ -191,7 +225,7 @@ export function guessWine(fragments: string[], catalog: readonly GuessWine[]) {
 
 type Group = { words: OcrWord[]; x0: number; y0: number; x1: number; y1: number }
 
-function groupWords(words: OcrWord[]): Group[] {
+export function groupWords(words: OcrWord[]): Group[] {
   const n = words.length
   const parent = Array.from({ length: n }, (_, i) => i)
   const find = (i: number): number => (parent[i] === i ? i : (parent[i] = find(parent[i])))
@@ -246,40 +280,57 @@ export function guessShelf(
   const prices = usable
     .map((w) => ({ w, value: parsePrice(w.text) }))
     .filter((p): p is { w: OcrWord; value: number } => p.value != null)
-  const textWords = usable.filter((w) => parsePrice(w.text) == null)
+  // 글자 잡음(|, /, 한 글자 기호)은 묶음을 사슬처럼 이어 붙이므로 뺀다: 글자 2개 이상, 대부분이 글자인 단어만
+  const textWords = usable.filter((w) => parsePrice(w.text) == null && isWordLike(w.text))
 
-  let groups = groupWords(textWords)
+  const groups = groupWords(textWords)
   const found = new Map<string, GuessBottle & { group: Group }>()
 
-  const tryGroup = (g: Group) => {
-    const guess = guessWine(
+  const guessOf = (g: Group) =>
+    guessWine(
       g.words.map((w) => w.text),
       catalog,
     )
-    if (!guess) return false
+  const keep = (g: Group, guess: NonNullable<ReturnType<typeof guessWine>>) => {
     const prev = found.get(guess.id)
     if (!prev || guess.score > prev.score) {
       found.set(guess.id, { wineId: guess.id, evidence: guess.evidence, others: guess.others, score: guess.score, price: null, box: toBox(g, image), group: g })
     }
-    return true
   }
+  const mergeGroups = (a: Group, b: Group): Group => ({
+    words: [...a.words, ...b.words],
+    x0: Math.min(a.x0, b.x0),
+    y0: Math.min(a.y0, b.y0),
+    x1: Math.max(a.x1, b.x1),
+    y1: Math.max(a.y1, b.y1),
+  })
 
-  // 1) 라벨 묶음마다 추정 2) 못 찾은 묶음은 바로 아래·위 묶음과 합쳐 다시 시도
-  const missed = groups.filter((g) => !tryGroup(g))
-  groups = missed
+  // 1) 라벨 묶음마다 추정
+  const results = new Map(groups.map((g) => [g, guessOf(g)]))
+  for (const [g, guess] of results) if (guess) keep(g, guess)
+
+  // 2) 못 찾았거나 후보가 여럿인 묶음은 바로 위·아래 묶음과 합쳐 다시 본다
+  //    (라벨의 품종 글자가 이름과 떨어져 있는 경우: SHIRAZ … [yellow tail])
   for (const g of groups) {
+    const own = results.get(g)
+    if (own && own.others.length === 0) continue
+    const lineH = Math.max(...g.words.map((w) => w.bbox.y1 - w.bbox.y0))
     const near = groups
       .filter((o) => o !== g && Math.min(g.x1, o.x1) - Math.max(g.x0, o.x0) > 0)
+      .filter((o) => Math.max(o.y0 - g.y1, g.y0 - o.y1) < lineH * 6)
       .sort((a, b) => Math.abs(a.y0 - g.y0) - Math.abs(b.y0 - g.y0))[0]
-    if (near) {
-      tryGroup({
-        words: [...g.words, ...near.words],
-        x0: Math.min(g.x0, near.x0),
-        y0: Math.min(g.y0, near.y0),
-        x1: Math.max(g.x1, near.x1),
-        y1: Math.max(g.y1, near.y1),
-      })
+    if (!near) continue
+    const merged = mergeGroups(g, near)
+    const guess = guessOf(merged)
+    if (!guess) continue
+    const nearOwn = results.get(near)
+    // 합친 결과가 원래 추정보다 낫거나(후보가 줄어듦) 새로 찾았을 때만 바꾼다
+    const better = (r: ReturnType<typeof guessWine> | undefined) => !r || guess.others.length < r.others.length
+    if (!better(own) || (nearOwn && !better(nearOwn))) continue
+    for (const r of [own, nearOwn]) {
+      if (r && r.id !== guess.id && found.get(r.id)?.group && [g, near].includes(found.get(r.id)!.group)) found.delete(r.id)
     }
+    keep(merged, guess)
   }
 
   // 가격표: 가장 가까운 라벨(같은 칸, 아래쪽 우선)에 붙인다
@@ -319,7 +370,7 @@ function toBox(g: Group, image: { width: number; height: number }) {
 }
 
 /** 한글이 한 글자씩 끊겨 읽힌 경우(몬|테|스) 같은 줄의 붙은 글자를 한 단어로 잇는다 */
-function joinHangul(words: OcrWord[]) {
+export function joinHangul(words: OcrWord[]) {
   const isHangul = (t: string) => /^[\uac00-\ud7a3]+$/.test(t)
   const sorted = [...words].sort((a, b) => a.bbox.x0 - b.bbox.x0) // 왼쪽부터 (같은 줄도 글자마다 높이가 조금씩 다르다)
   const out: OcrWord[] = []
@@ -329,7 +380,8 @@ function joinHangul(words: OcrWord[]) {
         isHangul(p.text) &&
         isHangul(w.text) &&
         Math.abs(p.bbox.y0 - w.bbox.y0) < (p.bbox.y1 - p.bbox.y0) * 0.5 &&
-        w.bbox.x0 - p.bbox.x1 >= -2 &&
+        w.bbox.x0 - p.bbox.x1 >= -(p.bbox.y1 - p.bbox.y0) && // 글자 상자가 조금 겹치기도 한다
+        w.bbox.x1 > p.bbox.x1 &&
         w.bbox.x0 - p.bbox.x1 < (p.bbox.y1 - p.bbox.y0) * 0.6,
     )
     if (prev) {
@@ -341,4 +393,9 @@ function joinHangul(words: OcrWord[]) {
     }
   }
   return out
+}
+
+function isWordLike(text: string) {
+  const letters = (text.match(/[A-Za-z\u00c0-\u024f\uac00-\ud7a3]/g) ?? []).length
+  return letters >= 2 && letters / text.replace(/\s/g, '').length >= 0.6
 }
