@@ -1,0 +1,139 @@
+/* 값은 모두 theme.ts가 docs/tokens.json에서 넣어 주는 CSS 변수를 쓴다. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  min-height: 100dvh;
+  max-width: var(--layout-max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+/* ---------- 홈 ---------- */
+
+.home {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 24px calc(28px + env(safe-area-inset-bottom));
+}
+
+.home__brand {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.home__logo {
+  margin: 0;
+  font-family: var(--font-head);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-accent);
+  letter-spacing: 0.02em;
+}
+
+.home__tagline {
+  margin: 0;
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.home__hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 28px;
+  padding: 32px 0;
+}
+
+.home__glass {
+  width: 112px;
+  height: auto;
+  color: var(--color-accent);
+}
+
+.home__copy {
+  margin: 0;
+  font-family: var(--font-head);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.45;
+  word-break: keep-all;
+}
+
+.home__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.action {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 18px 20px;
+  border-radius: var(--radius-card);
+  border: 1.5px solid var(--color-accent);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.action:active {
+  transform: scale(0.98);
+}
+
+.action:focus-visible {
+  outline: 3px solid var(--color-highlight);
+  outline-offset: 2px;
+}
+
+.action--primary {
+  background: var(--color-accent);
+  color: var(--color-bg);
+}
+
+.action--secondary {
+  background: transparent;
+  color: var(--color-accent);
+}
+
+.action__title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.action__desc {
+  font-size: 14px;
+  opacity: 0.85;
+}

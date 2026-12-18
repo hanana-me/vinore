@@ -1,0 +1,5 @@
+# 강의 자료(PDF)는 저장소에 넣지 않는다
+references/
+
+# 로컬 설정
+.claude/settings.local.json
