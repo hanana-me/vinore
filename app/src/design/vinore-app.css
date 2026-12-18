@@ -71,8 +71,9 @@
 @keyframes vn-caret { 50% { opacity: 0; } }
 .vinore-theme .question__body .vn-rise { opacity: 0; transform: translateY(8px); }
 .vinore-theme .question__body.is-ready .vn-rise {
-  animation: vn-rise .34s cubic-bezier(.2, .7, .3, 1) forwards;
-  animation-delay: calc(var(--i, 0) * 50ms);
+  /* 질문이 다 타이핑된 뒤 잠깐(0.35초) 쉬었다가, 선택지가 0.09초 간격으로 천천히 떠오른다 */
+  animation: vn-rise .45s cubic-bezier(.2, .7, .3, 1) forwards;
+  animation-delay: calc(350ms + var(--i, 0) * 90ms);
 }
 @keyframes vn-rise { to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) {
