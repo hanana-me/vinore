@@ -1,0 +1,7 @@
+# Vercel에 올리지 않는 것 (강의 자료·로컬 설정·빌드 결과)
+references/
+.claude/
+app/node_modules/
+app/dist/
+.env*
+.vercel/
