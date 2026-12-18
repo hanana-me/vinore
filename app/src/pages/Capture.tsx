@@ -1,10 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
+import TopBar from '../components/TopBar.tsx'
+import { track } from '../events.ts'
 import type { Mode } from '../App.tsx'
 
 type Props = {
   mode: Mode
   onBack: () => void
-  onNext: (photo: File) => void
+  /** photo가 null이면 예시 진열장으로 체험 */
+  onNext: (photo: File | null) => void
 }
 
 const TITLE: Record<Mode, string> = {
@@ -34,21 +37,12 @@ function Capture({ mode, onBack, onNext }: Props) {
     event.target.value = '' // 같은 사진을 다시 골라도 반응하도록
     if (!file || !file.type.startsWith('image/')) return
     setPhoto(file)
-    console.info('[비노레] photo_captured', {
-      mode,
-      size: file.size,
-      type: file.type,
-    })
+    track('photo_captured', { mode, size: file.size, type: file.type })
   }
 
   return (
     <main className="capture">
-      <header className="topbar">
-        <button type="button" className="topbar__back" onClick={onBack} aria-label="홈으로">
-          ←
-        </button>
-        <p className="topbar__title">{TITLE[mode]}</p>
-      </header>
+      <TopBar title={TITLE[mode]} onBack={onBack} backLabel="홈으로" />
 
       <section className="capture__body">
         {previewUrl ? (
@@ -96,6 +90,9 @@ function Capture({ mode, onBack, onNext }: Props) {
               onClick={() => albumInput.current?.click()}
             >
               <span className="action__title">앨범에서 고르기</span>
+            </button>
+            <button type="button" className="textlink" onClick={() => onNext(null)}>
+              예시 진열장으로 체험하기
             </button>
           </>
         )}
