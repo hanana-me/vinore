@@ -133,6 +133,91 @@ button {
   font-weight: 700;
 }
 
+.action--center {
+  align-items: center;
+  text-align: center;
+}
+
+/* ---------- 상단 바 ---------- */
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 12px 8px;
+}
+
+.topbar__back {
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.topbar__back:focus-visible {
+  outline: 3px solid var(--color-highlight);
+}
+
+.topbar__title {
+  margin: 0;
+  font-family: var(--font-head);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* ---------- 촬영 ---------- */
+
+.capture {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: calc(28px + env(safe-area-inset-bottom));
+}
+
+.capture__body {
+  flex: 1;
+  display: flex;
+  padding: 8px 24px 20px;
+  min-height: 0;
+}
+
+.capture__empty {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed var(--color-muted);
+  border-radius: var(--radius-card);
+  min-height: 360px;
+}
+
+.capture__guide {
+  margin: 0;
+  text-align: center;
+  color: var(--color-muted);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.capture__preview {
+  width: 100%;
+  max-height: 62dvh;
+  object-fit: contain;
+  border-radius: var(--radius-card);
+  background: var(--color-ink);
+  align-self: center;
+}
+
+.capture__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0 24px;
+}
+
 .action__desc {
   font-size: 14px;
   opacity: 0.85;
